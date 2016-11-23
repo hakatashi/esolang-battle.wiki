@@ -369,7 +369,7 @@ b$1
 
 正規表現でゴリゴリする言語だったのでsedで使った方法を使いまわし。
 
-# Tcl
+# Tcl(moratorium08)
 
 ```
 set bin [gets stdin]
@@ -380,7 +380,7 @@ puts $dec
 
 ネットのどっかにあった。
 
-# Smalltalk
+# Smalltalk(moratorium08)
 
 ```
 s := stdin nextLine.
@@ -392,7 +392,7 @@ Transcript show: num printString; cr.
 
 Smalltalkのメッセージ送信が気持ち悪いが、やるだけ（２行目は残骸で意味はない）。Smalltalkも多倍長。神。
 
-# Octave
+# Octave(moratorium08)
 
 ```
 s = fileread(num2str(getppid(), "/proc/%d/fd/0"));
