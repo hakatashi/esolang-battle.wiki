@@ -77,3 +77,14 @@ RaC*;31bR#
   tS sP
 ; aE
 ```
+
+# bc (hakatashi)
+
+```
+ibase = 2;
+x = read();
+print x;
+
+```
+
+Awkの書き方を調べてたら何故かbcの解き方が出てきたので解いた。最後の改行は必須。
