@@ -368,3 +368,64 @@ b$1
 ```
 
 正規表現でゴリゴリする言語だったのでsedで使った方法を使いまわし。
+
+# Tcl
+
+```
+set bin [gets stdin]
+set dec 0
+foreach char [split $bin ""] {set dec [expr {($dec << 1) + $char}]}
+puts $dec
+```
+
+ネットのどっかにあった。
+
+# Smalltalk
+
+```
+s := stdin nextLine.
+val := s asNumber.
+
+num := Number readFrom: (ReadStream on: s) radix: 2.
+Transcript show: num printString; cr.
+```
+
+Smalltalkのメッセージ送信が気持ち悪いが、やるだけ（２行目は残骸で意味はない）。Smalltalkも多倍長。神。
+
+# Octave
+
+```
+s = fileread(num2str(getppid(), "/proc/%d/fd/0"));
+v = 1:51;
+v(1:51) = 0;
+dec = 0;
+for i = (1:length(s))
+
+	for k = 1:49
+		v(50-k) = 2 * v(50-k);
+		v(51-k) = v(51-k) + floor(v(50-k)/10);
+		v(50-k) = mod(v(50-k), 10);
+	endfor
+	if (s(i) == "1")
+  		dec = 2 * dec + 1;
+  		v(1) = v(1) + 1;
+	else
+  		dec = 2 * dec;
+	endif
+endfor
+
+ret = "";
+for k = 1:49
+	ret = strcat(ret, num2str(v(50-k)));
+endfor
+
+disp (ret)
+```
+
+ideoneの<strong>仕様</strong>（意味不明）で、inputが使えない。[解決策](https://github.com/neetsdkasu/CodeIQ-MyAnswers/wiki/lang-Octave)がネットにあった。しかも、bin2decなんて関数まである！勝った。
+
+と思ったら、クソな点として、帰ってくるのが、stringではなくsq_stringで型的になんか知らないけどNaNになってしまう。しかもsq_stringからの変換のやり方がググった限りでは見つからない。ただ、一文字ずつアクセスすると、charになるのでそれを使ってやる。
+ただ多倍長でない。だから、結局bin2decが使えない（溢れる）。なので、"""satosさんアルゴリズム"""を使った。つよい。
+
+その他つらい点として、ゼロインデックスではない。しかもエラーが出てもスルーしてどこでエラーが出ているのかよくわからない。%がない。数字を出力するとなぜかスペースが入る（文字列だと入らない）。
+結論として二度とこの言語には触れたくない。
