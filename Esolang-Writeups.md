@@ -605,8 +605,7 @@ public class Test
 ```
 esolangではない
 
-# Befunge(satos)
-# Befunge-98(satos)
+# Befunge, Befunge-98(satos)
 ```
 vt                                                                  
 v     >:\0\0pv        >:66*\-:11p0g2*:9`11g1-0g+11g1-0p25*%11g0pv   
