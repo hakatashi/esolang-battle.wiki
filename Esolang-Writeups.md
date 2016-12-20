@@ -891,3 +891,103 @@ s = (
 )
 r.clipboard_append(s)
 ```
+
+# FerNANDo(satos)
+
+http://satos.hatenablog.jp/entry/2016/12/14/235918
+
+長すぎるのでリンクを貼っておきます。
+
+# ><>(satos)
+```
+vt                                                                  
+v      >:$0$0pv           >:66*$-:11p0g2*:9)11g1-0g+11g1-0p25*%11g0p  v   
+>75*>:?^v          >75*>:?^v                          >:66*$-0g"0"+ov     
+        >25*:*  >:?^v      >i"0"-75*0g+75*0pv  >75*>:?^v                   
+    ^    -   1<     >                          ^       >                  ;
+                       ^                                  - 1         <   
+                ^           -1         ~    <      ^           -1   <     
+
+```
+ほとんどBefungeなのでBefungeのを書きなおすだけ。(言語としての新規性がない)
+
+# GolfScript(satos)
+```
+'["'\'" ""]zip'++~{~}%2base
+```
+読めないのでだれか解読してください(ハッカソン当日に通したやつでもう記憶がない)
+
+# Groovy(satos)
+```
+Scanner scan = new Scanner(System.in);
+String s = scan.nextLine()
+
+int[] a = new int[100];
+for (int i = 0; i < 55; i++) {
+	a[i]=0;
+}
+
+for(int k=0;k<100;k++){
+  for (int i = 49; i >=0; i--) {
+	a[i] *= 2;
+	a[i+1] += a[i] / 10;
+	a[i] %= 10;
+  }
+  if(s[k]=='1')a[0]+=1;
+}
+for (int i = 49; i >=0; i--) {
+	int p = a[i];
+	print "$p";
+}
+```
+esolangではない
+
+# Icon(satos)
+```
+procedure main()
+	ai := read() 
+	d := 50
+	a :=  reverse(ai[1:d+1])
+	b := reverse(ai[d+1:d*2+1])
+	s := 0
+	
+	every i := 1 to d do {
+		s *:= 2
+		s +:= a % 10
+		a /:= 10
+	}
+	every i := 1 to d do {
+		s *:= 2
+		s +:= b % 10
+		b /:= 10
+	}
+	write(s)
+end
+```
+esolangではない(というか言語学的に普通に面白い言語らしい)
+
+# Labyrinth(satos)
+```
+_100_";"""""'""""'="!@     
+     )          "      
+     _          =       
+     -          _     
+     )          )    
+     _          )  
+     '=+-"'84_,'*       
+            
+```
+二次元スタック言語シリーズ。コード書き換えが可能らしいが特に使わずに通った(多倍長が使えたので)
+
+# Unlambda
+```
+```s``si`k``s`k``si`k``s`kki``s``si`k``si`k`ki`k````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki.0````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki.1````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki.2````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki.3````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki.4````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki.5````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki.6````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki.7````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki.8````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki.9i`k`ki````s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki`ki`d``s`k``s``s`k``s``s`ks``s`kk``s`ks``s`k`s`ks``s`k`s`kk``s`k`si``s`kki`k``s``s`ks``s`k`s`ks``s`k`s`kk``s``s`ks``s`kki`ki`k`ki``s``s`k``s``s`ks``s`kk``si`k``s`k`s``s`ks``s`kki``s``s`ks``s`k`s`ks``s`k`s`kk``s``s`ks``s`kki`ki`k`ki`ki``s``s`k``s``s`ks``s``s`ks``s`kki`k``s``s`ks``s`kk``s`k``s``s`ks``s`kk``si`k``s`k`s``s`ks``s`kki``s``s`ks``s`k`s`ks``s`k`s`kk``s``s`ks``s`kki`ki`k`ki`kii`ki`k`k`ki``s``s``s`k``s``si`k`k`ki`k``s`kki``s``s`k``s`k`s``si`k``s`k``si`k`ki``s``si`k``s``s`k``s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki``s`k``s`k`s``s`ks``s`kki``s``s`ks``s`k`s`ks``s`k`s`kk``s``s`ks``s`kki`ki`k`ki``s`k``si`k``s`kkii``s`k``si`k``s`kkii`k````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki`ki`ki``s`kki``s`k``si`k`kii`k``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki`ki``s`k``si`k`kii``s``s`k``s`k`s``si`k``s`k``si`k`ki``s``si`k``s``s`k``s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki``s`k``s`k`s``s`ks``s`kki``s``s`ks``s`k`s`ks``s`k`s`kk``s``s`ks``s`kki`ki`k`ki``s`k``si`k``s`kkii``s`k``si`k``s`kkii`k````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki`ki`ki``s`kki``s`k``si`k`kii`k``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki`ki`k``s``s`ks``s`kki``s``s`ks``s`kki`ki`k`````s`kc``s`k`s`k`k`ki``ss`k`kk`?0`@i`ki``s``s`ks``s`kki`ki``s`k``si`k``s`kkii``s`k``s``si`k``s``s`ks``s`k`s`k``s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki``s``s`ks``s`k`s`k``s``s`ks``s`kk``s`ks``s`k`s`ks``s`k`s`kk``s`k`si``s`kki`k``s``s`ks``s`k`s`ks``s`k`s`kk``s``s`ks``s`kki`ki`k`ki``s`k`s``s`k``s``s`ks``s`kk``s`k``s``s`ks``s`kk``si`k``s`k`s``s`ks``s`kki``s``s`ks``s`k`s`ks``s`k`s`kk``s``s`ks``s`kki`ki`k`ki`ki``s``s`k``s``s`ks``s``s`ks``s`kki`k``s``s`ks``s`kk``s`k``s``s`ks``s`kk``si`k``s`k`s``s`ks``s`kki``s``s`ks``s`k`s`ks``s`k`s`kk``s``s`ks``s`kki`ki`k`ki`kii`ki`k`k`ki``s``s``s`k``s``si`k`k`ki`k``s`kki``s``s`k``s`k`s``si`k``s`k``si`k`ki``s``si`k``s``s`k``s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki``s`k``s`k`s``s`ks``s`kki``s``s`ks``s`k`s`ks``s`k`s`kk``s``s`ks``s`kki`ki`k`ki``s`k``si`k``s`kkii``s`k``si`k``s`kkii`k````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki`ki`ki``s`kkii`k``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki`kii``s``s`k``s`k`s``si`k``s`k``si`k`ki``s``si`k``s``s`k``s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki``s`k``s`k`s``s`ks``s`kki``s``s`ks``s`k`s`ks``s`k`s`kk``s``s`ks``s`kki`ki`k`ki``s`k``si`k``s`kkii``s`k``si`k``s`kkii`k````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki`ki`ki``s`kkii`k``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki`ki`k``s``s`ks``s`kki``s``s`ks``s`kki`ki`k``s``s``s`k``s``si`k`k`ki`k``s`kki``s``s`k``s`k`s``si`k``s`k``si`k`ki``s``si`k``s``s`k``s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki``s`k``s`k`s``s`ks``s`kki``s``s`ks``s`k`s`ks``s`k`s`kk``s``s`ks``s`kki`ki`k`ki``s`k``si`k``s`kkii``s`k``si`k``s`kkii`k````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki`ki`ki``s`kkii`k``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki``s``s`ks``s`kki`ki`k`ki`k``s``s`ks``s`kki`ki``s`k``si`k`kii``s`kki`k``s`k``si`k``s`kkii``s`kki`k````s``s`ks``s`kk``s`ks``s`k`si``s`kki`k``s`kki`ki`kii``s``s`ks``s`kk``si`k`ki`k
+i
+```
+関数型esolangの古参。(解説はまたブログに書きます)
+
+# Whitespace
+http://satos.hatenablog.jp/entry/2016/12/14/235918
+
+なんかソースコードを張ろうとすると消えてしまうのでブログを見てください。
+
