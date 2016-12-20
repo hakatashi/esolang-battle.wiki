@@ -558,3 +558,51 @@ bをぶっ飛ばして終わりにして(*4)をとらえてbをいい感じの�
 //,write2
 z**-aa=aA=ba+aa+aa+aa-b1-b1-b1-b1-aB-b1+aB-B1-b1-aB-a1-b1+AB=oA-ii
 ```
+
+# PicoLisp(satos)
+```
+(de f (x b s)
+	(if (= x 0) s (f (/ x 10) (* 2 b) (+ (* b (% x 10)) s))))
+
+(de main ()
+	(let (n (read))
+		(prinl (f n 1 0))
+	)
+)
+
+(in NIL (main))
+```
+Lispですねぇという感じ。(多倍長がある)
+
+# Nemerle(satos)
+```
+using System;
+public class Test
+{
+	public static Main() : void
+	{
+		def s = System.Console.ReadLine();
+		def arr : array[int] = array(150);
+		for(mutable i = 55; i>=0;i--) {
+			arr[i] = 0;
+		}
+		for(mutable n = 0; n < 100; ++n) {
+			for(mutable i = 50; i>=0;i--) {
+				arr[i] *= 2;
+				arr[i+1] += arr[i] / 10;
+				arr[i] %= 10;
+  			}
+   			if(s[n]=='1'){
+  			  arr[0] += 1;
+  			} else {
+  			}
+		}
+		for(mutable i = 50; i>=0;i--) {
+    		System.Console.Write("{0}",arr[i]);
+    	}
+	}
+}
+```
+esolangではない
+
+
