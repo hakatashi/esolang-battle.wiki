@@ -155,6 +155,13 @@ qzC<C-R>=fmod(sqrt(str2nr(@@,2)*8+1),1)==0
 * `C`でデフォルトレジスタに格納、`@@`で呼び出し
 * `<C-R>=` でexpression挿入。Vimの組み込み関数やレジスタが使える。
 
+[akouryyのテクニック](https://esolang.hakatashi.com/submissions/599d9ed3b1a23f555cc59d26)を使うとさらに3bytes縮む。
+
+```
+qzC<C-R>=fmod(sqrt(("0b".@@)*8+1),1)==0
+<C-[>wq49@zZZ
+```
+
 # Ruby 2.4, Ruby 1.8 (@akouryy1)
 **38** bytes
 ```ruby
