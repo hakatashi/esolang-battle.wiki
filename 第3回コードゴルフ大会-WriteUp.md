@@ -22,3 +22,80 @@
 * 重複と順序に関しては保証されない。
 
 # 一般的なテクニック
+
+## 三角数の判定
+
+* ...
+
+## 平方数の判定
+
+* ...
+
+## 平方根
+
+* ...
+
+## 整数かどうか判定
+
+* ...
+
+# Z80 (@hakatashi)
+
+```
+.��8!��%�o�! ����&,-(8�=�1��v
+```
+
+以下はアセンブリ。
+
+```
+readlineloop:
+
+    ; c is always zero
+    inc c
+    ld l,$0
+
+readloop:
+    ; accumulate input to c
+    call $8003 ; a = getchar()
+    jr c,end
+    and $1 ; a &= 1
+    sla l ; l << 1
+    add l ; a += l
+    ld l,a ; l = a
+    sla c ; c << 1
+    jr nz,readloop ; goto readloop if c != 0
+
+    call $8003 ; skip newline
+
+    xor a ; a = 0
+
+; now l has input number
+    ld h,$0
+
+    ; de=0
+    ld de,$0
+loop:
+    ; goto hlnotzero if hl!=0
+    inc l
+    dec l
+    jr z,printone
+
+    ; de-
+    dec de
+    ; hl+=de
+    add hl,de
+    jr c,loop
+
+    ; print '0'
+    dec a
+printone:
+    ; print '1'
+    add a,$31
+    rst $38 ; the magic to call putchar()
+    jr readlineloop
+
+end:
+    halt
+```
+
+`xor a` を使えたので満足 (?)
