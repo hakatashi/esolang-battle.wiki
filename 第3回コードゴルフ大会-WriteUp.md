@@ -159,7 +159,7 @@ qzC<C-R>=fmod(sqrt(str2nr(@@,2)*8+1),1)==0
 
 ```
 qzC<C-R>=fmod(sqrt(("0b".@@)*8+1),1)==0
-<C-[>wq49@zZZ
+<Esc>wq49@zZZ
 ```
 
 # Ruby 2.4, Ruby 1.8 (@akouryy1)
