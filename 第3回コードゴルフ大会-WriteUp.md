@@ -135,3 +135,22 @@ end:
 ```
 
 `xor a` を使えたので満足 (?)
+
+# Vim (@hakatashi)
+
+https://esolang.hakatashi.com/submissions/59a11c1b89d3030742c724f6
+
+制御文字を`<>`記法で書くと以下のようになる。
+
+```
+qzC<C-R>=fmod(sqrt(str2nr(@@,2)*8+1),1)==0
+<Esc>wq49@zZZ
+```
+
+`str2nr`の存在に気づいた。
+
+使用している主なテクニック:
+
+* `qz～q` でマクロ記録、 `49@z` で49回再生。
+* `C`でデフォルトレジスタに格納、`@@`で呼び出し
+* `<C-R>=` でexpression挿入。Vimの組み込み関数やレジスタが使える。
