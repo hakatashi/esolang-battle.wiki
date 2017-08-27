@@ -366,8 +366,8 @@ using System;class _{static void Main(){for(int i=0;i++<50;Console.Write(Math.Sq
 
 ↑のサイズはZIPで固めたときのサイズです。元のフォルダ構造は：
 
--`if`/
-  -`0<1)for(int i=0;i++<50;Console.Write(Math.Sqrt(1+8*Convert.ToByte(Console.ReadLine(),2))%1>0?0:1)`/
+- `if`/
+  - `0<1)for(int i=0;i++<50;Console.Write(Math.Sqrt(1+8*Convert.ToByte(Console.ReadLine(),2))%1>0?0:1)`/
 
 ifフォルダは、（アルファベット順で）最初のフォルダ名を条件として分岐するのだが、C#の式ならなんでも書けるので、インジェクションをした（ダメ元でやったら通ってしまった）。だいたい次のようなC#のプログラムに変換されてコンパイルされる：
 
