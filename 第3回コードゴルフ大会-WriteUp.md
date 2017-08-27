@@ -409,3 +409,22 @@ if(0<1)for(int i=0;i++<50;Console.Write(Math.Sqrt(1+8*Convert.ToByte(Console.Rea
 $Input|%{+!([Math]::Sqrt([Convert]::ToByte($_,2)*8+1)%1)}
 ```
 C# と同じような API が使えたので、それを参考に。（入力のとり方がググってもよく分からなくてそれが一番の難関だった。）
+
+# Whitespace (@dai)
+**361** bytes
+
+[ソース](https://esolang.hakatashi.com/submissions/599daf79b1a23f555cc59d4c) 
+
+[疑似コード](https://gist.github.com/Yosshi999/a4a12e1ce87e926e8a23bf904ce69bc6)
+
+あまり縮めてはいない。左シフトしつつ加算して10進法に直し、それを1から順に引いていった。
+
+# Python3 (@dai)
+**47** bytes
+
+```python
+while 1:print(+((1+8*int(input(),2))**.5%2==1))
+```
+無限ループだがEOFまで来ると例外で停止するので問題ない。(@kurgm 案)
+
+はじめ `0 if ... else 1` としていたが `+True == 1` を利用して短縮した。
