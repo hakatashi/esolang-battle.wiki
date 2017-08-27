@@ -363,6 +363,7 @@ using System;class _{static void Main(){for(int i=0;i++<50;Console.Write(Math.Sq
 
 # Concise Folders (@kurgm)
 **199** bytes
+
 ↑のサイズはZIPで固めたときのサイズです。元のフォルダ構造は：
 
 -`if`/
