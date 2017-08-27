@@ -273,3 +273,46 @@ WITH RECURSIVE f(x)AS(SELECT""UNION SELECT x+9 FROM f LIMIT 50)SELECT cast(subst
 for(a=java.util.Scanner(java.lang.System.in);;)print(+!(Math.sqrt(a.nextInt(2)*8+1)%1))
 ```
 青チームとの激戦の末に制した言語。実質 Java。勝敗の決め手は `java.util.Scanner` の前の `new` の有無でした。
+
+# Befunge-98 (@akouryy1)
+**55** bytes
+```befunge
+vv+1::+1$_'x-!.
+0>*:b0g\`^
+v^+1::0p0b$_+2*
+>#@~'0-:0\`^
+```
+左端の列と4行目と3行目の右3文字で入力の2進数を解釈し、ソースコードで`'x`と書いてある1行12文字目に入力の**2倍**の値を保存する。残りの部分で自然数iについて順に`i*(i+1)`を入力の2倍と比較する。
+
+# ><> (@akouryy1)
+**49** bytes
+```
+0v0  n=0<
+*>i:0(?;68*-:0(?v+2
+:@-:0)?!v$2+:02.>~0
+```
+2行目で入力の2進数を解釈し、その**2倍**の値をスタックに保存する。3行目で各`i*(i+1)`と比較し、1行目で出力する。
+
+# Recurse (@akouryy1)
+**78** bytes
+```
+$
+. v{m}2{a}s}3{<va}2{]<<
+>0>{[{?{5}r   @>}}s{ @1%$.
+. ^{               %0<.
+$
+```
+仕様が謎で、2～4行目の最後に余分な文字が必要。入力の際、ASCIIコードを5で割った剰余で分岐する(0なら改行)。入力した値から0,1,2,…を順に引いていき、0や負になるか判定する。50回の繰り返しはmain再帰とエラー終了で実現している。
+
+# Beam (@akouryy1)
+**739** bytes  
+[ソースコード](https://esolang.hakatashi.com/submissions/59a054236170557e6ac41ede)  
+
+安全地帯のため全列挙(ほんの少し圧縮している)。
+
+# Minimal-2D (@akouryy1)
+**3455** bytes  
+[ソースコード](https://esolang.hakatashi.com/submissions/599e8716b1a23f555cc59d69)
+
+同じく全列挙。見た目は悪くない。
+
