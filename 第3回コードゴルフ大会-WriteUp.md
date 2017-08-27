@@ -428,3 +428,10 @@ while 1:print(+((1+8*int(input(),2))**.5%2==1))
 無限ループだがEOFまで来ると例外で停止するので問題ない。(@kurgm 案)
 
 はじめ `0 if ... else 1` としていたが `+True == 1` を利用して短縮した。
+
+# Python 2 (@kurgm)
+**49** bytes
+```python
+while 1:print+((1+8*int(raw_input(),2))**.5%2==1)
+```
+Python 3 のコードからちょっと変えただけ。 `print` は関数でなく文なので括弧が要らない。Python 3 の `input()` は 2 では `raw_input()` になる（`input()` は `eval(raw_input())` に同じ）。（ちなみに  `` `〜` `` が `repr(〜)` と同義なのを利用して ``int(`input()`, 2)`` とかできないかなと思ったけど、0から始まる数値リテラルは8進数と見なされるのでダメだった。）
