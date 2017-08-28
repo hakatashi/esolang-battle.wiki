@@ -435,3 +435,17 @@ while 1:print(+((1+8*int(input(),2))**.5%2==1))
 while 1:print+((1+8*int(raw_input(),2))**.5%2==1)
 ```
 Python 3 のコードからちょっと変えただけ。 `print` は関数でなく文なので括弧が要らない。Python 3 の `input()` は 2 では `raw_input()` になる（`input()` は `eval(raw_input())` に同じ）。（ちなみに  `` `〜` `` が `repr(〜)` と同義なのを利用して ``int(`input()`, 2)`` とかできないかなと思ったけど、0から始まる数値リテラルは8進数と見なされるのでダメだった。）
+
+# D (DMD) (@kurgm)
+**94** bytes
+```d
+import std.stdio,std.math;void main(){int a;for(;readf(" %b",a);)write(1-(sqrt(1+a*8.)%1>0));}
+```
+`readf` に `%b` が指定できるのがよい。（今考えると `int a;for(;` を `for(int a;` にすれば1文字縮むなあ）
+
+# D (GDC) (@kurgm)
+**95** bytes
+```d
+import std.stdio,std.math;void main(){int a;for(;readf(" %b",&a);)write(1-(sqrt(1+a*8.)%1>0));}
+```
+ほぼ D (DMD) からコピペ。DMD の方は `readf(" %b",a)` で動いたのが、こっちは `readf(" %b",&a)` （`&` がある）でないと動かなかった（謎）（というより DMD の方で `&` がいらないのが謎）。
