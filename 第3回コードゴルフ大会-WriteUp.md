@@ -449,3 +449,14 @@ import std.stdio,std.math;void main(){int a;for(;readf(" %b",a);)write(1-(sqrt(1
 import std.stdio,std.math;void main(){int a;for(;readf(" %b",&a);)write(1-(sqrt(1+a*8.)%1>0));}
 ```
 ほぼ D (DMD) からコピペ。DMD の方は `readf(" %b",a)` で動いたのが、こっちは `readf(" %b",&a)` （`&` がある）でないと動かなかった（謎）（というより DMD の方で `&` がいらないのが謎）。
+
+# Verilog (@progrunner17)
+**87** bytes
+```verilog
+module c;real d;initial while($fscanf(1<<31,"%b",d))$write($sqrt(d*8+1)%2==1);endmodule
+```
+$fscanfで入力を読み取る.
+第一引数の1<<31は標準入力を表すfd的なもの.  
+第二引数の"%b"で入力を2進数として読み取り、第三引数で指定している変数d格納。
+最後に3角数判定をして出力(true==1,false==0)  
+ちなみに"%b"は9570、＄sqrt（）は()**0.5にしても同バイト数で動く。
