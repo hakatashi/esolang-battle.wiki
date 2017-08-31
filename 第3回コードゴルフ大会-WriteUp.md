@@ -644,3 +644,74 @@ dup sqrt square eq
 ```
 あとファイルで提出したときに末尾に改行が入ってしまったけどこれは要らないので 11 bytes でいけたはず。
 
+# CJam (@kurgm)
+**21** bytes
+```
+{li10b2b8*).5#1%!o1}g
+```
+スタックベース言語。
+- `{...}g` は do ... while。最後の `1` があることで無限ループにしている。（最後は例外で落ちる）
+  - `l` で入力を1行取り、`i` で整数に変換する。（最後は改行文字だけの文字列になって、java.lang.NumberFormatException で落ちる）
+  - `10b2b` で10進数表現の配列にしてから2進数表現として整数に戻す。
+    - 入力をそのまま2進数表現として整数に戻そうとして `l2b` とやると、各桁を 48, 49 として計算されるのでおかしくなる（最初はこれでハマっていた）。
+  - `8*).5#1%` で `(N * 8 + 1) ** .5 % 1` を計算する。
+  - `!` で論理否定（結果は0か1）を得て `o` で出力。
+
+# Convex (@kurgm)
+**16** bytes
+```
+qN%{2b8*)mq1%!}%
+```
+スタックベース言語。GolfScriptとCJamをベースにしているらしい。
+- `qN%` で入力全体を改行で区切る。
+- `{...}%` は配列の map。
+  - `2b` は 2 進数のパース。
+  - `8*)mq1%` は `sqrt(N * 8 + 1) % 1` を計算する。`mq` は sqrt。
+  - `!` で論理否定（結果は0か1）を得て `o` で出力。
+
+# MATL (@kurgm)
+**14** bytes
+```
+`jZB8*QX^1\~DT
+```
+スタックベース言語。
+- `` ` `` は while ループ。最後の `]` は勝手に補われる。`T` (true) が最後にあるので無限ループになる。（最後は例外で落ちる）
+  - `j` は入力を文字列として得る。`ZB` は2進数として解釈する。
+  - `8*QX^1\` は `sqrt(N * 8 + 1) % 1` を計算する。`X^` が sqrt。
+  - `~` で論理否定、`D` で出力。
+
+# goruby (@kurgm)
+**33** bytes
+```
+dw{p 2[1-(1+8*gt.toi(2))**0.5%1]}
+```
+[golf\_prelude.rb](https://github.com/ruby/ruby/blob/trunk/golf_prelude.rb) を読むと、`method_missing` とか `const_missing` によって、名前が長いメソッド・定数に短い名前でアクセスできるようになっている。最短の名前は
+```ruby
+irb(main):124:0> shortest_abbreviation :gets
+=> "gt"
+irb(main):125:0> 1.shortest_abbreviation :to_i
+=> "toi"
+```
+みたいな感じで調べられる。本来の名前で書くと
+```
+do_while{p 2[1-(1+8*gets.to_i(2))**0.5%1]}
+```
+になる。`do_while` は golf\_prelude.rb に定義があって、ブロックの評価結果が truthy の間ループする。残りの詳細はRubyの節を参照。
+
+# Cy (@kurgm)
+**55** bytes
+```
+{ 1 "0b" :> "001" + + :i 0.5 ^ 1 % - :i :< 1 } {} while
+```
+2進数からの変換は[[第1回esolang陣取り大会 WriteUp]]に書いてあった。ありがとう過去の自分。おおよそ `puts Integer(1 - Integer("0b" + gets.chomp + "001") ** 0.5 % 1)` みたいなのを無限ループにしている。
+
+
+# Crystal (@kurgm)
+**43** bytes
+```crystal
+loop{p (1+8*read_line.to_i 2)**0.5%1>0?0:1}
+```
+Ruby みたいな雰囲気だけどコンパイルされて高速に動作する実用言語。
+
+`gets` が返す値は `(String | nil)` なので、そのまま `.to_i 2` とはできない。`read_line` が返す値は `String`（EOF にくると `IO::EOFError` が送出される）なのでこれを使う。`Int#[]` とかは無いので Crystal では三項演算子を使った。
+
