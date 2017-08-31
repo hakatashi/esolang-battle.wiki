@@ -682,7 +682,7 @@ qN%{2b8*)mq1%!}%
 
 # goruby (@kurgm)
 **33** bytes
-```
+```ruby
 dw{p 2[1-(1+8*gt.toi(2))**0.5%1]}
 ```
 [golf\_prelude.rb](https://github.com/ruby/ruby/blob/trunk/golf_prelude.rb) を読むと、`method_missing` とか `const_missing` によって、名前が長いメソッド・定数に短い名前でアクセスできるようになっている。最短の名前は
@@ -693,7 +693,7 @@ irb(main):125:0> 1.shortest_abbreviation :to_i
 => "toi"
 ```
 みたいな感じで調べられる。本来の名前で書くと
-```
+```ruby
 do_while{p 2[1-(1+8*gets.to_i(2))**0.5%1]}
 ```
 になる。`do_while` は golf\_prelude.rb に定義があって、ブロックの評価結果が truthy の間ループする。残りの詳細はRubyの節を参照。
