@@ -81,7 +81,11 @@
 /o\5&ww]!k]2&wa&[???2&w]]]?-!k?[?*[[?5v
 @i/:6k+*?[~w*?[&4kb-*?]]?]*?[&4?w-*?]&<
 ```
-
+1文字が1コマンドであり、これを二次元平面に配置。
+基本左上から右へ読み込むが、>v<^で向きが変わったり/\で斜めに反射したりする。
+そして斜め移動中か水平垂直移動中かでコマンドの意味が変わる(!?)
+まぁスタックも使えるし配列も使えるしfor文も書けるしサブルーチンも使えるしと完璧な言語(ほんまか)
+Aliceは楽しい(洗脳済み)
 # [Bash (busybox)](https://esolang.hakatashi.com/contests/4/submissions/5ae863689e9e0247a651726b) (@kurgm)
 **104** bytes
 
@@ -157,6 +161,33 @@ Ut4*t4;;q-t3*t6t5*t4;;q-t3*t
 6t*3t-q;;B5t*q2t4t*q4t5t*p+u
 U@On,6+p....................
 ```
+立方体上にソースコードを配置、その上をプログラムが走っていく、というもの
+立方体っぽさを出した形に成形すると以下。
+```
+              . . . . . . .
+              . . . . . . .
+              . . . . . . .
+              . . . . . . .
+              . . . . . . .
+              . . . . . . .
+              . . . . . . .
+I I I I I I I I I I I I 3 t - s ; s 6 t - s ; s 9 t - u
+U q ; s ; s - t 6 s ; s - t 4 s ; s - t 2 q q q ; s ; s
+q q 1 t - s ; s 2 t - s ; s 3 t - s ; s ; 5 t * 4 t 5 u
+U t 4 * t 4 ; ; q - t 3 * t 6 t 5 * t 4 ; ; q - t 3 * t
+6 t * 3 t - q ; ; B 5 t * q 2 t 4 t * q 4 t 5 t * p + u
+U @ O n , 6 + p . . . . . . . . . . . . . . . . . . . .
+              . . . . . . .
+              . . . . . . .
+              . . . . . . .
+              . . . . . . .
+              . . . . . . .
+              . . . . . . .
+              . . . . . . .
+```
+7*7*7の立方体の展開図上にコードを記している。
+ただお気づきの通り、上面と底面を使っていないので実質平面上のコーディングと一緒
+立体考えて設計する頭がなかった……
 
 # [Cy](https://esolang.hakatashi.com/contests/4/submissions/5ae97d8c8ee5620eba1f38e2) (@akouryy1)
 **72** bytes
@@ -180,6 +211,8 @@ import std.stdio;void main(){int p,x,i;for(int[12]X;readf("%d ",p);)x+=i/9*(X[i]
 9'{"1-+k;k~3%j;j~'[(#(#(#]j~9+~-+k~;k~'}
 4~8~*5~7~*-+0~*5~6~*3~8~*-+1~*3~7~*4~6~*-+2~*++6/-`
 ```
+やるだけです。
+入力は1行分が文字列として与えらえるので(#で適当に文字を削り部分文字列を作って対処
 
 # [Emojicode](https://esolang.hakatashi.com/contests/4/submissions/5af046ef4087351ef652cf2b) (@xuzijian629_key)
 **593** bytes
@@ -203,6 +236,10 @@ import std.stdio;void main(){int p,x,i;for(int[12]X;readf("%d ",p);)x+=i/9*(X[i]
 
 # [Function](https://esolang.hakatashi.com/contests/4/submissions/5aeb68d2589a8828176dbc0b) (@kuromunori)
 **41427** bytes
+
+ソースコード見ればわかるけど、エディタ上で配線をするクソ言語。
+mnemoのGUIをクソクソのクソにした完全下位互換。
+良い子はmnemoで遊びましょう https://mnemo.pro/
 
 # [GolfScript](https://esolang.hakatashi.com/contests/4/submissions/5aeb3df9580258102f2196c0) (@akouryy1)
 **81** bytes
@@ -279,7 +316,11 @@ whenq is0{r=48s=10p=reada x=(r-(ordp[1]))+s*(r-(ordp))y=(r-(ordp[4]))+s*(r-(ordp
 
 # [Minus](https://esolang.hakatashi.com/contests/4/submissions/5aebd5f7589a8828176dbd04) (@kuromunori)
 **2406** bytes
-
+マイナスしか使えない言語。
+もらとりあむ氏が過去にfor文を確立してくれているのでそれを拝借して書いた。
+事前にテープにメモリをセットすることができるが、テープの201番から299番までに12を書き込んである(デフォルトの値は0)。
+二ケタの数a,bの引き算をしたとき、値の正負で場合分けをしたかったがテープの(200+a-b)番に書いてある値だけプログラムを先へジャンプさせる
+と処理を書くことでa-bが正の時は続く12個の処理を飛ばし、負の時だけ12個の処理を実行するという場合分けが書ける。
 # [なでしこ3](https://esolang.hakatashi.com/contests/4/submissions/5ae73340a908156ca618b154) (@akouryy1)
 **170** bytes
 
@@ -329,7 +370,8 @@ $s=$Input.Split()
 0..8|ForEach{$s[$_]-=$s[$_%3+9]}
 echo(($s[2]*($s[4]*$s[6]-$s[7]*$s[3])+$s[1]*($s[3]*$s[8]-$s[5]*$s[6])+$s[0]*($s[7]*$s[5]-$s[4]*$s[8]))/6)
 ```
-
+もらとりあむ氏のコードを縮めただけなので私の貢献度は2%くらい。
+まぁ見たら読める。
 # [Python 3](https://esolang.hakatashi.com/contests/4/submissions/5ae8a70e8ee5620eba1f3618) (@n4o847)
 **125** bytes
 
@@ -434,7 +476,24 @@ print((x[0]*(x[5]*x[7]-x[4]*x[8])+x[1]*(x[3]*x[8]-x[5]*x[6])+x[2]*(x[4]*x[6]-x[3
 
 # [Taxi](https://esolang.hakatashi.com/contests/4/submissions/5aecbb8346e65536c42ae9bc) (@kuromunori)
 **9751** bytes
-
+私の中のクソ言語オブザイヤー
+変数が乗客であり、地名が関数に対応。
+タクシーを運転することで変数を地名から地名へ運び計算を進める。
+クソポイント１
+タクシーなので一度に乗客は3人までしか運べない。
+その他はNarrow Path Parkとかスタックに対応する地名などへ待機
+クソポイント２
+タクシーなのでガソリンがなくなると止まる。
+乗客を目的地へ連れていくと運賃がもらえるので、定期的にガソリンスタンドへより給油が必要。
+クソポイント３
+タクシーなので道案内が必要。
+地名から地名へ移動するとき、西へ行き1つ目の角を右へ、3つ目の角を左へ…と道案内がいる。
+公式に地図があるのでそれとにらめっこし道案内する。クソ。
+クソポイント４
+タクシーなのでエラーメッセージもそういう仕様。
+”そんな地名はありません”、”その方向には曲がれません”、”乗客が多すぎます”、”車庫に車が戻っていません、あなたはクビになりました”
+エラーメッセージが終始こんなん。
+恐ろしいことにソースコードの何行目でエラーが起きてるかも教えてくれない。
 # [Unlambda](https://esolang.hakatashi.com/contests/4/submissions/5ae73c62a908156ca618b16e) (@satos___jp)
 **36027** bytes
 
