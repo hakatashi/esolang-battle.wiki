@@ -34,24 +34,24 @@
 
 今回アセンブリを多く出題したが、アセンブリのゴルフは不毛なので、やはり機械語は機械語のままゴルフしたほうがいいという学びを得た。
 
-# [Alice](https://github.com/m-ender/alice) (@kuromunori)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae8bc858ee5620eba1f368a)
+# [Alice](https://esolang.hakatashi.com/contests/4/submissions/5ae8bc858ee5620eba1f368a) (@kuromunori)
+**981** bytes
 
 ```
 /o\5&ww]!k]2&wa&[???2&w]]]?-!k?[?*[[?5v
 @i/:6k+*?[~w*?[&4kb-*?]]?]*?[&4?w-*?]&<
 ```
 
-# [Bash (busybox)](https://busybox.net/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae863689e9e0247a651726b)
+# [Bash (busybox)](https://esolang.hakatashi.com/contests/4/submissions/5ae863689e9e0247a651726b) (@kurgm)
+**981** bytes
 
 ```
 tr '
 ' \ |awk '{for(i=9;i;)$i-=$(--i%3+10);print(($2*$4-$1*$5)*$9+($3*$5-$2*$6)*$7+($1*$6-$3*$4)*$8)/6}'
 ```
 
-# [Befunge-98](https://esolangs.org/wiki/Befunge) (@satos___jp)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aef11df46e65536c42aeaf6)
+# [Befunge-98](https://esolang.hakatashi.com/contests/4/submissions/5aef11df46e65536c42aeaf6) (@satos___jp)
+**981** bytes
 
 ```
 v
@@ -62,21 +62,21 @@ v   v        <
 
 ```
 
-# [Brainfuck (BFI)](http://esoteric.sange.fi/brainfuck/impl/interp/BFI.c) (@akouryy1)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae881cf8ee5620eba1f3531)
+# [Brainfuck (BFI)](https://esolang.hakatashi.com/contests/4/submissions/5ae881cf8ee5620eba1f3531) (@akouryy1)
+**981** bytes
 
-# [Brainfuck (esotope)](https://github.com/lifthrasiir/esotope-bfc) (@satos___jp)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aebc1f2589a8828176dbcc5)
+# [Brainfuck (esotope)](https://esolang.hakatashi.com/contests/4/submissions/5aebc1f2589a8828176dbcc5) (@satos___jp)
+**981** bytes
 
-# [C (GCC)](https://gcc.gnu.org/) (@n4o847)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae9bbb333be91716be5ffa5)
+# [C (GCC)](https://esolang.hakatashi.com/contests/4/submissions/5ae9bbb333be91716be5ffa5) (@n4o847)
+**981** bytes
 
 ```
 i;X[9];main(s){~scanf("%d",X+i)?main(s-i/9*(X[i-3]-=X[i])*(X[++i%3]*X[3-~i%3]-X[3+i%3]*X[-~i%3])):printf("%d",s/6);}
 ```
 
-# [cmd.exe](https://en.wikipedia.org/wiki/Cmd.exe) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae736a6a908156ca618b15d)
+# [cmd.exe](https://esolang.hakatashi.com/contests/4/submissions/5ae736a6a908156ca618b15d) (@kurgm)
+**981** bytes
 
 ```
 set/pq=
@@ -84,29 +84,29 @@ for /f "tokens=1-12 delims=%q:~8,1% " %%a in ("%q%") do set/aa=%%d-%%a,b=%%e-%%b
 echo %v%
 ```
 
-# [Convex](https://github.com/GamrCorps/Convex) (@moratorium08)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aeb3bf2580258102f2196b6)
+# [Convex](https://esolang.hakatashi.com/contests/4/submissions/5aeb3bf2580258102f2196b6) (@moratorium08)
+**981** bytes
 
 ```
 0qN%{S%{i}%}%_1>\1<3*.{.-}e__1=\_3=@*\_4=\_0=@*@-\_8=@*@+\_0=\_5=@*\_2=\_3=@*@-\_7=@*@+\_4=\_2=@*\_1=\_5=@*@-\_6=@*@+6/\;
 ```
 
-# [Crystal](https://crystal-lang.org/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae9aea733be91716be5ff62)
+# [Crystal](https://esolang.hakatashi.com/contests/4/submissions/5ae9aea733be91716be5ff62) (@kurgm)
+**981** bytes
 
 ```
 a=`dd`.split.map &.to_i;p (0..8).map{|z|z/6*(a[z]-=a[z+3])*(a[s=3+-~z%3]*a[t=-~s%3]-a[s-3]*a[t+3])}.sum/6
 ```
 
-# [C# (Mono)](http://www.mono-project.com/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5af0667c4087351ef652d03c)
+# [C# (Mono)](https://esolang.hakatashi.com/contests/4/submissions/5af0667c4087351ef652d03c) (@kurgm)
+**981** bytes
 
 ```
 using static System.Console;class _{static void Main(){int x=0,i=0;for(int[]X=new int[12];i<12;Read())x+=i/9*(X[i]=Read()*10+Read()-X[i%3])*(X[++i%3+3]*X[-~i%3+6]-X[i%3+6]*X[3-~i%3]);Write(x/6);}}
 ```
 
-# [Cubix](https://github.com/ETHproductions/cubix) (@kuromunori)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aec57ac46e65536c42ae846)
+# [Cubix](https://esolang.hakatashi.com/contests/4/submissions/5aec57ac46e65536c42ae846) (@kuromunori)
+**981** bytes
 
 ```
 .................................................
@@ -118,22 +118,22 @@ Ut4*t4;;q-t3*t6t5*t4;;q-t3*t
 U@On,6+p....................
 ```
 
-# [Cy](https://github.com/cyoce/Cy) (@akouryy1)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae97d8c8ee5620eba1f38e2)
+# [Cy](https://esolang.hakatashi.com/contests/4/submissions/5ae97d8c8ee5620eba1f38e2) (@akouryy1)
+**981** bytes
 
 ```
 "\\#{require'matrix';p Matrix[*$<.map{|x|eval'A=1,'+x.split*?,}].det/6}"
 ```
 
-# [D (DMD)](https://dlang.org/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5af0682e4087351ef652d057)
+# [D (DMD)](https://esolang.hakatashi.com/contests/4/submissions/5af0682e4087351ef652d057) (@kurgm)
+**981** bytes
 
 ```
 import std.stdio;void main(){int p,x,i;for(int[12]X;readf("%d ",p);)x+=i/9*(X[i]=p-X[i%3])*(X[++i%3+3]*X[p=-~i%3+6]-X[i%3+6]*X[p-3]);write(x/6);}
 ```
 
-# [Element](https://esolangs.org/wiki/Element) (@kuromunori)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aea122733be91716be60124)
+# [Element](https://esolang.hakatashi.com/contests/4/submissions/5aea122733be91716be60124) (@kuromunori)
+**981** bytes
 
 ```
 4'[_3:]9;(#(#10;(#(#(#(#(#11;
@@ -141,15 +141,15 @@ import std.stdio;void main(){int p,x,i;for(int[12]X;readf("%d ",p);)x+=i/9*(X[i]
 4~8~*5~7~*-+0~*5~6~*3~8~*-+1~*3~7~*4~6~*-+2~*++6/-`
 ```
 
-# [Emojicode](http://www.emojicode.org/) (@xuzijian629_key)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5af046ef4087351ef652cf2b)
+# [Emojicode](https://esolang.hakatashi.com/contests/4/submissions/5af046ef4087351ef652cf2b) (@xuzijian629_key)
+**981** bytes
 
 ```
 🏁🍇🍮z🔷🔡👂🏼🍮a🍺🚂🔪z 0 2 10🍮b🍺🚂🔪z 3 2 10🍮c🍺🚂🔪z 6 2 10🍮z🔷🔡👂🏼🍮d🍺🚂🔪z 0 2 10🍮e🍺🚂🔪z 3 2 10🍮f🍺🚂🔪z 6 2 10🍮z🔷🔡👂🏼🍮g🍺🚂🔪z 0 2 10🍮h🍺🚂🔪z 3 2 10🍮i🍺🚂🔪z 6 2 10🍮z🔷🔡👂🏼🍦j🍺🚂🔪z 0 2 10🍦k🍺🚂🔪z 3 2 10🍦l🍺🚂🔪z 6 2 10🍮a➖a j🍮d➖d j🍮g➖g j🍮b➖b k🍮e➖e k🍮h➖h k🍮c➖c l🍮f➖f l🍮i➖i l😀🔡➗➖➖➖➕➕✖✖a e i✖✖b f g✖✖c d h✖✖a f h✖✖b d i✖✖c e g -6 10🍉
 ```
 
-# [><>](https://esolangs.org/wiki/Fish) (@n4o847)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aef18e146e65536c42aeb2a)
+# [><>](https://esolang.hakatashi.com/contests/4/submissions/5aef18e146e65536c42aeb2a) (@n4o847)
+**981** bytes
 
 ```
 0\&6,n;
@@ -158,42 +158,42 @@ import std.stdio;void main(){int p,x,i;for(int[12]X;readf("%d ",p);)x+=i/9*(X[i]
 !\r5[}:{:@{{:}@:}*@*-]r{*&+&0}}}:?
 ```
 
-# [Fugue](https://esolangs.org/wiki/Fugue) (@__Hyoga)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aef38cf565ca82a44030f33)
+# [Fugue](https://esolang.hakatashi.com/contests/4/submissions/5aef38cf565ca82a44030f33) (@__Hyoga)
+**981** bytes
 
-# [Function](https://esolangs.org/wiki/Funciton) (@kuromunori)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aeb68d2589a8828176dbc0b)
+# [Function](https://esolang.hakatashi.com/contests/4/submissions/5aeb68d2589a8828176dbc0b) (@kuromunori)
+**981** bytes
 
-# [GolfScript](http://www.golfscript.com/golfscript/tutorial.html) (@akouryy1)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aeb3df9580258102f2196c0)
+# [GolfScript](https://esolang.hakatashi.com/contests/4/submissions/5aeb3df9580258102f2196c0) (@akouryy1)
+**981** bytes
 
 ```
 "
 "/);{' '/}%(\{[1$\]zip{{~}%{-}*}%}%.{}/{(+\(+(+[@]zip{{*}*}%{+}*6/}:q~\{}/\q-\;
 ```
 
-# [goruby](https://github.com/ruby/ruby/blob/trunk/man/goruby.1) (@xuzijian629_key)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aef192e46e65536c42aeb2e)
+# [goruby](https://esolang.hakatashi.com/contests/4/submissions/5aef192e46e65536c42aeb2e) (@xuzijian629_key)
+**981** bytes
 
 ```
 require'matrix';p -Matrix[*$<.map{|l|l.split.map(&:toi)<<1}].det/6
 ```
 
-# [gs2](https://github.com/nooodl/gs2) (@hakatashi)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae6f61fa908156ca618b08c)
+# [gs2](https://esolang.hakatashi.com/contests/4/submissions/5ae6f61fa908156ca618b08c) (@hakatashi)
+**981** bytes
 
-# [htms](https://github.com/OinkIguana/htms) (@lip_of_cygnus)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aeb27ee580258102f219604)
+# [htms](https://esolang.hakatashi.com/contests/4/submissions/5aeb27ee580258102f219604) (@lip_of_cygnus)
+**981** bytes
 
-# [Java](https://java.com/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5af067274087351ef652d043)
+# [Java](https://esolang.hakatashi.com/contests/4/submissions/5af067274087351ef652d043) (@kurgm)
+**981** bytes
 
 ```
 import java.util.*;interface A{static void main(String[]a){int i=0,x=0,X[]=new int[12];for(Scanner s=new Scanner(System.in);i<12;)x+=i/9*(X[i]=s.nextInt()-X[i%3])*(X[++i%3+3]*X[-~i%3+6]-X[i%3+6]*X[3-~i%3]);System.out.print(x/6);}}
 ```
 
-# [Kotlin](https://kotlinlang.org/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aebb621589a8828176dbcae)
+# [Kotlin](https://esolang.hakatashi.com/contests/4/submissions/5aebb621589a8828176dbcae) (@kurgm)
+**981** bytes
 
 ```
 import java.util.*
@@ -203,18 +203,18 @@ print((0..11).sumBy{i->X[i]=s.nextInt()-X[i%3]
 i/9*X[i]*(X[(i+1)%3+3]*X[(i+2)%3+6]-X[(i+1)%3+6]*X[(i+2)%3+3])}/6)}
 ```
 
-# [Labyrinth](https://github.com/m-ender/labyrinth) (@moratorium08)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae970e58ee5620eba1f38ca)
+# [Labyrinth](https://esolang.hakatashi.com/contests/4/submissions/5ae970e58ee5620eba1f38ca) (@moratorium08)
+**981** bytes
 
 ```
 ????????????}}}}}}}}}{}}}:={={={-}{=}{}}:={={-}{=}{={=}=}{}:={-}{={=}=}{={={=}=}=}{}}}:={={={-}{={={=}=}=}{={={={=}=}=}=}{}}:={={-}{={={={=}=}=}=}{={={={={=}=}=}=}=}{}:={-}{={={={={=}=}=}=}=}{={={={={={=}=}=}=}=}=}{}}}:={={={-}{={={={={={=}=}=}=}=}=}{={={={={={={=}=}=}=}=}=}=}{}}:={={-}{={={={={={={=}=}=}=}=}=}=}{={={={={={={={=}=}=}=}=}=}=}=}{}:={-}{={={={={={={={=}=}=}=}=}=}=}=}{{{{{:}}=}=}=}=}{{:}}{*{{:}}=}{{{{{:}}=}=}=}{*-{{{{{{{{{:}}=}=}=}=}=}=}=}=}{*{{{:}}=}=}{{{{{:}}=}=}=}{*{:}}{{{{{{{:}}=}=}=}=}=}{*-{{{{{{{{:}}=}=}=}=}=}=}=}{*+{{:}}=}{{{{{{{:}}=}=}=}=}=}{*{{{{{:}}=}=}=}=}{{{{:}}=}=}{*-{{{{{{{:}}=}=}=}=}=}=}{*+_6/!@
 ```
 
-# [LLVM IR](https://releases.llvm.org/5.0.0/docs/LangRef.html) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aebe9d4763aa25ae31ec1fc)
+# [LLVM IR](https://esolang.hakatashi.com/contests/4/submissions/5aebe9d4763aa25ae31ec1fc) (@kurgm)
+**981** bytes
 
-# [Lua](https://www.lua.org/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae90b2b8ee5620eba1f36e7)
+# [Lua](https://esolang.hakatashi.com/contests/4/submissions/5ae90b2b8ee5620eba1f36e7) (@kurgm)
+**981** bytes
 
 ```
 X={}
@@ -227,21 +227,21 @@ end
 print(x//6)
 ```
 
-# [Make](https://www.gnu.org/software/make/) (@satos___jp)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aebf7e546e65536c42ae6b6)
+# [Make](https://esolang.hakatashi.com/contests/4/submissions/5aebf7e546e65536c42ae6b6) (@satos___jp)
+**981** bytes
 
-# [Maybe Later](http://esolangs.org/wiki/Maybe_Later) (@lip_of_cygnus)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5af04f2e4087351ef652cf5c)
+# [Maybe Later](https://esolang.hakatashi.com/contests/4/submissions/5af04f2e4087351ef652cf5c) (@lip_of_cygnus)
+**981** bytes
 
 ```
 whenq is0{r=48s=10p=reada x=(r-(ordp[1]))+s*(r-(ordp))y=(r-(ordp[4]))+s*(r-(ordp[3]))z=(r-(ordp[7]))+s*(r-(ordp[6]))a=x+((ordp[s])-r)+s*((ordp[9])-r)b=y+((ordp[13])-r)+s*((ordp[12])-r)c=z+((ordp[16])-r)+s*((ordp[15])-r)d=x+((ordp[19])-r)+s*((ordp[18])-r)e=y+((ordp[22])-r)+s*((ordp[21])-r)f=z+((ordp[25])-r)+s*((ordp[24])-r)g=x+((ordp[28])-r)+s*((ordp[27])-r)h=y+((ordp[31])-r)+s*((ordp[30])-r)i=z+((ordp[34])-r)+s*((ordp[33])-r)j=a*e*i m=a*f*h k=b*f*g n=b*d*i l=c*d*h o=c*e*g p=m+n+o q=(j+k+l-p)/6}print q=0
 ```
 
-# [Minus](http://www.golfscript.com/minus/) (@kuromunori)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aebd5f7589a8828176dbd04)
+# [Minus](https://esolang.hakatashi.com/contests/4/submissions/5aebd5f7589a8828176dbd04) (@kuromunori)
+**981** bytes
 
-# [なでしこ3](https://nadesi.com/doc3/) (@akouryy1)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae73340a908156ca618b154)
+# [なでしこ3](https://esolang.hakatashi.com/contests/4/submissions/5ae73340a908156ca618b154) (@akouryy1)
+**981** bytes
 
 ```
 JS{{{var p,q,s=0,z=9,a=(require('fs').readFileSync(0)+"").split(/\s/)
@@ -249,40 +249,40 @@ for(;z--;s-=z<3&&a[z]*(a[p=3+-~z%3]*a[q=6+(z+2)%3]-a[q-3]*a[p+3]))a[z]-=a[9+z%3]
 console.log(s/6)}}}
 ```
 
-# [Node.js](https://nodejs.org/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aec785246e65536c42ae8b2)
+# [Node.js](https://esolang.hakatashi.com/contests/4/submissions/5aec785246e65536c42ae8b2) (@kurgm)
+**981** bytes
 
 ```
 for(a=(""+require("fs").readFileSync(z=v=0)).split(/\s/);z<9;)v+=(a[z]-=a[z+3])*(z++>5&&a[3+z%3]*a[t=-~z%3]-a[z%3]*a[t+3]);console.log(v/6)
 ```
 
-# [OCaml](http://ocaml.org/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae925178ee5620eba1f3757)
+# [OCaml](https://esolang.hakatashi.com/contests/4/submissions/5ae925178ee5620eba1f3757) (@kurgm)
+**981** bytes
 
 ```
 let s=Scanf.scanf"%d %d %d ";;s(fun j k l->let q p=s(fun x y z->p(x-j)(y-k)(z-l))in q(fun a b c->q(fun d e f->q(fun g h i->Printf.printf"%d"((a*e*i+b*f*g+c*d*h-a*h*f-b*i*d-c*g*e)/6)))))
 ```
 
-# [Perl](https://www.perl.org/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aea640b9626cd38b3f3350d)
+# [Perl](https://esolang.hakatashi.com/contests/4/submissions/5aea640b9626cd38b3f3350d) (@kurgm)
+**981** bytes
 
 ```
 @z=glob`dd`;$A+=(@z[$_]-=@z[$_+3])*($_>5&&@z[++$_%3+3]*@z[++$_%3]-@z[$_%3+3]*@z[--$_%3])for 0..8;print$A/6
 ```
 
-# [PHP 7.0](https://secure.php.net/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5af067974087351ef652d049)
+# [PHP 7.0](https://esolang.hakatashi.com/contests/4/submissions/5af067974087351ef652d049) (@kurgm)
+**981** bytes
 
 ```
 <?php
 for($x=[],$i=5;--$i;)$x=array_merge($x,fgetcsv(STDIN,9," "));for(;$i<9;)$a+=($i>5)*($x[$i]-=$x[$i+3])*($x[3-~$i%3]*$x[$t=~-$i%3]-$x[++$i%3]*$x[$t+3]);echo$a/6;
 ```
 
-# [Piet](http://www.dangermouse.net/esoteric/piet.html) (@satos___jp)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aea85bd9626cd38b3f33556)
+# [Piet](https://esolang.hakatashi.com/contests/4/submissions/5aea85bd9626cd38b3f33556) (@satos___jp)
+**981** bytes
 
-# [PowerShell](https://github.com/PowerShell/PowerShell) (@kuromunori)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae966db8ee5620eba1f3896)
+# [PowerShell](https://esolang.hakatashi.com/contests/4/submissions/5ae966db8ee5620eba1f3896) (@kuromunori)
+**981** bytes
 
 ```
 $s=$Input.Split()
@@ -290,16 +290,16 @@ $s=$Input.Split()
 echo(($s[2]*($s[4]*$s[6]-$s[7]*$s[3])+$s[1]*($s[3]*$s[8]-$s[5]*$s[6])+$s[0]*($s[7]*$s[5]-$s[4]*$s[8]))/6)
 ```
 
-# [Python 3](https://www.python.org/) (@n4o847)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae8a70e8ee5620eba1f3618)
+# [Python 3](https://esolang.hakatashi.com/contests/4/submissions/5ae8a70e8ee5620eba1f3618) (@n4o847)
+**981** bytes
 
 ```
 x,y,z,*s=map(int,open(0).read().split())
 print(sum((s[i]-x)*((s[i-5]-y)*(s[i-1]-z)-(s[i-2]-y)*(s[i-4]-z))for i in[0,3,6])//6)
 ```
 
-# [Reverse Programmer Notation](https://tehflamintaco.github.io/Reverse-Programmer-Notation/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae91e318ee5620eba1f372a)
+# [Reverse Programmer Notation](https://esolang.hakatashi.com/contests/4/submissions/5ae91e318ee5620eba1f372a) (@kurgm)
+**981** bytes
 
 ```
 read read read read + + + "%d%d" ↔
@@ -309,16 +309,16 @@ O l - Z = O k - Y = O j - X =
 O l - x Y * X y * - * \ O k - z X * Z x * - * \ O j - y Z * Y z * - * \ [ + + 6 //
 ```
 
-# [Ruby 2.5.0](https://www.ruby-lang.org/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae96dd58ee5620eba1f38c5)
+# [Ruby 2.5.0](https://esolang.hakatashi.com/contests/4/submissions/5ae96dd58ee5620eba1f38c5) (@kurgm)
+**981** bytes
 
 ```
 require'matrix'
 p Matrix[*$<.map{|l|eval"a=1,"+l.split*?,}].det/6
 ```
 
-# [Ruby 0.49](https://www.ruby-lang.org/) (@kcz146)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae778b8a908156ca618b20f)
+# [Ruby 0.49](https://esolang.hakatashi.com/contests/4/submissions/5ae778b8a908156ca618b20f) (@kcz146)
+**981** bytes
 
 ```
 print(system2("bash -c 'a=(`cat`)
@@ -328,15 +328,15 @@ $[a[t=z]-=a[9+t++%3],s+=z/6*a[z++]*(a[p=t++%3+3]*a[t%=3]-a[t+3]*a[p-3])/6]
 echo $s'"))
 ```
 
-# [Rust](https://www.rust-lang.org/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5af0690a4087351ef652d063)
+# [Rust](https://esolang.hakatashi.com/contests/4/submissions/5af0690a4087351ef652d063) (@kurgm)
+**981** bytes
 
 ```
 use std::io::*;fn main(){let mut b=[0;36];stdin().read(&mut b);let mut m=[0;12];print!("{}",(0..12).fold(0,|x,i|{m[i]=b[i*3]as i32*10+b[i*3+1]as i32-m[i%3];x+i as i32/9*m[i]*(m[(i+1)%3+3]*m[(i+2)%3+6]-m[(i+1)%3+6]*m[(i+2)%3+3])})/6)}
 ```
 
-# [SQLite3](https://sqlite.org/) (@satos___jp)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aef04a846e65536c42aeacf)
+# [SQLite3](https://esolang.hakatashi.com/contests/4/submissions/5aef04a846e65536c42aeacf) (@satos___jp)
+**981** bytes
 
 ```
 with a(a,b,c,d,e,f,g,h,i,j,k,l) as (
@@ -372,18 +372,18 @@ select (m*(q*u-t*r)+n*(r*s-p*u)+o*(p*t-s*q))/6 from b
 
 ```
 
-# [STOP](https://github.com/colinjeanne/stop-lang) (@akouryy1)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aeb2d1f580258102f219630)
+# [STOP](https://esolang.hakatashi.com/contests/4/submissions/5aeb2d1f580258102f219630) (@akouryy1)
+**981** bytes
 
-# [Stuck](https://esolangs.org/wiki/Stuck) (@n4o847)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae86bba9e9e0247a65172a0)
+# [Stuck](https://esolang.hakatashi.com/contests/4/submissions/5ae86bba9e9e0247a65172a0) (@n4o847)
+**981** bytes
 
 ```
 ssss["x:map(int,x.split())"mT"]_@;@_@;-@-@-[":_"]@["_@:_u:[_]u]0&u1&u2&u0&u2&u1&[T"]**@**-":]++6/F
 ```
 
-# [Swift](https://swift.org/) (@lip_of_cygnus)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aebda57589a8828176dbd26)
+# [Swift](https://esolang.hakatashi.com/contests/4/submissions/5aebda57589a8828176dbd26) (@lip_of_cygnus)
+**981** bytes
 
 ```
 var x:[Int]=[]
@@ -392,14 +392,14 @@ for i in 0..<9{x[i]-=x[9+i%3]}
 print((x[0]*(x[5]*x[7]-x[4]*x[8])+x[1]*(x[3]*x[8]-x[5]*x[6])+x[2]*(x[4]*x[6]-x[3]*x[7]))/6)
 ```
 
-# [Taxi](https://bigzaphod.github.io/Taxi/) (@kuromunori)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aecbb8346e65536c42ae9bc)
+# [Taxi](https://esolang.hakatashi.com/contests/4/submissions/5aecbb8346e65536c42ae9bc) (@kuromunori)
+**981** bytes
 
-# [Unlambda](http://www.madore.org/~david/programs/unlambda/) (@satos___jp)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae73c62a908156ca618b16e)
+# [Unlambda](https://esolang.hakatashi.com/contests/4/submissions/5ae73c62a908156ca618b16e) (@satos___jp)
+**981** bytes
 
-# [Verilog (Icarus Verilog)](http://iverilog.icarus.com/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae9bb7d33be91716be5ffa3)
+# [Verilog (Icarus Verilog)](https://esolang.hakatashi.com/contests/4/submissions/5ae9bb7d33be91716be5ffa3) (@kurgm)
+**981** bytes
 
 ```
 module m;integer X[0:11],v,s;initial begin
@@ -407,17 +407,17 @@ for(v=0;$fscanf(1<<31,"%d",X[v]);v+=1)X[v-3]-=X[v];s=0;for(v=11;v>2;v-=3)s+=X[v-
 endmodule
 ```
 
-# [Vim](http://www.vim.org/) (@lip_of_cygnus)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae9dd6833be91716be6005b)
+# [Vim](https://esolang.hakatashi.com/contests/4/submissions/5ae9dd6833be91716be6005b) (@lip_of_cygnus)
+**981** bytes
 
-# [wake](http://shinh.skr.jp/wake/) (@satos___jp)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5af0669d4087351ef652d03e)
+# [wake](https://esolang.hakatashi.com/contests/4/submissions/5af0669d4087351ef652d03e) (@satos___jp)
+**981** bytes
 
-# [WebAssembly Text Format](https://webassembly.github.io/spec/core/text/index.html) (@n4o847)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aec292846e65536c42ae75b)
+# [WebAssembly Text Format](https://esolang.hakatashi.com/contests/4/submissions/5aec292846e65536c42ae75b) (@n4o847)
+**981** bytes
 
-# [Whitespace](https://esolangs.org/wiki/Whitespace) (@moratorium08)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5ae6b4ea1e56ca4c300877cf)
+# [Whitespace](https://esolang.hakatashi.com/contests/4/submissions/5ae6b4ea1e56ca4c300877cf) (@moratorium08)
+**981** bytes
 
 ```
     
@@ -520,16 +520,15 @@ endmodule
 
 ```
 
-# [Width](https://github.com/stestoltz/Width) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aed9ebb46e65536c42aea6c)
+# [Width](https://esolang.hakatashi.com/contests/4/submissions/5aed9ebb46e65536c42aea6c) (@kurgm)
+**981** bytes
 
 ```
 QimGwwAGGwwwmwAiimacwimGwwAGGwwwmwAiiwAfcwwfcwGfcwmfcwWfcGifcGffcGcfcGacwwAfiimwWfiGafaGcfiGiiWffwwfiimGifiGffaGafiwmiWffwGfiimwmfiGcfaGffiwWiWiWimfiAWGaGmmFimmaAWGafffWwfiWfaGaGmmFimmaAWGaiAfWwfiWGiGWmciiGaiiGaGmiimcwAGmGfwWimcAiWwfiWiWimGWmiwWGmimfwiWfFmcwWwAwmimiWfFmamiGwGamFimiWiWQwwAwZwZcwcaww
 ```
 
-# [x86 Assembly (nasm)](https://www.nasm.us/) (@kurgm)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5af069cd4087351ef652d06a)
+# [x86 Assembly (nasm)](https://esolang.hakatashi.com/contests/4/submissions/5af069cd4087351ef652d06a) (@kurgm)
+**981** bytes
 
-# [Z80](https://sites.google.com/site/codegolfingtips/Home/z80) (@hakatashi)
-[**981** bytes](https://esolang.hakatashi.com/contests/4/submissions/5aec439346e65536c42ae7cb)
-
+# [Z80](https://esolang.hakatashi.com/contests/4/submissions/5aec439346e65536c42ae7cb) (@hakatashi)
+**981** bytes
