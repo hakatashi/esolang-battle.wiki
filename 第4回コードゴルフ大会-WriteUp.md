@@ -123,6 +123,16 @@ v   v        <
 i;X[9];main(s){~scanf("%d",X+i)?main(s-i/9*(X[i-3]-=X[i])*(X[++i%3]*X[3-~i%3]-X[3+i%3]*X[-~i%3])):printf("%d",s/6);}
 ```
 
+初出場にして C を奪えて嬉しい。
+
+__det(A-D, B-D, C-D) == det(A-B, B-C, C-D)__ という処理のしやすい式変形が勝因だったと思う。
+
+`i/9` を掛けてループを一つにまとめるなど基本的な構造は @kurgm 氏と @taiyoslime 氏から受け継いだ。
+
+`X[9]` としているが、実はアクセス範囲は -3 ～ 11 である。試したら `X[4]` くらいまで減らせた（~C はこういうところが~）。
+
+for より main 再帰の方が 1byte 少ない。あと、`s` には最初に 1 が入るが最後に 6 で割るので問題ない。
+
 # [cmd.exe](https://esolang.hakatashi.com/contests/4/submissions/5ae736a6a908156ca618b15d) (@kurgm)
 **209** bytes
 
@@ -235,6 +245,16 @@ import std.stdio;void main(){int p,x,i;for(int[12]X;readf("%d ",p);)x+=i/9*(X[i]
 &\{r9[0
 !\r5[}:{:@{{:}@:}*@*-]r{*&+&0}}}:?
 ```
+
+同じ2次元スタック言語として Alice をライバル視していたりしていなかったり。
+
+`\` でコードを反射していて、端と端はつながっているドラクエ方式。
+
+- 1行目前半：準備
+- 2行目（ループ）：入力を数値化しつつ差分を取る（C と同じ）
+- 3行目：必要な数値だけ集める
+- 4行目（ループ）：スタックまわして計算（結構ややこしい）
+- 1行目後半：出力
 
 # [Fugue](https://esolang.hakatashi.com/contests/4/submissions/5aef38cf565ca82a44030f33) (@__Hyoga)
 **9391** bytes
@@ -390,6 +410,8 @@ x,y,z,*s=map(int,open(0).read().split())
 print(sum((s[i]-x)*((s[i-5]-y)*(s[i-1]-z)-(s[i-2]-y)*(s[i-4]-z))for i in[0,3,6])//6)
 ```
 
+負のインデックスにアクセスできるおかげで、かなりすっきりしたコードになった。
+
 # [Reverse Programmer Notation](https://esolang.hakatashi.com/contests/4/submissions/5ae91e318ee5620eba1f372a) (@kurgm)
 **203** bytes
 
@@ -474,6 +496,14 @@ select (m*(q*u-t*r)+n*(r*s-p*u)+o*(p*t-s*q))/6 from b
 ssss["x:map(int,x.split())"mT"]_@;@_@;-@-@-[":_"]@["_@:_u:[_]u]0&u1&u2&u0&u2&u1&[T"]**@**-":]++6/F
 ```
 
+スタック言語だが Python を eval できるのでずるい。
+
+2次元配列の転置ができるのが面白い。
+
+最後の `F` は int への変換用だが、実はドキュメントに載っていない。
+
+2日目に出して以降放置なので、まだ改善の余地はありそう。
+
 # [Swift](https://esolang.hakatashi.com/contests/4/submissions/5aebda57589a8828176dbd26) (@lip_of_cygnus)
 **216** bytes
 
@@ -534,6 +564,37 @@ endmodule
 
 # [WebAssembly Text Format](https://esolang.hakatashi.com/contests/4/submissions/5aec292846e65536c42ae75b) (@n4o847)
 **1171** bytes
+
+@kurgm 氏のコードを縮めただけ。main 部分の擬似コードは以下。
+
+```
+do
+  ;; 差分を取るので '0'* 11 を引く必要がない
+  store[$0+12]=load8[$1+4097]+load8[$1+4096]*10
+  store[$0]=load[$0]-load[($0=$0+4)+8]
+while ($1=$1+3)!=36
+
+$0=56 (14*4)
+;; ここで偶然 $1==36 になる
+
+do
+  $2=(
+    load[$0%36+12]*load[($0-16)%36+12]
+    - load[($0-=12)%36+12]*load[($0+8)%36+12]
+  )*load[$1]+$2
+while $1=$1-12
+
+$2=$2/6
+store[$0=5]=0
+;; ここは本来 store8 だが store の方が短い
+
+do
+  store8[$0=$0-1]=$2%10+48
+  $2=$2/10
+while $0
+
+return 0
+```
 
 # [Whitespace](https://esolang.hakatashi.com/contests/4/submissions/5ae6b4ea1e56ca4c300877cf) (@moratorium08)
 **790** bytes
