@@ -236,6 +236,15 @@ import std.stdio;void main(){int p,x,i;for(int[12]X;readf("%d ",p);)x+=i/9*(X[i]
 🏁🍇🍮z🔷🔡👂🏼🍮a🍺🚂🔪z 0 2 10🍮b🍺🚂🔪z 3 2 10🍮c🍺🚂🔪z 6 2 10🍮z🔷🔡👂🏼🍮d🍺🚂🔪z 0 2 10🍮e🍺🚂🔪z 3 2 10🍮f🍺🚂🔪z 6 2 10🍮z🔷🔡👂🏼🍮g🍺🚂🔪z 0 2 10🍮h🍺🚂🔪z 3 2 10🍮i🍺🚂🔪z 6 2 10🍮z🔷🔡👂🏼🍦j🍺🚂🔪z 0 2 10🍦k🍺🚂🔪z 3 2 10🍦l🍺🚂🔪z 6 2 10🍮a➖a j🍮d➖d j🍮g➖g j🍮b➖b k🍮e➖e k🍮h➖h k🍮c➖c l🍮f➖f l🍮i➖i l😀🔡➗➖➖➖➕➕✖✖a e i✖✖b f g✖✖c d h✖✖a f h✖✖b d i✖✖c e g -6 10🍉
 ```
 
+```
+🍮z🔷🔡👂🏼
+```
+でzに一行の入力を文字列として読み込み、
+```
+🍮a🍺🚂🔪z 0 2 10
+```
+で、zの0文字目から2文字を10進数として評価したintegerをaに格納します。あとはやるだけ。演算子がポーランド記法なのに注意
+
 # [><>](https://esolang.hakatashi.com/contests/4/submissions/5aef18e146e65536c42aeb2a) (@n4o847)
 **68** bytes
 
@@ -281,6 +290,8 @@ mnemoのGUIをクソクソのクソにした完全下位互換。
 ```
 require'matrix';p -Matrix[*$<.map{|l|l.split.map(&:toi)<<1}].det/6
 ```
+
+satosの功績を縮めただけです。
 
 # [gs2](https://esolang.hakatashi.com/contests/4/submissions/5ae6f61fa908156ca618b08c) (@hakatashi)
 **99** bytes
