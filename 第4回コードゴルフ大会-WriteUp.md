@@ -651,3 +651,15 @@ QimGwwAGGwwwmwAiimacwimGwwAGGwwwmwAiiwAfcwwfcwGfcwmfcwWfcGifcGffcGcfcGacwwAfiimw
 
 # [Z80](https://esolang.hakatashi.com/contests/4/submissions/5aec439346e65536c42ae7cb) (@hakatashi)
 **631** bytes
+
+[アセンブリ (320行)](https://gist.github.com/hakatashi/55fd0603b6d45b7213c61af5449fdc76)
+
+しんどい～～～～～～～。
+
+乗算命令も除算命令もないうえにワードサイズが8bitなので、行列式の計算をするためにレジスタ3つの乗算器と除算器を実装する必要がある。
+
+あと、地味に10進数の変換が辛かった⋯⋯。(前回はインターフェースが2進数だったのでだいぶ楽だったんだなあと)
+
+サブルーチンでゴリ推したのでゴルフ的なことは何も考えてない。
+
+~~ところで前回のコードゴルフ大会といいSECCONといい博多市がZ80職人みたいな扱いになってる感~~
