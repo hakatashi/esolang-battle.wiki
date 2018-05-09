@@ -829,6 +829,8 @@ QimGwwAGGwwwmwAiimacwimGwwAGGwwwmwAiiwAfcwwfcwGfcwmfcwWfcGifcGffcGcfcGacwwAfiimw
     * 定数が長いのでそこをなんとかする（ebpは終始9を格納するレジスタとなった）
     * などなど……
 
+もちろん1.から10.までストレートに進んだわけはなくて、4.でアセンブリを最適化してる途中にCのコードが間違ってることに気づき1.からやり直したり2.のオプションを変えてやり直したり、何故か答えが出る前にセグフォで落ちたり何故か入力を取る前にセグフォになったりして提出デバッグがつらかったり……
+
 # [Z80](https://esolang.hakatashi.com/contests/4/submissions/5aec439346e65536c42ae7cb) (@hakatashi)
 **631** bytes
 
