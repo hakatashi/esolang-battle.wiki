@@ -93,10 +93,11 @@ Aliceは楽しい(洗脳済み)
 # [Bash (busybox)](https://esolang.hakatashi.com/contests/4/submissions/5ae863689e9e0247a651726b) (@kurgm)
 **104** bytes
 
-```
+```bash
 tr '
 ' \ |awk '{for(i=9;i;)$i-=$(--i%3+10);print(($2*$4-$1*$5)*$9+($3*$5-$2*$6)*$7+($1*$6-$3*$4)*$8)/6}'
 ```
+最初は`read`と`echo`だけで頑張っていたのだが@taiyoslime氏がこれのもとになるものをDiscordで提供してくれたのでそれを縮めていった。`++`とか`--`のあたりで手元のawkとサーバーの(busyboxの？)awkで挙動が違ってて、環境依存ですねえという感じ。
 
 # [Befunge-98](https://esolang.hakatashi.com/contests/4/submissions/5aef11df46e65536c42aeaf6) (@satos___jp)
 **212** bytes
@@ -136,11 +137,12 @@ for より main 再帰の方が 1byte 少ない。あと、`s` には最初に 1
 # [cmd.exe](https://esolang.hakatashi.com/contests/4/submissions/5ae736a6a908156ca618b15d) (@kurgm)
 **209** bytes
 
-```
+```bat
 set/pq=
 for /f "tokens=1-12 delims=%q:~8,1% " %%a in ("%q%") do set/aa=%%d-%%a,b=%%e-%%b,c=%%f-%%c,d=%%g-%%a,e=%%h-%%b,f=%%i-%%c,g=%%j-%%a,h=%%k-%%b,i=%%l-%%c,v=(a*e*i+b*f*g+c*d*h-a*h*f-b*i*d-c*g*e)/6
 echo %v%
 ```
+@__dAi00氏のを縮めた感じ。入力の改行がCRLFじゃなくてLFなのがつらかったらしい。入力全体が`set/pq=`で`q`に入ってきて、`%q:~8,1%`（入力の先頭から数えて8文字後からの1文字）がLFになっていてそれとスペースを区切り文字にして`for /f`で分解してる感じ（だと思います）。
 
 # [Convex](https://esolang.hakatashi.com/contests/4/submissions/5aeb3bf2580258102f2196b6) (@moratorium08)
 **121** bytes
@@ -152,16 +154,18 @@ echo %v%
 # [Crystal](https://esolang.hakatashi.com/contests/4/submissions/5ae9aea733be91716be5ff62) (@kurgm)
 **105** bytes
 
-```
+```crystal
 a=`dd`.split.map &.to_i;p (0..8).map{|z|z/6*(a[z]-=a[z+3])*(a[s=3+-~z%3]*a[t=-~s%3]-a[s-3]*a[t+3])}.sum/6
 ```
+@taiyoslime氏のコードを縮めた。`` `dd` ``でddコマンドを呼んだ出力が得られて、要するに標準入力の全体がとれる。1行下を引いていって、1〜3行目の行列式を3行目に関する余因子展開で計算。
 
 # [C# (Mono)](https://esolang.hakatashi.com/contests/4/submissions/5af0667c4087351ef652d03c) (@kurgm)
 **196** bytes
 
-```
+```csharp
 using static System.Console;class _{static void Main(){int x=0,i=0;for(int[]X=new int[12];i<12;Read())x+=i/9*(X[i]=Read()*10+Read()-X[i%3])*(X[++i%3+3]*X[-~i%3+6]-X[i%3+6]*X[3-~i%3]);Write(x/6);}}
 ```
+入力は一文字ずつ読んでいく方式。1行目を2〜4行目から引いて、2〜4行目の行列式を4行目に関する余因子展開で計算。
 
 # [Cubix](https://esolang.hakatashi.com/contests/4/submissions/5aec57ac46e65536c42ae846) (@kuromunori)
 **223** bytes
@@ -214,9 +218,10 @@ U @ O n , 6 + p . . . . . . . . . . . . . . . . . . . .
 # [D (DMD)](https://esolang.hakatashi.com/contests/4/submissions/5af0682e4087351ef652d057) (@kurgm)
 **145** bytes
 
-```
+```d
 import std.stdio;void main(){int p,x,i;for(int[12]X;readf("%d ",p);)x+=i/9*(X[i]=p-X[i%3])*(X[++i%3+3]*X[p=-~i%3+6]-X[i%3+6]*X[p-3]);write(x/6);}
 ```
+1行目を2〜4行目から引いて、2〜4行目の行列式を4行目に関する余因子展開で計算。変数宣言を短くするため意味が違うところで`p`を使いまわしている。
 
 # [Element](https://esolang.hakatashi.com/contests/4/submissions/5aea122733be91716be60124) (@kuromunori)
 **122** bytes
@@ -302,20 +307,22 @@ satosの功績を縮めただけです。
 # [Java](https://esolang.hakatashi.com/contests/4/submissions/5af067274087351ef652d043) (@kurgm)
 **230** bytes
 
-```
+```java
 import java.util.*;interface A{static void main(String[]a){int i=0,x=0,X[]=new int[12];for(Scanner s=new Scanner(System.in);i<12;)x+=i/9*(X[i]=s.nextInt()-X[i%3])*(X[++i%3+3]*X[-~i%3+6]-X[i%3+6]*X[3-~i%3]);System.out.print(x/6);}}
 ```
+`class A{public static void main`より`interface A{static void main`の方が3文字短くて済む（@taiyoslime氏が縮めてくれた）。1行目を2〜4行目から引いて、2〜4行目の行列式を4行目に関する余因子展開で計算。
 
 # [Kotlin](https://esolang.hakatashi.com/contests/4/submissions/5aebb621589a8828176dbcae) (@kurgm)
 **205** bytes
 
-```
+```kotlin
 import java.util.*
 fun main(a:Array<String>){val s=Scanner(System.`in`)
 val X=IntArray(12)
 print((0..11).sumBy{i->X[i]=s.nextInt()-X[i%3]
 i/9*X[i]*(X[(i+1)%3+3]*X[(i+2)%3+6]-X[(i+1)%3+6]*X[(i+2)%3+3])}/6)}
 ```
+JavaをKotlinに変換したやつを縮めていった。`-~i`とかは`-i.inv()`になって長くなったので仕方なく`(i+1)`に。あとは複数の変数宣言がまとめられないので変数はむやみに増やさないほうがよさそう。
 
 # [Labyrinth](https://esolang.hakatashi.com/contests/4/submissions/5ae970e58ee5620eba1f38ca) (@moratorium08)
 **630** bytes
@@ -327,10 +334,21 @@ i/9*X[i]*(X[(i+1)%3+3]*X[(i+2)%3+6]-X[(i+1)%3+6]*X[(i+2)%3+3])}/6)}
 # [LLVM IR](https://esolang.hakatashi.com/contests/4/submissions/5aebe9d4763aa25ae31ec1fc) (@kurgm)
 **1056** bytes
 
+次のC言語を`clang -S -emit-llvm hoge.c`とかやって出てきたものを短くした。
+```c
+int a,b,c,d,e,f,g,h,i,j,k,l;
+int main(){
+  scanf("%d%d%d%d%d%d%d%d%d%d%d%d",&j,&k,&l,&a,&b,&c,&d,&e,&f,&g,&h,&i);
+  a-=j;b-=k;c-=l;d-=j;e-=k;f-=l;g-=j;h-=k;i-=l;
+  printf("%d",(a*(e*i-h*f)+b*(f*g-i*d)+c*(d*h-g*e))/6);
+}
+```
+
+
 # [Lua](https://esolang.hakatashi.com/contests/4/submissions/5ae90b2b8ee5620eba1f36e7) (@kurgm)
 **129** bytes
 
-```
+```lua
 X={}
 for i=-3,8 do
 X[i]=io.read"*n"-(X[i%3-3]or 0)
@@ -340,6 +358,9 @@ x=i>5 and x+X[i]*(X[p]*X[q+3]-X[q]*X[p+3])or 0
 end
 print(x//6)
 ```
+1行目を2〜4行目から引いて、2〜4行目の行列式を4行目に関する余因子展開で計算。
+
+Luaには配列は無く、キーが数値であるハッシュテーブルとして済ませているらしい。ので、負数をインデックスにして1行目を格納することができる（その方が、行列式の計算で2行目にアクセスするときに3で割った余りに3を足したりする必要がなく、字数削減になる）。
 
 # [Make](https://esolang.hakatashi.com/contests/4/submissions/5aebf7e546e65536c42ae6b6) (@satos___jp)
 **1956** bytes
@@ -374,31 +395,37 @@ console.log(s/6)}}}
 # [Node.js](https://esolang.hakatashi.com/contests/4/submissions/5aec785246e65536c42ae8b2) (@kurgm)
 **139** bytes
 
-```
+```js
 for(a=(""+require("fs").readFileSync(z=v=0)).split(/\s/);z<9;)v+=(a[z]-=a[z+3])*(z++>5&&a[3+z%3]*a[t=-~z%3]-a[z%3]*a[t+3]);console.log(v/6)
 ```
+1行下を引いていって、1〜3行目の行列式を3行目に関する余因子展開で計算。
+
 
 # [OCaml](https://esolang.hakatashi.com/contests/4/submissions/5ae925178ee5620eba1f3757) (@kurgm)
 **185** bytes
 
-```
+```ocaml
 let s=Scanf.scanf"%d %d %d ";;s(fun j k l->let q p=s(fun x y z->p(x-j)(y-k)(z-l))in q(fun a b c->q(fun d e f->q(fun g h i->Printf.printf"%d"((a*e*i+b*f*g+c*d*h-a*h*f-b*i*d-c*g*e)/6)))))
 ```
+終始安全地帯にあった言語なのでもっと短くなるかもしれない。
 
 # [Perl](https://esolang.hakatashi.com/contests/4/submissions/5aea640b9626cd38b3f3350d) (@kurgm)
 **106** bytes
 
-```
+```perl
 @z=glob`dd`;$A+=(@z[$_]-=@z[$_+3])*($_>5&&@z[++$_%3+3]*@z[++$_%3]-@z[$_%3+3]*@z[--$_%3])for 0..8;print$A/6
 ```
+@taiyoslime氏が書いたのを少し短くした。1行下を引いていって、1〜3行目の行列式を3行目に関する余因子展開で計算。
 
 # [PHP 7.0](https://esolang.hakatashi.com/contests/4/submissions/5af067974087351ef652d049) (@kurgm)
 **165** bytes
 
-```
+```php
 <?php
 for($x=[],$i=5;--$i;)$x=array_merge($x,fgetcsv(STDIN,9," "));for(;$i<9;)$a+=($i>5)*($x[$i]-=$x[$i+3])*($x[3-~$i%3]*$x[$t=~-$i%3]-$x[++$i%3]*$x[$t+3]);echo$a/6;
 ```
+1行下を引いていって、1〜3行目の行列式を3行目に関する余因子展開で計算。
+
 
 # [Piet](https://esolang.hakatashi.com/contests/4/submissions/5aea85bd9626cd38b3f33556) (@satos___jp)
 **474** bytes
@@ -433,14 +460,19 @@ O l - z = O k - y = O j - x =
 O l - Z = O k - Y = O j - X =
 O l - x Y * X y * - * \ O k - z X * Z x * - * \ O j - y Z * Y z * - * \ [ + + 6 //
 ```
+スタックとレジスタがある逆ポーランド記法の言語。`read read read read + + + "%d%d" ↔`で入力4行をつなげたものから数字2文字を検索した結果が得られる（正確には、スタックの一番上の要素として新しい配列が積まれていて、その配列の中身は12個の文字列になっている）。そこから`O`で1つずつpopしてレジスタのl, k, j, z, y, x, Z, Y, Xに代入していき、計算をする。
 
 # [Ruby 2.5.0](https://esolang.hakatashi.com/contests/4/submissions/5ae96dd58ee5620eba1f38c5) (@kurgm)
 **65** bytes
 
-```
+```rb
 require'matrix'
 p Matrix[*$<.map{|l|eval"a=1,"+l.split*?,}].det/6
 ```
+
+ライブラリがあるのが強いよねという話を会場で小耳に挟んだのでそれをヒントにした。
+
+`$<.map`で入力を1行ずつ処理する。`l.split`で空白で区切って（この時点ではStringの配列）、`?,`（`","`と同じ）で連結（`*`）して、`a=1,`とつなげてevalするとFixnumの配列が得られる（`a=`は文法上必要なだけで、`a`自体は使わない）。入力の3x4行列の左に[1, 1, 1, 1]の転置をつなげた4x4行列の行列式÷6を出力する。
 
 # [Ruby 0.49](https://esolang.hakatashi.com/contests/4/submissions/5ae778b8a908156ca618b20f) (@kcz146)
 **136** bytes
@@ -456,9 +488,10 @@ echo $s'"))
 # [Rust](https://esolang.hakatashi.com/contests/4/submissions/5af0690a4087351ef652d063) (@kurgm)
 **233** bytes
 
-```
+```rust
 use std::io::*;fn main(){let mut b=[0;36];stdin().read(&mut b);let mut m=[0;12];print!("{}",(0..12).fold(0,|x,i|{m[i]=b[i*3]as i32*10+b[i*3+1]as i32-m[i%3];x+i as i32/9*m[i]*(m[(i+1)%3+3]*m[(i+2)%3+6]-m[(i+1)%3+6]*m[(i+2)%3+3])})/6)}
 ```
+入力を1文字ずつ読んでいく方式。1行目を2〜4行目から引いて、2〜4行目の行列式を4行目に関する余因子展開で計算。
 
 # [SQLite3](https://esolang.hakatashi.com/contests/4/submissions/5aef04a846e65536c42aeacf) (@satos___jp)
 **489** bytes
@@ -561,11 +594,12 @@ print((x[0]*(x[5]*x[7]-x[4]*x[8])+x[1]*(x[3]*x[8]-x[5]*x[6])+x[2]*(x[4]*x[6]-x[3
 # [Verilog (Icarus Verilog)](https://esolang.hakatashi.com/contests/4/submissions/5ae9bb7d33be91716be5ffa3) (@kurgm)
 **193** bytes
 
-```
+```verilog
 module m;integer X[0:11],v,s;initial begin
 for(v=0;$fscanf(1<<31,"%d",X[v]);v+=1)X[v-3]-=X[v];s=0;for(v=11;v>2;v-=3)s+=X[v-5]*(X[v%9]*X[(v+2)%9]-X[(v-1)%9]*X[(v+3)%9]);$write(s/6);end
 endmodule
 ```
+1行下を引いていって，1〜3行目の行列式を1列目に関する余因子展開で計算。最初`v[-3]`〜`v[-1]`に代入してるけどなぜかエラー出ないんだよな……？
 
 # [Vim](https://esolang.hakatashi.com/contests/4/submissions/5ae9dd6833be91716be6005b) (@lip_of_cygnus)
 **183** bytes
@@ -717,9 +751,83 @@ return 0
 ```
 QimGwwAGGwwwmwAiimacwimGwwAGGwwwmwAiiwAfcwwfcwGfcwmfcwWfcGifcGffcGcfcGacwwAfiimwWfiGafaGcfiGiiWffwwfiimGifiGffaGafiwmiWffwGfiimwmfiGcfaGffiwWiWiWimfiAWGaGmmFimmaAWGafffWwfiWfaGaGmmFimmaAWGaiAfWwfiWGiGWmciiGaiiGaGmiimcwAGmGfwWimcAiWwfiWiWimGWmiwWGmimfwiWfFmcwWwAwmimiWfFmamiGwGamFimiWiWQwwAwZwZcwcaww
 ```
+アルファベットが文字幅をもとに0〜9に対応付けられていて、0〜9が各種コマンドや制御構文などと対応付けられている言語。
+
+これはかなりクソをやっていて、
+```py
+(lambda*s:(lambda a,b,c,d,e,f,g,h,i:a*(e*i-h*f)+b*(f*g-i*d)+c*(d*h-g*e))(*[s[i+3]-s[i%3]for i in range(9)]))(*map(int,open(0).read().split()))
+```
+という文字列をpushして、Python evalしたのを6で整数除算して出力している。（安全地帯だったし最後の方にとったのでやっつけ）
 
 # [x86 Assembly (nasm)](https://esolang.hakatashi.com/contests/4/submissions/5af069cd4087351ef652d06a) (@kurgm)
 **220** bytes
+
+アセンブリとは……？という感じですが。。。
+
+1. C言語を書きます
+    ```c
+    #define read(fd, buf, count) __asm__ __volatile__(\
+      "int $0x80"\
+      : "=a" (ret)\
+      : "a" (3), "b" (fd), "c" (buf), "d" (count)\
+    )
+    #define write(fd, buf, count) __asm__ __volatile__(\
+      "int $0x80"\
+      : "=a" (ret)\
+      : "a" (4), "b" (fd), "c" (buf), "d" (count)\
+    )
+    #define exit(error_code) __asm__ __volatile__(\
+      "int $0x80"\
+      :\
+      : "a" (1), "b" (error_code)\
+    )
+
+    void start() {
+      int X__[15] = {0};
+      int ret;
+      int i = 0;
+      int *X = X__ + 3;
+      int s = 0;
+      char buf[36];
+      read(0, buf, 36);
+      for (i = 0; i < 12; i++) {
+        X[i - 3] -= X[i] = buf[i * 3] * 10 + buf[i * 3 + 1];
+      }
+      for (i -= 3; (i -= 3) > -3;) {
+        s += X[i] * (
+          X[(i + 7) % 9] * X[(i + 5) % 9]
+          - X[(i + 4) % 9] * X[(i + 8) % 9]
+        );
+      }
+      s /= 6;
+      for (i = 5; i--; s /= 10) {
+        buf[i] = '0' + s % 10;
+      }
+      write(1, buf, 5);
+      exit(0);
+    }
+    ```
+2. `clang -S -masm=intel -m32 -mno-sse -O1 -fno-stack-protector hoge.c` でIntel構文のアセンブリにします
+3. nasmが読めるように`ptr`を消したり要らない情報（`##`から始まるコメントとか）を削ったりします
+4. アセンブリショートコーディングをします
+    * たとえば割り算（と剰余）がimulとmovとshrとaddと云々を組み合わせたものに最適化されてるので素直にdivに置き換える
+    * `lea ecx,[ecx+4*ecx]`とかは`lea ecx,[5*ecx]`の方が短い
+    * `xor ebx,ebx`とかは`mov ebx,0`の方が短い
+    * スタック領域の初期化は特にしなくても大丈夫（正しい答えが出る）っぽい……？ので消す
+    * exitしなくてもSegmentation Faultで落ちてくれるのでwriteのシステムコールから後ろを消す
+    * `push ebp`，`mov ebp,esp`のくだりも要らないので消す
+    * などなど……
+
+    それでも赤チームには届かないのでつらいなあという感情になります
+5. C言語の`char main[]="\xeb\xfe〜〜";`みたいに``db`\xeb\xfe〜〜` ``みたいに機械語バイナリで書いてったら短いのでは？:thinking:ということに気づきます
+6. 3.で消した`ptr`を戻して`clang -masm=intel -m32 -c hoge.s`でアセンブルします
+7. hoge.oから必要な部分を取り出してnon-printableな文字をエスケープしたものを得ますがそれでも赤チームには届かないのでつらいなあという感情になります
+8. というか何故か答えが変わってるので逆アセンブルして目で比較したところ4.で書き換えた`lea ecx,[5*ecx]`が`lea ecx,[8*ecx]`になっていることを発見して修正します（は〜〜〜）
+9. エスケープする必要があるのはヌル文字（`\0`）と改行（`\n`）とバックスラッシュ（`\\`）だけだと判明して、赤チームに勝ちます
+10. バイナリショートコーディングをします
+    * やっぱり`mov ebx,0`より`xor ebx,ebx`の方が短い
+    * 定数が長いのでそこをなんとかする（ebpは終始9を格納するレジスタとなった）
+    * などなど……
 
 # [Z80](https://esolang.hakatashi.com/contests/4/submissions/5aec439346e65536c42ae7cb) (@hakatashi)
 **631** bytes
