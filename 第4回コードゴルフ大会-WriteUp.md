@@ -374,6 +374,7 @@ Luaには配列は無く、キーが数値であるハッシュテーブルと�
 ```
 whenq is0{r=48s=10p=reada x=(r-(ordp[1]))+s*(r-(ordp))y=(r-(ordp[4]))+s*(r-(ordp[3]))z=(r-(ordp[7]))+s*(r-(ordp[6]))a=x+((ordp[s])-r)+s*((ordp[9])-r)b=y+((ordp[13])-r)+s*((ordp[12])-r)c=z+((ordp[16])-r)+s*((ordp[15])-r)d=x+((ordp[19])-r)+s*((ordp[18])-r)e=y+((ordp[22])-r)+s*((ordp[21])-r)f=z+((ordp[25])-r)+s*((ordp[24])-r)g=x+((ordp[28])-r)+s*((ordp[27])-r)h=y+((ordp[31])-r)+s*((ordp[30])-r)i=z+((ordp[34])-r)+s*((ordp[33])-r)j=a*e*i m=a*f*h k=b*f*g n=b*d*i l=c*d*h o=c*e*g p=m+n+o q=(j+k+l-p)/6}print q=0
 ```
+ある条件を満たしたらそのコードを実行するイベント駆動型言語。今回は1つのwhen文に必要な命令を全部書けば問題なく動作した。標準入力は文字列として取得されるがord命令でその文字のコードが整数値として返されるので48を引くことで実際の値を得ることができる。四則演算が完全ではないので一旦別の変数に値を保存してから計算する必要がある。
 
 # [Minus](https://esolang.hakatashi.com/contests/4/submissions/5aebd5f7589a8828176dbd04) (@kuromunori)
 **2406** bytes
