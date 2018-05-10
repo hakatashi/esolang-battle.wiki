@@ -621,8 +621,29 @@ endmodule
 000000b0  29 2f 36 0a 1b 5a 5a                              |)/6..ZZ|
 000000b7
 ```
+
 @hakatashiのコードを改良しただけです。
 
+## 補足 (@hakatashi)
+
+最初@momochiが提出したコードが
+
+```
+:let l=[]
+:for i in range(4)
+for c in split(getline(i+1),'\_s')
+call add(l,str2nr(c))
+endfor
+call setline(i+1,'')
+endfor
+:for i in range(9)
+let l[i+3]-=l[i%3]
+endfor
+:call setline(1, (l[3]*l[7]*l[11]+l[6]*l[10]*l[5]+l[9]*l[4]*l[8]-l[5]*l[7]*l[9]-l[8]*l[10]*l[3]-l[11]*l[4]*l[6])/6)
+ZZ
+```
+
+で、[`<Visual>J`](http://vim-jp.org/vimdoc-ja/change.html#v_J)や[`<C-R>=`](http://vim-jp.org/vimdoc-ja/change.html#quote_=)などを使って自明に縮む部分があったのでロジックはそのままで数十バイトほど縮めた。安全地帯だったので適当なタイミングで打ち止めた。プロVimmerならもっと縮むはず。
 
 # [wake](https://esolang.hakatashi.com/contests/4/submissions/5af0669d4087351ef652d03e) (@satos___jp)
 **3408** bytes
