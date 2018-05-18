@@ -424,6 +424,11 @@ Luaには配列は無く、キーが数値であるハッシュテーブルと�
 # [Make](https://esolang.hakatashi.com/contests/4/submissions/5aebf7e546e65536c42ae6b6) (@satos___jp)
 **1956** bytes
 
+Makeは文字列置換系言語なので、1進数表現で計算させると楽。
+で、今回は整数を扱うので自然数の組で表現するが、そのままだと計算が進むにつれて値が爆発的に大きくなり、計算時間がかかりすぎるので
+適宜正規化を施してやる必要がある。
+
+
 # [Maybe Later](https://esolang.hakatashi.com/contests/4/submissions/5af04f2e4087351ef652cf5c) (@lip_of_cygnus)
 **508** bytes
 
