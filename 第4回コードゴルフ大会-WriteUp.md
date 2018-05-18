@@ -120,6 +120,13 @@ befungeが見えたのが残り1日程度で、時間的に青チームと戦う
 # [Brainfuck (esotope)](https://esolang.hakatashi.com/contests/4/submissions/5aebc1f2589a8828176dbcc5) (@satos___jp)
 **31029** bytes
 
+コード生成に使ったプログラムです。
+
+https://gist.github.com/satos---jp/45cb82b84af41e8cc9c78dd02b07e68b
+
+esotopeは各セルが256で一周するので""多倍長整数""を実装することになりました。
+あといいインタプリタが見当たらなかったので自分でインタプリタを書いた。(結果的にこれでだいぶ楽になった)
+
 # [C (GCC)](https://esolang.hakatashi.com/contests/4/submissions/5ae9bbb333be91716be5ffa5) (@n4o847)
 **116** bytes
 
