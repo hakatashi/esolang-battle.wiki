@@ -735,6 +735,9 @@ ZZ
 # [wake](https://esolang.hakatashi.com/contests/4/submissions/5af0669d4087351ef652d03e) (@satos___jp)
 **3408** bytes
 
+Makeを更にシンプルにした言語。整数演算が標準ライブラリについている!!ので今回のお題も苦しむことなく書けた(僕が書いたのは最初の4行だけ)。いい言語。
+
+
 # [WebAssembly Text Format](https://esolang.hakatashi.com/contests/4/submissions/5aec292846e65536c42ae75b) (@n4o847)
 **1171** bytes
 
