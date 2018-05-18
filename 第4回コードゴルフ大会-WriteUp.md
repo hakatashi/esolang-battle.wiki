@@ -495,6 +495,11 @@ for($x=[],$i=5;--$i;)$x=array_merge($x,fgetcsv(STDIN,9," "));for(;$i<9;)$a+=($i>
 # [Piet](https://esolang.hakatashi.com/contests/4/submissions/5aea85bd9626cd38b3f33556) (@satos___jp)
 **474** bytes
 
+コード長で争うことはなさそうな位置にあったのでBefungeと同様ざっと書いた。
+プログラム自体はBefungeよりも更に愚直にコピペして書いたかんじ。
+(個人的には、.pngショートコーディング戦争もみてみたかったが、それはそれで闇が深そう)
+
+
 # [PowerShell](https://esolang.hakatashi.com/contests/4/submissions/5ae966db8ee5620eba1f3896) (@kuromunori)
 **156** bytes
 
