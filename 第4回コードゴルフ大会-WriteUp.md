@@ -600,6 +600,9 @@ select (m*(q*u-t*r)+n*(r*s-p*u)+o*(p*t-s*q))/6 from b
 
 ```
 
+SQLはチューリング完全(cf. https://qiita.com/utgwkk/items/20e887645da18e460fee )なので当然三角錐の体積が計算できる
+
+
 # [STOP](https://esolang.hakatashi.com/contests/4/submissions/5aeb2d1f580258102f219630) (@akouryy1)
 **1155** bytes
 
@@ -661,6 +664,22 @@ print((x[0]*(x[5]*x[7]-x[4]*x[8])+x[1]*(x[3]*x[8]-x[5]*x[6])+x[2]*(x[4]*x[6]-x[3
 恐ろしいことにソースコードの何行目でエラーが起きてるかも教えてくれない。
 # [Unlambda](https://esolang.hakatashi.com/contests/4/submissions/5ae73c62a908156ca618b16e) (@satos___jp)
 **36027** bytes
+
+今回のコードゴルフのために用意しておいた( http://satos.hatenablog.jp/entry/2018/04/23/235547 )ので容易に取ることができた。
+
+今回のコンパイル元はこれ
+```
+	 (z. ri. ad. sb. ml. (a1. a2. a3. b1. b2. b3. c1. c2. c3. d1. d2. d3. 
+	 	(p1. p2. p3. q1. q2. q3. r1. r2. r3.
+		 	$print_int 
+		 		(($divmod (ad (ad 
+		 			(sb (ml (ml p1 q2) r3) (ml (ml p1 q3) r2))
+		 			(sb (ml (ml p2 q3) r1) (ml (ml p2 q1) r3)))
+		 			(sb (ml (ml p3 q1) r2) (ml (ml p3 q2) r1))
+		 		) *6) (a. b. a))
+	 	) (sb b1 a1) (sb b2 a2) (sb b3 a3) (sb c1 a1) (sb c2 a2) (sb c3 a3) (sb d1 a1) (sb d2 a2) (sb d3 a3)
+	 ) (ri z) (ri z) (ri z) (ri z) (ri z) (ri z) (ri z) (ri z) (ri z) (ri z) (ri z) (ri z)) *0 $read_int $add $sub $mult
+```
 
 # [Verilog (Icarus Verilog)](https://esolang.hakatashi.com/contests/4/submissions/5ae9bb7d33be91716be5ffa3) (@kurgm)
 **193** bytes
