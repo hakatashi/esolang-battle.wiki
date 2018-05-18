@@ -111,6 +111,9 @@ v   v        <
 
 ```
 
+befungeが見えたのが残り1日程度で、時間的に青チームと戦うことにはならないだろうと思ったのでとりあえず動くコードを提出。
+わりと見た目どおりの直観的なコード。(ところでbefungeのよいonlineインタプリタが見当たらないんですが誰か知りませんか)
+
 # [Brainfuck (BFI)](https://esolang.hakatashi.com/contests/4/submissions/5ae881cf8ee5620eba1f3531) (@akouryy1)
 **6456** bytes
 
