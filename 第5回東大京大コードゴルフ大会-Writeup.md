@@ -2136,7 +2136,7 @@ _start:
   jnz .putk                     ; Tの真下まで来たら終わり
 ```
 
-ショートジャンプの距離が10(LF)や13(CR)になるとnasmのソースコード上でエスケープが必要になるので，命令を並べ替えたりしている．
+ショートジャンプの距離が10(LF)や13(CR)になるとnasmのソースコードに文字列として埋め込む際にエスケープが必要になるので，命令を並べ替えたりしている．
 
 # [Z80](https://esolang.hakatashi.com/contests/5/submissions/5d09030dd8e830760ca7f2fb) (@drafear, 57 bytes)
 
