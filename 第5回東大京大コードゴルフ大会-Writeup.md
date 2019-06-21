@@ -1768,6 +1768,29 @@ while($c=fgetc(STDIN))echo(1>$x=$c>S?:++$x%51-($c>J)*51)?:$c;
 
 ![](https://i.imgur.com/r57hB5W.png)
 
+基本的に、入力を1文字ずつ取って逐次出力していくスタイル。
+- デカい黒ブロックの上側: Txを取っている。
+- デカい黒の右側辺り: 改行が来るまで空ループ。
+- 下半分くらい:
+  - 右端: Txに到達したかどうか判定。
+  - 左側(Tx来た場合): `$`(6^2)を出力して改行まで空ループ。
+  - 右下(x<Tx): 空白か`K`か判定。
+    - 空白なら右端に戻る。
+    - `K`なら小さい黒2つの隙間を潜ってpoint(3)で左に出る。
+- デカい黒直下: `$`を`Tx - Kx - 1`個出して終了。
+
+[前回](https://github.com/wass88/esolang-battle-0-archive/blob/master/writeup.md#piet-254b-dnek_)はgifよりpngの方が4バイトくらい軽かったのでpngで出したが、今回はgifの方が素で7バイト軽かったのでgifで出した。
+
+今回みたいに中身がスカスカだとgifの方が良いのだろうか。知らんけど。
+また、pietでよく使われる処理系であるnpietは、gifの後ろ2バイトが無くても読んでくれるので削る。
+
+あと、同じ色が横に繋がっていると圧縮されやすいっぽいのでなるべくそうしておく。
+
+また、Pietの色は全部で20色あるが、16色に絞ると2^4になってカラーマップのバイト数が大幅に減るので、もし抜かれたらやろうと思っていた。
+
+でも結局対戦相手が居なかったのでちょっと寂しかった。
+[Pietron](https://github.com/dnek/pietron)あるから使ってね。
+
 # [PowerShell](https://esolang.hakatashi.com/contests/5/submissions/5d092be9d8e830760ca7f514) (@k_hanazuki, 72 bytes)
 
 ```
