@@ -487,6 +487,13 @@ if not %i% == %tl% (
 qN%{\_o\No® *K"ø_,{\® *T"ø,\_,@\-KK+c*+o}&;}*
 ```
 
+攻められなかったのでgolfはしていない。
+1. Kが出現するまでfoldを使って1行目を出力
+2. Kのある行にきたなら、K + ord(26)*(len(Tのほうの文字列)-len(Kのほうの文字列)) を出力
+をしている。
+
+公式ドキュメントだけでは挙動がわかりにくいので(https://github.com/ZekNikZ/Convex/blob/master/src/src/gamrcorps/convex/Ops.java) を読むとよい。
+
 # [copos (Ruby)](https://esolang.hakatashi.com/contests/5/submissions/5d09e36fd8e830760ca7f8cd) (@akouryy1, 2848 bytes)
 
 <details>
