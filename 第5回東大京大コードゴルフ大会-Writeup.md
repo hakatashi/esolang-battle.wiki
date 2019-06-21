@@ -1196,6 +1196,21 @@ e"(K) |(T%D\{50}) ""$2T$1
 interface A{static void main(String[]a)throws Exception{for(int d=1,c;(c=System.in.read())>0;d=c>83?1:(d-c%2*51+1)%51)System.out.write(d<1?35:c);}}
 ```
 
+このコードで用いられているアルゴリズムを勝手に [#algo-blue-cd](#algo-blue-cd) と命名する。
+
+### #algo-blue-cd
+<span id="algo-blue-cd"></span>
+
+言語によって細かい違いはあるが本質は同じ。
+
+* `d = 1` とする。
+* 各入力文字 `c` について以下を繰り返す。
+  * `c == 'T'` なら `d = 0` とする。`c == 'K'` なら `d -= 51` とする。
+  * `d < 1` なら非空白文字を、そうでないなら `c` を出力する。
+  * `d = (d + 1) % 51` とする。ただしここの `%` は `-10 % 51 == -10` なる剰余である。
+
+こうすると `k` は `T` までは正であり、`T` を読み込んでから `K` までは51文字ごとに0でそれ以外は正となり、また `K` からは `T` の列までは負、`T` の列で0、`T` の列より後では正となる。
+
 # [Jelly](https://esolang.hakatashi.com/contests/5/submissions/5d0c74cc3e87f331d391701c) (@akouryy1, 37 bytes)
 
 ```
