@@ -396,8 +396,8 @@ a,c[99];main(i){for(;putchar(a=c[++i%51]|=getchar()|a&1)%9;);}
 
 このコードで用いられているアルゴリズムを [#algo-blue-ac](#algo-blue-ac) と呼ぶことにする。
 
-### #algo-blue-ac
 <span id="algo-blue-ac"></span>
+### #algo-blue-ac
 
 言語によって細かい違いはあるが本質は同じ。
 
@@ -1060,8 +1060,6 @@ s=scanl1
        . . . . . . .
 ```
 
-[#algo-blue-ac](#algo-blue-ac)
-
 <details><summary>擬似コード</summary>
 
 ```
@@ -1223,8 +1221,8 @@ interface A{static void main(String[]a)throws Exception{for(int d=1,c;(c=System.
 
 このコードで用いられているアルゴリズムを勝手に [#algo-blue-cd](#algo-blue-cd) と命名する。
 
-### #algo-blue-cd
 <span id="algo-blue-cd"></span>
+### #algo-blue-cd
 
 元々はCの旧最短コードで使用したアルゴリズム。言語によって細かい違いはあるが本質は同じ。
 
