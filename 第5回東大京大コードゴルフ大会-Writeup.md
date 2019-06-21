@@ -1132,6 +1132,8 @@ s=scanl1
        . . . . . . .
 ```
 
+![](https://i.imgur.com/ZFA5sWq.png)
+
 <details><summary>擬似コード</summary>
 
 ```
