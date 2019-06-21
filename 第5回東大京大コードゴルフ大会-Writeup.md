@@ -1159,6 +1159,45 @@ R.>U
 
 ```
 
+<details><summary>擬似コード</summary>
+
+```
+a[1..51], b[1..51], c[1..51], i = 0
+
+while(true) {
+  i += 1
+  if(a[i] > 0) {
+    putchar(getchar() + 1)
+    continue
+  }
+  c[i] = 0
+  a[i] = getchar()
+
+  b[i] = c[i] = a[i]
+  a[i] = 0
+  b[i] -= 4
+  switch(b[i] % 6) {
+    case 0: # '\n'
+      putchar(c[i])
+      while(c[i]) --i /* i = 0 */
+    case 2: # 'T'
+      ++a[i]
+      putchar(c[i])
+    case 4: # ' '
+      putchar(c[i])
+    case 5: # 'K'
+      while(!a[i]) putchar(c[i] + 1)
+      putchar(c[i])
+      exit
+  }
+}
+```
+</details>
+
+入力の6による剰余をとって短縮した。
+擬似コードの変数はメモリ上では `a[0], b[0], c[0], a[1], b[1], c[1], ..., a[51], b[51], c[51]` の順に並んでいる。
+
+
 # [moo](https://esolang.hakatashi.com/contests/5/submissions/5d0bdc297fbce21c77a65d46) (@n4o847, 37 bytes)
 
 ```
