@@ -1642,6 +1642,8 @@ d-e回『xへkを表示』を繰り返
 終了』を繰り返
 ```
 
+日本語なので読めますよね。
+
 (@akouryy1: 文字コードをUTF-8からShift-JISに変更して短縮した。)
 
 # [Python 3](https://esolang.hakatashi.com/contests/5/submissions/5d07d62430d9ea3163337d69) (@nonylene @paradigm_9, 65 bytes)
