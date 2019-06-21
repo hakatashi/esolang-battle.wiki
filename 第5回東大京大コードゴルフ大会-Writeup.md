@@ -394,7 +394,7 @@ a,c[99];main(i){for(;putchar(a=c[++i%51]|=getchar()|a&1)%9;);}
 ```
 
 
-このコードで用いられているアルゴリズムを勝手に [#algo-blue-ac](#algo-blue-ac) と命名する。
+このコードで用いられているアルゴリズムを [#algo-blue-ac](#algo-blue-ac) と呼ぶことにする。
 
 ### #algo-blue-ac
 <span id="algo-blue-ac"></span>
@@ -696,7 +696,7 @@ using S=System.Console;class A{static void Main(){for(int d=1,c;(c=S.Read())>0;d
 import std.stdio;void main(){int[99]c;for(int a,i;putchar(a=c[++i%51]|=getchar()|a&1)%9;){}}
 ```
 
-[#algo-blue-ac](#algo-blue-ac)
+See [#algo-blue-ac](#algo-blue-ac).
 
 # [Element](https://esolang.hakatashi.com/contests/5/submissions/5d08a7a3d8e830760ca7ee45) (@drafear, 46 bytes)
 
