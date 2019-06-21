@@ -1419,6 +1419,7 @@ $t,$s=$input|% TrimEnd
 "$t
 "*$s.Count+$s[-1].PadRight($t.Length,75)|echo
 ```
+入力は行分割された状態で`$input`から取れる．`Array`の`Length`には`Count`という別名がつけられている．`echo`にはパイプで渡すと得．
 
 # [PPAP](https://esolang.hakatashi.com/contests/5/submissions/5d088023d8e830760ca7ed04) (@k_hanazuki, 249 bytes)
 
