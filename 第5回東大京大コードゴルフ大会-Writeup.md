@@ -2101,7 +2101,7 @@ GAWiMQwwAQQwwwMwAiiMMcwiiQfQwQWwwwAQwMaiMiWfFwawaMawWMFQaMFwWQQwawaiMiQMfiQfcMMi
 ```
   global _start
 _start:
-  ;; ediには初期状態で正の大きい値が入っている
+  ;; ediには初期状態で大きい値が入っている
 .loop:
   ;; 小さい即値をレジスタに入れるのはpush/popが安い
   push 3
