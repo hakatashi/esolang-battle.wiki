@@ -271,6 +271,8 @@ h}
 g'
 ```
 
+[sed](#sed-n4o847-38-bytes) を参照。
+
 # [Bash (pure)](https://esolang.hakatashi.com/contests/5/submissions/5d09cd26d8e830760ca7f8a5) (@akouryy1, 本質:@drafear, 83 bytes)
 
 ```
