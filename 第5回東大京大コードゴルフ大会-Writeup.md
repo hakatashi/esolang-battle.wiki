@@ -1727,7 +1727,7 @@ return d<1 ?"a":$0}))}
 
 あまり知らない言語で無駄な記述も残っているがよいアルゴリズム([#algo-blue-cd](#algo-blue-cd))に助けられてなんとか最短を取れた。
 
-# [Tetris](https://esolang.hakatashi.com/contests/5/submissions/5d0ba4d77fbce21c77a659c2) (@sio_tet, 217 bytes)
+# [Tetris](https://esolang.hakatashi.com/contests/5/submissions/5d0ba4d77fbce21c77a659c2) (@sio_tet, 217 bytes (参考:202bytes))
 
 ```
 84:
@@ -1788,7 +1788,7 @@ note: jump-if-canがめちゃくちゃ強い
 
 工夫した点としては、メモリは使い捨てでポインタを進めるだけにしたことで、0初期化がポインタを進めるで代用できる
 
-追記: 300: から次のラベルまでを以下にしても恐らく動作します。
+追記: 300: から次のラベルまでを以下にしても動作します。(202bytes)
 ```
 200:
 T:<
