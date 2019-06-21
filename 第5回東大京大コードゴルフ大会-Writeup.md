@@ -200,7 +200,7 @@ h}
 g'
 ```
 
-# [Bash (pure)](https://esolang.hakatashi.com/contests/5/submissions/5d09cd26d8e830760ca7f8a5) (@akouryy1, 83 bytes)
+# [Bash (pure)](https://esolang.hakatashi.com/contests/5/submissions/5d09cd26d8e830760ca7f8a5) (@akouryy1, 本質:@drafear, 83 bytes)
 
 ```
 IFS=
@@ -1763,7 +1763,7 @@ note: jump-if-canがめちゃくちゃ強い
 ```
 
 単にPythonのコードを埋め込んだあと少しだけTriangularityの命令を用いて一回り小さくした。  
-仕様上バイト数は必ず `2*n**2-1` になるため 199bytes の次は 161bytes で、これはPythonを埋め込んでいる限り不可能っぽい。
+仕様上バイト数は必ず `2*n**2-1` になるため 199bytes の次は 161bytes で、これはPythonを埋め込んでいると難しそう。
 
 まず `iReD"T"sS@` によってスタックを `["",(Kを含む行),(空白行)*n個,(Tを含む行),(Tを含む行),(行内のTのindex)]` とする。  
 その後文字列 `"[(a+'\n')*len(b)+c.rstrip().ljust(x,'*')for d,c,*b,a,x in[stack]"` を積んで eval する。  
