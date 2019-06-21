@@ -1027,7 +1027,6 @@ loop do
   end
 end
 ```
-</details>
 
 メモリ配置
 ```
@@ -1414,12 +1413,16 @@ Uh! Superior-X-O-K!
 @ten986
 文字コードをUTF-8からShift-JISに変更して短縮した。
 
-# [Python 3](https://esolang.hakatashi.com/contests/5/submissions/5d07d62430d9ea3163337d69) (@nonylene, 65 bytes)
+# [Python 3](https://esolang.hakatashi.com/contests/5/submissions/5d07d62430d9ea3163337d69) (@nonylene @paradigm_9, 65 bytes)
 
 ```
 a,*b,c=open(0)
 print(a*len(b)+a+f"{c.rstrip():0<{a.find('T')}}0")
 ```
+
+- `a` は一行目, `c` は最終行、`*b` はその他
+- `:0<{length}` で0埋めできる
+  - f-string はネスト可能
 
 # [‫قلب‬](https://esolang.hakatashi.com/contests/5/submissions/5d09ff67d8e830760ca7f945) (@kurgm, 431 bytes)
 
