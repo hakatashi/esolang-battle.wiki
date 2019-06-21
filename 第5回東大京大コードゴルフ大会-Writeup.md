@@ -1225,6 +1225,8 @@ h}
 g"')
 ```
 
+bashのコピペ（bashはsedのコピペ）．
+
 # [Make](https://esolang.hakatashi.com/contests/5/submissions/5d089b85d8e830760ca7ede8) (@drafear, 364 bytes)
 
 ```
