@@ -1135,6 +1135,11 @@ wvwwWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwW
 
 </details>
 
+λ計算言語シリーズ。関数をλリフティングされた状態で定義してやる必要がある。
+自然数を作る際に、そのまま作ろうとするとコードが長くなるので、2^nを順番に定義してそれらの和で自然数を作った。
+また、スタックの底のほうの定義を取り出すのにはコストが高くなるので、よく使う関数は適宜再定義してスタックの上のほうに持ち上げるとよい。
+生成に使ったコードは[https://github.com/satos---jp/Esolang-Snippets/blob/master/grass.py](https://github.com/satos---jp/Esolang-Snippets/blob/master/grass.py)から見れる。
+
 # [gs2](https://esolang.hakatashi.com/contests/5/submissions/5d0b6e010388660b6a55b0a6) (@drafear, 22 bytes)
 
 # [Hanoi_Stacck](https://esolang.hakatashi.com/contests/5/submissions/5d0ba9e77fbce21c77a65a0f) (@n4o847, 142 bytes)
