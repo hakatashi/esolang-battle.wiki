@@ -551,6 +551,19 @@ qN%{\_o\No® *K"ø_,{\® *T"ø,\_,@\-KK+c*+o}&;}*
 
 </details>
 
+```
+B,*,A=*STDIN
+A[?K]*=50
+$><<B*~-$.+A[0..B=~/T/]
+```
+
+Rubyの最短コードとほぼ同じだが、
+* 入力を `$< == ARGF` ではなく `STDIN` からとる
+* 変数より ord の小さい定数を用いる
+* `$_` より `B` を用いる方が 3ord 小さい
+
+などの違いがある。
+
 # [Coq](https://esolang.hakatashi.com/contests/5/submissions/5d0bfd987fbce21c77a65f37) (@satos___jp, 1141 bytes)
 
 <details>
