@@ -969,6 +969,76 @@ s=scanl1
 1}1$/"'>R&=./..\'&R_'=*"\>..<{>1}~\-"<{.>}}</''T/__.@..',}}*'R&"L~&\..>+}{;&"X{<&~L="%'<..R&)"%='&"L$>'''){{/\=&
 ```
 
+整形:
+```
+       1 } 1 $ / " '
+      > R & = . / . .
+     \ ' & R _ ' = * "
+    \ > . . < { > ! 1 }       ←この行の「!」は実際は'\x05'
+   ~ \ - " < { . > } } !      ←この行の「!」は実際は'\x01'
+  < / ' ' T / _ _ . @ . .
+ ' , } } * ' R & " L ~ & \
+  . . > + } { ; & " X { <
+   & ~ L = " % ' ! < . .      ←この行の「!」は実際は'\x02'
+    R & ) " % = ' & " L
+     $ > ' ' ' ) { { /
+      \ = & . . . . .
+       . . . . . . .
+```
+
+<details><summary>擬似コード</summary>
+
+```
+d: d = d * 10 + 1
+b: b = b * 10 + 1
+loop do
+  a: f: c:
+  c: c = getc
+  f: a: a = b * d
+  f: f = a
+  g: g = f
+  f: f = 'X'
+  g: g = g > 0 ? c : f
+  putc g
+  f: a: a = b + d
+  if a > 0
+    f: f = 'T'
+    g: g = f - c
+    if g > 0
+      f: f = '\x05'
+      f = f * 10 + 1
+      a: a = d
+      inc a
+      e: e = a % f
+      a: a = e
+      d: d = a
+    else
+      f: a: d: d = '\x01'
+    end
+    a: f: c: inc c
+    g: g = '\x02'
+    f: f = c % g
+    a: a = b
+    e: e = a * f
+    a: a = e
+    b: b = a
+  else
+    exit
+  end
+end
+```
+
+メモリ配置
+```
+. _ .       .
+     e     b
+      . a .  
+     f     d
+. g .       .
+     c     *
+      . * . 
+```
+
 # [htms](https://esolang.hakatashi.com/contests/5/submissions/5d0733886fdcbe70e365b220) (@paradigm_9, 192 bytes)
 
 ```
@@ -1338,7 +1408,10 @@ Uh! Superior-X-O-K!
 
 ```
 
-# [プロデル](https://esolang.hakatashi.com/contests/5/submissions/5d09e5f2d8e830760ca7f8da) (@akouryy1, 176 bytes)
+# [プロデル](https://esolang.hakatashi.com/contests/5/submissions/5d09e5f2d8e830760ca7f8da) (@ten986, 176 bytes)
+
+@ten986
+文字コードをUTF-8からShift-JISに変更して短縮した。
 
 # [Python 3](https://esolang.hakatashi.com/contests/5/submissions/5d07d62430d9ea3163337d69) (@nonylene, 65 bytes)
 
