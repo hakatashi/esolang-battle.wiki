@@ -377,7 +377,7 @@ v-1,*88<
 @user e ` (B) .@if B# .@outd 1 .@sub B 1 .@e#` .@user f ` (A,B) .@sub A 84 .@if # .@sub A 75 .@if % .@sub B 1 .@if & .@outc A .@sub B 1 .@g& .@outd 1 .@g 51% .@e B# .@outd 1 .@g 51` .@user g ` (B) .@inc .@f B` .@g 51
 ```
 
-# [Brainfuck (esotope)](https://esolang.hakatashi.com/contests/5/submissions/5d081fac2f664461f47763a0) (@sio_tet, 110 bytes)
+# [Brainfuck (esotope)](https://esolang.hakatashi.com/contests/5/submissions/5d081fac2f664461f47763a0) (@sio_tet, @satos___jp 110 bytes)
 
 ```
 +[,.+>-[<->---]<]+[>>[-]-[-----<+>]<-[>,+<<[>>->+<<<-]>>.<<-[------->>-<<]>>--[>[<<<+>>>-]<[+]]>[-]<<-]>,+.<<]
