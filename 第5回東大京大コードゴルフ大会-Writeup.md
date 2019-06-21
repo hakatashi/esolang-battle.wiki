@@ -393,6 +393,22 @@ v-1,*88<
 a,c[99];main(i){for(;putchar(a=c[++i%51]|=getchar()|a&1)%9;);}
 ```
 
+
+このコードで用いられているアルゴリズムを勝手に [#algo-blue-ac](#algo-blue-ac) と命名する。
+
+### #algo-blue-ac
+<span id="algo-blue-ac"></span>
+
+言語によって細かい違いはあるが本質は同じ。
+
+`a` はこれまでの入力文字全てのbitwise orを保持する。使用するのはその下位1bitのみで、Kを読むまでは0、読んでからは1になる。
+
+配列 `c` には列ごとのデータが入る。具体的には、
+* 最終行以外ではTの列は `'T'` か `'t'`、それ以外の列では `' '`、
+* 最終行ではKより前の列で `' '`、Kの列で `'k'`、KとTの間の列で `'!'`、Tの列で `'u'` となる。
+  * Tの列を終えたら即座に終了する必要がある。`'u'` の文字コードは9で割り切れるのでそれを判定したりして終了する。
+
+
 # [LibreOffice Calc](https://esolang.hakatashi.com/contests/5/submissions/5d06659785e3ef166c0df6c9) (@yyyuuuummmmaaa1, 92 bytes)
 
 ```
