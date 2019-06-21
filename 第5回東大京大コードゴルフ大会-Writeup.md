@@ -1590,7 +1590,9 @@ console.log(""+require("fs").readFileSync(x=0).map(c=>c|(x=c&4?0:-~x%51-c%2*51)<
 let rec f?(c=input_char stdin)x=print_char(if x<1 then 'x'else c);f(match c with 'T'->1|'K'->x-50|_->(x+1)mod 51);;f 1
 ```
 
-状態を持つよりは再帰のほうが短く書けた．`input_char`はEOFで例外を投げるので勝手に止まる．`char`と`int`を行ったり来たりするコストが高いので，普通に文字としてパターンマッチするのがよさそう．
+青チームの[#algo-blue-cd](#algo-blue-cd)とほぼ同じになっていた（cとd（ここではx）の更新順が違って，+1/-1があるが）．状態を持つよりは再帰のほうが短く書けた．
+
+`input_char`はEOFで例外を投げるので勝手に止まる．OCamlでは`char`と`int`を行ったり来たりするコストが高いので，普通に文字としてパターンマッチするのがよさそう．
 関数のすぐ内側で`let`をするよりもデフォルト引数を使うとお得．
 
 # [Octave](https://esolang.hakatashi.com/contests/5/submissions/5d0606081ba42c0a2f1bf640) (@kcz146, 112 bytes)
