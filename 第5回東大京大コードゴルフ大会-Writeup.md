@@ -1114,6 +1114,12 @@ d=io.read
 f=d(51)l,c=d'*a':gsub(' *\n','')print(f:rep(c)..l..f.rep(0,f:find"T"-#l))
 ```
 
+1. d(51) は一行目を読む
+  - d"*L" でも同じ
+2. d'*a' は残りを読む
+3. gsub で末尾のスペースを削るのと行数を数える
+4. あとは組み立て
+
 # [m4](https://esolang.hakatashi.com/contests/5/submissions/5d0a5a9d1f6cb901ba31f50d) (@k_hanazuki, 56 bytes)
 
 ```
