@@ -212,6 +212,10 @@ while(k--) putc(a);
 v vi:9/j 0&i&1+:&"3"%!"$"*""+j:"K"-!"!"*b+j&:1+&"3"%!^H r}| v",":j2*bj
 ```
 
+- 忘れた。ゴルフしてない。
+- 1次元上を動くスタック指向言語。最初は右に3ステップ動こうとするが、`v`によってそのステップ数をデクリメントできるので、最初に2回呼ぶことでコードが書きやすくなる。
+- `j`でpopした値の文字数の場所(0-indexed)に飛べるので分岐に便利。直前に`!`で0か1かで分けてその値にいい感じの数値を掛けて足すと数値を作れる。数値は`"*"`のように書くと文字コードが取れる。
+
 # [Bash (busybox)](https://esolang.hakatashi.com/contests/5/submissions/5d0a3f571f6cb901ba31f4c0) (@n4o847, 44 bytes)
 
 ```
@@ -693,7 +697,7 @@ puts `dd`.gsub(/[^T]{50}\K./,"T").sub /K */{|y|"K"*y.size}
 using S=System.Console;class A{static void Main(){for(int d=1,c;;S.Write("#\n "[d<1?0:c%3]),d=c>83?1:++d%51-c%2*51)c=S.Read();}}
 ```
 
-- まずはakouryyさんのjava([#algo-blue-cd](#algo-blue-cd))を移植します。C#のコツは https://github.com/wass88/esolang-battle-0-archive/blob/master/writeup.md#c-mono-158b-murata を眺めます。131bytesです。
+- まずはakouryyさんのjavaを移植します。C#のコツは https://github.com/wass88/esolang-battle-0-archive/blob/master/writeup.md#c-mono-158b-murata を眺めます。131bytesです。
 ```
 using S=System.Console;class A{static void Main(){for(int d=1,c;(c=S.Read())>0;d=c>83?1:(d-c%2*51+1)%51)S.Write(d<1?'#':(char)c);}}
 ```
