@@ -1225,6 +1225,8 @@ while(true) {
 JS{{{let x;console.log(""+require("fs").readFileSync(0).map(c=>c|(x=c&4?0:-~x%51-c%2*51)<1))
 ```
 
+See ↓nodejs↓
+
 # [Node.js](https://esolang.hakatashi.com/contests/5/submissions/5d075793598247370c43871e) (@n4o847, 83 bytes)
 
 ```
