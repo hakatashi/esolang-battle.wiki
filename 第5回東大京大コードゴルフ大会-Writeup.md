@@ -834,6 +834,10 @@ set k ($S trim -r $p)
 [ $k ]&&echo $k($S repeat -n(math $t-($S length $k)) @)
 end
 ```
+コマンド置換`(...)`の結果が複数行文字列だと勝手にリストに分解されたりして，よくわからない，むずかしい．
+文字列処理の組み込み関数`string`には機能がたくさんあるけれど，コストがかかるので使い所が難しかった．
+
+全然ゴルフできなかったけれど，取られなくてよかったね．
 
 # [Floating](https://esolang.hakatashi.com/contests/5/submissions/5d07e843886f88268b852613) (@Sugina_Miku_, 1997 bytes)
 
