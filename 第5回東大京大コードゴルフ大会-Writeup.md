@@ -430,6 +430,8 @@ KAAAA
 
 </details>
 
+一切ゴルフしてないです。これだとKQAしか使えない言語に見えますが、DBFJも使った方が明らかに良いです。
+
 # [Befunge-98](https://esolang.hakatashi.com/contests/5/submissions/5d0b3d610388660b6a55aea4) (@sio_tet, 74 bytes)
 
 ```
