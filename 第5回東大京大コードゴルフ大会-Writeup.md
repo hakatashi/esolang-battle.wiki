@@ -1631,6 +1631,12 @@ Perl6おもしろいね～
 while($c=fgetc(STDIN))echo(1>$x=$c>S?:++$x%51-($c>J)*51)?:$c;
 ```
 
+- PHP は関数名が長いので、文字列操作ではなく一文字ずつやる。方針は大体 [#algo-blue-cd](#algo-blue-cd) と同じ。以下に注意点を書く。
+  - `"` `"` で囲まれていない文字列は「裸の単語」と呼ばれる。
+  - `echo` は言語構造であり、直後の括弧は `echo` についているものではない。
+  - `||` だと真偽値に変換されてしまうので `?:` を使う。
+  - このコードは関係ないが、PHP の三項演算子は他の言語と違い左結合なのでクソ。
+
 # [PicFunge](https://esolang.hakatashi.com/contests/5/submissions/5d0bbb5b7fbce21c77a65aec) (@ten986, 187 bytes)
 
 ![](https://i.imgur.com/to35Vj9.png)
