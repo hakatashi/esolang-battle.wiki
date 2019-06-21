@@ -686,6 +686,17 @@ f(X,S)->Y=case C=io:get_chars(S,1)of"T"->1;"K"->X-50;eof->halt();_->X+1end rem 5
 rweeeutbueuuuuuuukmyxjrwueueueeeutfpuysbrgwxbjgwluslsb
 ```
 
+```
+rweeeutbueuuuuuuuk "\s*T"をecho, 50をなんやかんや生成
+my ラベルM, ループ用にcnt=50
+xjrw 飛ぶ先をJに変更, ラベルJ echo-char
+ueueueeeu 'K'チェック
+tf puy sb 'K'なら次のラベルJに進む  そうでないなら --cnt, cntが0でないならラベルJに戻る
+rgw xb 一文字読み捨てて putc(50) 飛ぶ先をMに変更して戻る
+jgw lusl sb ラベルJ,  put(50) --cnt, cntが0でないならラベルJに戻る
+```
+evilはすっきり書けて楽しいので皆も書きましょう。
+
 # [எழில்](https://esolang.hakatashi.com/contests/5/submissions/5d0c80093e87f331d391710f) (@pizzacat83a, 110 bytes)
 
 ```
