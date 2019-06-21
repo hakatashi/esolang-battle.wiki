@@ -155,7 +155,9 @@ f
 # [Beatnik](https://esolang.hakatashi.com/contests/5/submissions/5d0c09e37fbce21c77a65fb0) (@yyyuuuummmmaaa1, 623 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 K QQQQQQQQQQ
 K QQQQQ
@@ -296,6 +298,7 @@ KAAAA
 ```
 
 </details>
+
 # [Befunge-98](https://esolang.hakatashi.com/contests/5/submissions/5d0b3d610388660b6a55aea4) (@sio_tet, 74 bytes)
 
 ```
@@ -354,7 +357,9 @@ qN/$)\)N+\,*_'T#@'K#_S*@@-)'X*
 # [cmd.exe](https://esolang.hakatashi.com/contests/5/submissions/5d094dc2d8e830760ca7f6d6) (@__dAi00, 510 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 set/pq=
 set s=%q:~0,50%
@@ -401,6 +406,7 @@ if not %i% == %tl% (
 ```
 
 </details>
+
 # [COBOL](https://esolang.hakatashi.com/contests/5/submissions/5d0b9f517fbce21c77a659a0) (@kurgm, 305 bytes)
 
 ```
@@ -420,7 +426,9 @@ qN%{\_o\No® *K"ø_,{\® *T"ø,\_,@\-KK+c*+o}&;}*
 # [copos (Ruby)](https://esolang.hakatashi.com/contests/5/submissions/5d09e36fd8e830760ca7f8cd) (@akouryy1, 2848 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 ##################################################################
 ############################################
@@ -471,10 +479,13 @@ qN%{\_o\No® *K"ø_,{\® *T"ø,\_,@\-KK+c*+o}&;}*
 ```
 
 </details>
+
 # [Coq](https://esolang.hakatashi.com/contests/5/submissions/5d0bfd987fbce21c77a65f37) (@satos___jp, 1141 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 Require Import Coq.Lists.List.
 Require Import Io.All.
@@ -532,6 +543,7 @@ Definition main := Extraction.launch cat.
 ```
 
 </details>
+
 # [Compile-time C++ (Clang, C++11)](https://esolang.hakatashi.com/contests/5/submissions/5d09e8b1d8e830760ca7f8e5) (@coil_kpc, 107 bytes)
 
 ```
@@ -619,7 +631,9 @@ L=raw_input("")@(!len(R=rstrip(raw_input(L+"\n"))))வரை முடி printf
 # [Fetlang](https://esolang.hakatashi.com/contests/5/submissions/5d0a7b391f6cb901ba31f64f) (@yyyuuuummmmaaa1, 1367 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 lick Trisha's toes ten times
 lick Tt's toes eighty four times
@@ -684,6 +698,7 @@ Until Amy is dominant towards Alicia
 ```
 
 </details>
+
 # [><>](https://esolang.hakatashi.com/contests/5/submissions/5d099dbed8e830760ca7f850) (@pizzacat83a, 63 bytes)
 
 ```
@@ -710,7 +725,9 @@ end
 # [Floating](https://esolang.hakatashi.com/contests/5/submissions/5d07e843886f88268b852613) (@Sugina_Miku_, 1997 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 1047/1000
 33+5/9*(1-10^-33)-1/25+7*10^-34
@@ -823,6 +840,7 @@ end
 ```
 
 </details>
+
 # [Fortran 2018](https://esolang.hakatashi.com/contests/5/submissions/5d08bad5d8e830760ca7ef13) (@kurgm, 120 bytes)
 
 ```
@@ -859,12 +877,15 @@ $_,*,c=*$<;s$_*~-$.,c.rs.lj(~/T/+1,?a)
 # [Grass](https://esolang.hakatashi.com/contests/5/submissions/5d0b5e190388660b6a55b04e) (@satos___jp, 1162 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 wvwwWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWWWWWWWWwwWWWWWWWWWwwwWWWWWWWWWwwwwWWWWWWWWWwwwwwWWWWWWWWwwwwwwWWWWWWWWwwwwwwwWwwwwwwwWWWwWWWWWwWWWWWWWwWWWWWWWWWwWWWWWWWWWWWwvWwwwwwwwwwwwwWwwwwwwwwwwwwwwvwwWWWWWWWWWWWwwWWWWWWWWWWwwwWWWWWWWWWwwwwWWWWWWWWWwwwwwWwwwwwWWWwWWWWWwWWWWWWWwvWwwwwwwwwwwwwwwwWwwwwwwwwwwwwwwwwwvwwWWWWWWWWWWWWWWWwwWWWWWWWWWWWWWwwwWWWWWWWWWWWWWwwwwWwwwwWWWwWWWWWwvWWWWWWWWWWWWWWWWwwwwwwwwwwwwwwwwwwwwvWWWWWWWWWWWWWWWWWwwwwwwwwwwwwwwwwwwvWWWWWWWWWWWWWWWWWWwwwwwwwwwwwwwwwwwwwwvwwwWWwwWWWWwWwwwvwWWwWWWwwWWwvwwwwWWWWWWWWWWWWWWwwWwwwwwwwwwwwwwwwwwwwwwwwwwwWwwwwwwWwwwwwwvwwwWWWWwwwWwwwWwwwWWWWWWWWWWWwwwwWWwvwwWWWwwWwwWWWWWWWWWWWwwwwwwwwwwwwwwwwwwwwwwwwwwwWWwvWWWWwWwwwwwwwwwwwwwwwwwwwwwwwwwvwvwwWWWwwvwwWWWWwvwwWWwWWWWWWWWWWWWWWwwWWwWWWWWWWWWWWWWWWWWwWWWWWWWwWWWWWWWWWWWWWWWWWWWWWWwwwwwwWWwWwwwwwwwwwwWwwwwwwwwwwvwWWwWWWWWWWWWWWWWWWWwwWWwvwwWWWWWWWWWWWWWWWWWWwwwWwwWWWWWWWWwWWWWWWWWWWWWWWWWWWWWwwwwWWWWWWWWWWWWWWWWWWWwWWWWWWWWWWWWWWWWWWWWWwWWWWwWwwwwwwwwwWwwwwwwwwwwwwwwwWwwwwwwwwwwvWWWWWWWWWWWWwWwwwwwwvwWWWWWWWWWwv
 ```
 
 </details>
+
 # [gs2](https://esolang.hakatashi.com/contests/5/submissions/5d0b6e010388660b6a55b0a6) (@drafear, 22 bytes)
 
 # [Hanoi_Stacck](https://esolang.hakatashi.com/contests/5/submissions/5d0ba9e77fbce21c77a65a0f) (@n4o847, 142 bytes)
@@ -899,7 +920,9 @@ s=scanl1
 # [Iwashi](https://esolang.hakatashi.com/contests/5/submissions/5d07c802ba04b070cdc93f24) (@yamerarenaku, 2191 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 6ねんまえかのことでした
 だれかがハサミで
@@ -971,6 +994,7 @@ sがつちからはえてくるんだ
 ```
 
 </details>
+
 # [Japt](https://esolang.hakatashi.com/contests/5/submissions/5d0bc4457fbce21c77a65b76) (@drafear, 25 bytes)
 
 ```
@@ -1009,13 +1033,16 @@ print("".padEnd(d).padEnd(s.indexOf('T')+1,'K'))}
 # [Lazy-K](https://esolang.hakatashi.com/contests/5/submissions/5d0c7a193e87f331d3917064) (@satos___jp, 1547 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 (s(s(s`ksk)`k(sii))(s(s`ksk)`k(sii))(s`k`s`k`si(s`k`s`kk(s`k`s`k`s(s`ks(s`kk(s`k(s(s`ks(s`kk(s`ks(s`k`sik))))`kk)i)))(s(s`ks(s`k`s`ks(s`k`s`k`s`ks(s`k`s`k`s`kk(s`k`s(s`ks(s`k`s(s`k(s(s(s(s(si`k(s(s(si`k`kk)`k`k`ki)`k(s`kkk)))`k(s`kkk))`kk)`k`ki)`k`ki)i)k))(s`k`s`kk(s(s`ksk)`ki)))))))`k`k`ki))))(s(s(s`ksk)`k(sii))(s(s`ksk)`k(sii))(s(s`ks(s`kk(s`k`s(s`k(si`k`kk)i)(s`k`s(s`k(si`k`k`ki)i)(s`k`s`k`s(s`ks(s`kk(s`k(s(s`ks(s`kk(s`ks(s`k`sik))))`kk)(s`k(s`k`s(s`ksk)(s(s`ks(s`k`s`ks(s`k`s`kk(s(s`ksk)`ki))))`k`ki))i))))(s`k`s`kk(s`k`s(s`ks(s`kk(s(s`k(si`k(s`kkk))i)`kk)))(s`kk(s(s`ksk)`ki)))))))))`k(s`k(s(s`ks(s`k`s`ks(s`k`s`kk(s(s`ksk)`ki))))(s(s`ks(s`k`s`ks(s`k`s`kk(s(s`ksk)`ki))))`k`ki)(s(s`ksk)(s(s`ksk)`ki)(s(s`ksk)(s(s`ksk)(s(s`ksk)(s(s`ksk)(s(s`ksk)`ki))))))(s(s`k(si`k`k`ki)i)(s(s`ks(s`k`s`ks(s`k`s(s`ks(s`kk(s`k(s(si`k(s(si`k`ki)`kk))`k`ki)i)))(s(s`ks(s`k`s`ks(s`k`s`kk(s`k`s`k(s(s`ks(s`k`s`ks(s`k`s`kk(s`k`s`ks(s(s`ks(s`kk(s`ks(s`k`sik))))`kk)))))`k`kkk)(s(s`ks(s`kk(s`ks(s`kk(s`k(si`k`kk)i)))))`k(s(s`ks(s`kk(s`k(s(s`ks(s`kk(s`ks(s`k`sik))))`kk)i)))`ki))))))`k`ki))))(s(s`ks(s`k`s`ks(s`k`s`kk(s(s`ks(s`kk(s`k(s(s`ks(s`k`s`ks(s`k`s`kk(s`k`s`ks(s(s`ks(s`kk(s`ks(s`k`sik))))`kk)))))`k`kk)(s`k(si`k(s`kkk))i))))(s(s`ks(s`kk(s`ks(s`kk(s`k(si`k`kk)i)))))(s(s`ks(s`k`s`ks(s`k`s`kk(s`k`s`k(s(s`ks(s`kk(s`ks(s`k`sik))))`kk)(s(s`ks(s`kk(s(s(s`k(si`k(s`kkk))i)`k(s`k`s(s`ksk)(s(s`ks(s`k`s`ks(s`k`s`kk(s(s`ksk)`ki))))`k`ki)))`ki)))`ki)))))`k`ki))))))`k`ki))))(s`k(s(s`ks(s`k`s`ks(s`k`s`kk(s`k`s`ks(s(s`ks(s`kk(s`ks(s`k`sik))))`kk)))))`k`kk`kii)i)))))
 
 ```
 
 </details>
+
 # [Lua](https://esolang.hakatashi.com/contests/5/submissions/5d0a665d1f6cb901ba31f565) (@nonylene, 83 bytes)
 
 ```
@@ -1105,12 +1132,15 @@ console.log(""+require("fs").readFileSync(x=0).map(c=>c|(x=c&4?0:-~x%51-c%2*51)<
 # [Nuts](https://esolang.hakatashi.com/contests/5/submissions/5d0aaba21f6cb901ba31f8c1) (@satos___jp, 3633 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 ,,','',,... ,.. .. . '',,... ,.. .. . '',,,,',,''... ,,: '',.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. . " ,:: " ,,'',.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. . ',',',,,',',. ''. ,,. ',. ''.. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. " ''. " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " ''.. " " " " " " " " " " " " " " " " " " " " " ''.. " " " " " " " " " " .. ... ''. ,,: ,,.. . '',.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. ,.. . " ,:: " . .. '. . ,,','',,... ,.. .. . '',,... ,.. .. . '',',',,,,',',. ''. ,,. ',. ''.. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. ,,''',,. ... .. " ''. " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " ''.. " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " .. .... '. ... ,,: . " ,:: " ''..
 ```
 
 </details>
+
 # [OCaml](https://esolang.hakatashi.com/contests/5/submissions/5d07eb513b645a4172e89bda) (@k_hanazuki, 118 bytes)
 
 ```
@@ -1454,12 +1484,15 @@ I.>>>
 # [Unicat](https://esolang.hakatashi.com/contests/5/submissions/5d087752d8e830760ca7ec59) (@kurgm, 1212 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 😻😹😻🙀😸😹🙀😸😺😼😿🙀😸😻😹😾🙀😸😿🙀😸😻😹🙀😸🙀😸😿🙀😸🙀😸😾🙀😸😼😾🙀😸😻😹😹🙀😸😹😹😻🙀😸😿🙀😺😹🙀😸🙀😸😽😿😹🙀😸😹😿🙀😸😻😹😺🙀😸🙀😸😿🙀😺😺🙀😸😹🙀😸😽😿😺🙀😸😹😽🙀😸😻😹😽🙀😸😹🙀😸😽😿😽🙀😸😹😿🙀😸😻😹😼🙀😸🙀😸😿🙀😸😼🙀😸😾🙀😸😻😹😹🙀😸🙀😸😿🙀😸😹🙀😸😼🙀😸😿🙀😺😹🙀😸😾🙀😸😽😿😹🙀😸😻😼🙀😸😻😹😺🙀😸🙀😸😿🙀😺😺🙀😸😹🙀😸😽😿😺🙀😸😻😼🙀😸😻😹😹🙀😸😼😹🙀😸😽😼😹🙀😸😻😹😹🙀😸😹🙀😸😿🙀😺😹🙀😸😽🙀😸😽😿😹🙀😸😼😹🙀😸🙀🙀😽😿😽🙀😸😻😿🙀😸😽😼🙀😸😽😿😻🙀😸😼😹🙀😸😻😹😹🙀😸😼😹🙀😸😽😼😹🙀😸😿🙀😸😾🙀😸😻🙀😸😻😹😹🙀😸😿😺🙀😸😿🙀😺😹🙀😸😾🙀😸😽😿😹🙀😸😺🙀😸😽😿😻🙀😸🙀😸
 ```
 
 </details>
+
 # [Unicue](https://esolang.hakatashi.com/contests/5/submissions/5d0a879c1f6cb901ba31f6f6) (@n4o847, 286 bytes)
 
 ```
@@ -1469,22 +1502,28 @@ I.>>>
 # [Unlambda](https://esolang.hakatashi.com/contests/5/submissions/5d085712ee6cdb60004f07fd) (@satos___jp, 1046 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 ``````s``s``s`ksk`k``s`kd``sii``s``s`ksk`k``s`kd``sii``s`k`s`k``s``s``s`k`kii`k@``s`kk``s`k.Ti``s``s`ks``s`kk``s`k`s``si`ki``s`k`s`kd``s``s`ksk`ki`k``s`k```s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk``s``s`ksk`ki``s``s``s`k`kii`k@``s`k`s``s``s`ks``s`k`s``si`k.X``s`kk``s``s``s``si`k? `k``s`kc``s`k`s`k`k`ki``s``s`ks``s``s`ksk`ki`k`kk`k. `k.
 `ki``s`k`s``s``s``si`k?K`k``s`kc``s`k`s`k`k`ki``s``s`ks``s``s`ksk`ki`k`kk`kkki`.T```si`k`ki`````s``s``s`ksk`k``s`kd``sii``s``s`ksk`k``s`kd``sii``s`k`s``si`k@``s`kk``s`k`s``s``s``si`k?T`k``s`kc``s`k`s`k`k`ki``s``s`ks``s``s`ksk`ki`k`kk`ki``s`kk``s`kd``si`k. iiii
 ```
 
 </details>
+
 # [Unreadable](https://esolang.hakatashi.com/contests/5/submissions/5d08266e2f664461f47763c6) (@satos___jp, 1888 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 '""""'""""'"""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'"'""""""""""'"""'""""""'"""'""""""""'"""'"""""'""""""""'"""""""'"""'""""'""""'""""""'""'"""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'""'"""'"""""'"""""""'""'"""'""""'"""""""""'"""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""""'""""""'""'""'"""'""""""""""'"""""""'"""'""""""'"""'"""'"'""'"""""""'""'""'"""'"'"""""""'""'""'"""'""""""'""'"""'""""""""'"""""""'""'"""'"'""'""""""""""
 ```
 
 </details>
+
 # [Verilog (Icarus Verilog)](https://esolang.hakatashi.com/contests/5/submissions/5d08bd3cd8e830760ca7ef4c) (@shell_mug, 133 bytes)
 
 ```
@@ -1584,12 +1623,15 @@ GAWiMQwwAQQwwwMwAiiMMcwiiQfQwQWwwwAQwMaiMiWfFwawaMawWMFQaMFwWQQwawaiMiQMfiQfcMMi
 # [WysiScript](https://esolang.hakatashi.com/contests/5/submissions/5d07bb67ba04b070cdc93e5d) (@yamerarenaku, 6852 bytes)
 
 <details>
+
 <summary>コードを見る</summary>
+
 ```
 <q style="font:bold 7% monospace;color:coral;background:#572"></q><q style="font:normal 7% monospace;color:black;background:#605;text-decoration:underline" class="nonsyntax"></q><q style="font:normal 7% monospace;color:#0AA;background:#503;text-decoration:underline" class="nonsyntax"></q><q style="font:bold 7% monospace;color:#6E7;background:#CCC"></q><q style="font:bold 7% monospace;color:teal;background:#FFF"><q style="font:bold 6% monospace;color:#F0FFF0;background:#913"><q style="font:bold 5% monospace;color:#7FFF00;background:#572"><q style="font:normal 4% monospace;color:#572;background:#FFF"></q><q style="font:normal 4% monospace;color:#503;background:#FFF"></q><q style="font:normal 4% monospace;color:#002001;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q><q style="font:bold 5% monospace;color:#ADD;background:#503"><q style="font:normal 4% monospace;color:#503;background:#FFF"></q><q style="font:normal 4% monospace;color:#0AA;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q><q style="font:bold 5% monospace;color:#ADD;background:#605"><q style="font:normal 4% monospace;color:#605;background:#FFF"></q><q style="font:normal 4% monospace;color:#0AA;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q></q><q style="font:bold 6% monospace;color:#F0FFF0;background:#FACADE"><q style="font:bold 5% monospace;color:#6E7;background:#CCC"></q><q style="font:bold 5% monospace;color:#70661E;background:#FFF"><q style="font:bold 4% monospace;color:plum;background:transparent"><q style="font:normal 3% monospace;color:#CCC;background:transparent"></q><q style="font:normal 3% monospace;color:#002001;background:transparent;text-decoration:underline" class="nonsyntax"></q></q></q></q></q><q style="font:normal 7% monospace;color:#605;background:#1D4"></q><q style="font:bold 7% monospace;color:teal;background:#FFF"><q style="font:bold 6% monospace;color:#F0FFF0;background:#913"><q style="font:bold 5% monospace;color:#1FE15E;background:#FFF"><q style="font:bold 4% monospace;color:#DDA0DD;background:transparent"><q style="font:normal 3% monospace;color:#CCC;background:transparent"></q><q style="font:normal 3% monospace;color:#0A1;background:transparent;text-decoration:underline" class="nonsyntax"></q></q><q style="font:bold 4% monospace;color:#F0FFF0;background:#913"><q style="font:bold 3% monospace;color:#7FFF00;background:#572"><q style="font:normal 2% monospace;color:#572;background:#FFF"></q><q style="font:normal 2% monospace;color:#503;background:#FFF"></q><q style="font:normal 2% monospace;color:#0A1;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q><q style="font:bold 3% monospace;color:#ADD;background:#503"><q style="font:normal 2% monospace;color:#503;background:#FFF"></q><q style="font:normal 2% monospace;color:#0AA;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q><q style="font:bold 3% monospace;color:#D1FFE2;background:#1D4"><q style="font:normal 2% monospace;color:black;background:#FFF;text-decoration:underline" class="nonsyntax"></q><q style="font:normal 2% monospace;color:#0AA;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q></q><q style="font:bold 4% monospace;color:#DDA0DD;background:transparent"><q style="font:normal 3% monospace;color:#CCC;background:transparent"></q><q style="font:normal 3% monospace;color:#004B01;background:transparent;text-decoration:underline" class="nonsyntax"></q></q><q style="font:bold 4% monospace;color:#F0FFF0;background:#991234"><q style="font:bold 3% monospace;color:#7FFF00;background:#572"><q style="font:normal 2% monospace;color:#572;background:#FFF"></q><q style="font:normal 2% monospace;color:#503;background:#FFF"></q><q style="font:normal 2% monospace;color:#104;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q><q style="font:bold 3% monospace;color:#ADD;background:#503"><q style="font:normal 2% monospace;color:#503;background:#FFF"></q><q style="font:normal 2% monospace;color:#0AA;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q><q style="font:normal 3% monospace;color:#0AA;background:#444;text-decoration:underline" class="nonsyntax"></q></q><q style="font:bold 4% monospace;color:#DDA0DD;background:transparent"><q style="font:normal 3% monospace;color:#1D4;background:transparent"></q><q style="font:normal 3% monospace;color:#605;background:transparent"></q></q><q style="font:bold 4% monospace;color:#F0FFF0;background:#913"><q style="font:bold 3% monospace;color:#7FFF00;background:#572"><q style="font:normal 2% monospace;color:#572;background:#FFF"></q><q style="font:normal 2% monospace;color:#503;background:#FFF"></q><q style="font:normal 2% monospace;color:#104;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q><q style="font:bold 3% monospace;color:#ADD;background:#503"><q style="font:normal 2% monospace;color:#503;background:#FFF"></q><q style="font:normal 2% monospace;color:#0AA;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q><q style="font:normal 3% monospace;color:black;background:#444;text-decoration:underline" class="nonsyntax"></q></q><q style="font:bold 4% monospace;color:#F0FFF0;background:#ADD"><q style="font:bold 3% monospace;color:#7FFF00;background:#572"><q style="font:normal 2% monospace;color:#572;background:#FFF"></q><q style="font:normal 2% monospace;color:#503;background:#FFF"></q><q style="font:bold 2% monospace;color:#1FE15E;background:#FFF"><q style="font:normal 1% monospace;color:#444;background:transparent"></q><q style="font:normal 1% monospace;color:#104;background:transparent;text-decoration:underline" class="nonsyntax"></q><q style="font:normal 1% monospace;color:#002001;background:transparent;text-decoration:underline" class="nonsyntax"></q></q></q><q style="font:bold 3% monospace;color:#ADD;background:#503"><q style="font:normal 2% monospace;color:#503;background:#FFF"></q><q style="font:normal 2% monospace;color:#0AA;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q></q></q><q style="font:bold 5% monospace;color:#ADD;background:#1D4"><q style="font:normal 4% monospace;color:#1D4;background:#FFF"></q><q style="font:normal 4% monospace;color:#0AA;background:#FFF;text-decoration:underline" class="nonsyntax"></q></q></q><q style="font:bold 6% monospace;color:#F0FFF0;background:#FACADE"><q style="font:bold 5% monospace;color:#6E7;background:#CCC"></q><q style="font:bold 5% monospace;color:#DDA0DD;background:#FFF"><q style="font:normal 4% monospace;color:#CCC;background:transparent"></q><q style="font:normal 4% monospace;color:#E0F;background:transparent;text-decoration:underline" class="nonsyntax"></q></q></q></q><q style="font:bold 7% monospace;color:#FACADE;background:#FFF"><q style="font:normal 6% monospace;color:#572;background:transparent"></q></q>
 ```
 
 </details>
+
 # [x86 Assembly (nasm)](https://esolang.hakatashi.com/contests/5/submissions/5d0756e9598247370c43871c) (@k_hanazuki, 48 bytes)
 
 # [Z80](https://esolang.hakatashi.com/contests/5/submissions/5d09030dd8e830760ca7f2fb) (@drafear, 57 bytes)
