@@ -1841,6 +1841,49 @@ GAWiMQwwAQQwwwMwAiiMMcwiiQfQwQWwwwAQwMaiMiWfFwawaMawWMFQaMFwWQQwawaiMiQMfiQfcMMi
 </details>
 
 # [x86 Assembly (nasm)](https://esolang.hakatashi.com/contests/5/submissions/5d0756e9598247370c43871c) (@k_hanazuki, 48 bytes)
+ディスアセンブルしたものにコメントを書いたもの:
+```
+  global _start
+_start:
+  ;; ediには初期状態で正の大きい値が入っている
+.loop:
+  push 3
+  pop eax                       ; eax <- 3 (readのsyscall番号)
+  xor ebx,ebx                   ; ebx <- 0 (stdin)
+  mov ecx,esp                   ; ecx <- 適当に読み書きできるメモリアドレス
+  push 1
+  pop edx                       ; edx <- 1 (read/writeのバイト数)
+  int 0x80
+
+  ;; 足して255を超えないときは8ビットの即値ADDが得
+  ;; readの戻り値としてeaxに1が入っている
+  add al,3                      ; eax <- 4 (writeのsyscall番号)
+
+  ;; INC/DECは32ビットのほうが命令長は短い
+  inc ebx                       ; ebx <- 1 (stdout)
+
+  ;; 即値CMPは単体の命令長では不利だが，レジスタを破壊しないほうが全体として短くなるので使った．
+  cmp byte[ecx],75              ; K
+  jz .putk
+  cmp byte[ecx],84              ; T
+  jz .putt
+
+  dec edi
+  jnz .put
+  inc byte[ecx]                 ; Tの真下にいるときは文字をインクリメント
+.putt:
+  push 51
+  pop edi
+.put:
+  int 0x80
+
+  jmp .loop
+.putk:
+  int 0x80
+  add al,3                      ; eax <- 4 (writeのsyscall番号)
+  dec edi
+  jnz .putk                     ; Tの真下まで来たら終わり
+```
 
 # [Z80](https://esolang.hakatashi.com/contests/5/submissions/5d09030dd8e830760ca7f2fb) (@drafear, 57 bytes)
 
