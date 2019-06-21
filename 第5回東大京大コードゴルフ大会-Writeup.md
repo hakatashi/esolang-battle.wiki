@@ -1558,6 +1558,8 @@ while($c=fgetc(STDIN))echo(1>$x=$c>S?:++$x%51-($c>J)*51)?:$c;
 
 # [PicFunge](https://esolang.hakatashi.com/contests/5/submissions/5d0bbb5b7fbce21c77a65aec) (@ten986, 187 bytes)
 
+![](https://i.imgur.com/to35Vj9.png)
+
 - ゴルフしてません。
 - https://github.com/Liesegang/picfunge/blob/master/boards.py を眺めます。ほとんBeFunge93であることが分かります。
 - BeFunge93と違い、3次元です。画像のxy方向の2次元に、RGBによる3次元目を足した空間となります。つまり3次元目は必ずサイズ3です。Rの0~255の値を文字コードとみなしたものが命令となります。3次元目はR=0,G=1,B=2で、最初は(0,0,0)からx方向に進みます。
