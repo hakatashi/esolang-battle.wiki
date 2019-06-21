@@ -1023,6 +1023,7 @@ if(llt(t,l))t(len_trim(l):len_trim(t))=repeat("@",99)
 goto 2
 end
 ```
+1 行目を `t` として，2 行目以降は `t` を出力しつつ，読んだ行 `l` が辞書順で `t` より後ろであれば K の行なので `t` の部分文字列を変更する。最後は EOF のエラーで終わる。
 
 # [F# (.NET Core)](https://esolang.hakatashi.com/contests/5/submissions/5d07f8ee2f664461f47761c5) (@k_hanazuki, 125 bytes)
 
