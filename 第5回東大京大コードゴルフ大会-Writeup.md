@@ -1205,7 +1205,7 @@ interface A{static void main(String[]a)throws Exception{for(int d=1,c;(c=System.
 ### #algo-blue-cd
 <span id="algo-blue-cd"></span>
 
-言語によって細かい違いはあるが本質は同じ。
+元々はCの旧最短コードで使用したアルゴリズム。言語によって細かい違いはあるが本質は同じ。
 
 * `d = 1` とする。
 * 各入力文字 `c` について以下を繰り返す。
@@ -1214,6 +1214,8 @@ interface A{static void main(String[]a)throws Exception{for(int d=1,c;(c=System.
   * `d = (d + 1) % 51` とする。ただしここの `%` は `-10 % 51 == -10` なる剰余である。
 
 こうすると `k` は `T` までは正であり、`T` を読み込んでから `K` までは51文字ごとに0でそれ以外は正となり、また `K` からは `T` の列までは負、`T` の列で0、`T` の列より後では正となる。
+
+重要なのは負数の剰余の結果なので、これを満たさない言語(Ruby, Pythonやそれらで実装されたEsolang)では使いづらい。
 
 # [Jelly](https://esolang.hakatashi.com/contests/5/submissions/5d0c74cc3e87f331d391701c) (@akouryy1, 37 bytes)
 
