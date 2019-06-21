@@ -1027,6 +1027,7 @@ loop do
   end
 end
 ```
+</details>
 
 メモリ配置
 ```
