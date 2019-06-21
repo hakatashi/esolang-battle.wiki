@@ -465,7 +465,7 @@ qN/$)\)N+\,*_'T#@'K#_S*@@-)'X*
 ```lisp
 (defun m(u k i)(let((c(read-char))(j(mod(1+ i)51)))(princ(or k(= u i)c))(case c(#\T(m i k j))(#\K(m u c j))(t(or(if k(= u i))(m u k j))))))(m 0 nil 1)
 ```
-`m` は一文字ずつ呼んでいく再帰関数で，引数は `u`: T の x 座標，`k`: K が出現したかどうか（`#\K` or `nil`），`i`: 現在読んでいる文字の x 座標になっているはず。1 文字を出力したあと，読んだ文字で分岐して引数を変えて `m` を呼んだり呼ばなかったりしている。
+`m` は一文字ずつ読んでいく再帰関数で，引数は `u`: T の x 座標，`k`: K が出現したかどうか（`#\K` or `nil`），`i`: 現在読んでいる文字の x 座標になっているはず。1 文字を出力したあと，読んだ文字で分岐して引数を変えて `m` を呼んだり呼ばなかったりしている。
 
 # [cmd.exe](https://esolang.hakatashi.com/contests/5/submissions/5d094dc2d8e830760ca7f6d6) (@__dAi00, 510 bytes)
 
@@ -529,6 +529,8 @@ if not %i% == %tl% (
 	1 TO K.IF K=1 IF"T"=T(I:1)DISPLAY T STOP RUN ELSE MOVE"K"TO
 	T(I:1).ADD 1 TO I.IF I<51 GO TO B.DISPLAY T.GO TO A.
 ```
+プログラムコードは行の 8〜72 文字目にしか書けないらしいので行頭にタブ文字をいれている。（けど緑チームはこの制約を回避していそう？）
+ループの構文は文字数が多いので `GO TO` でループするとよい。
 
 # [Convex](https://esolang.hakatashi.com/contests/5/submissions/5d0bec4b7fbce21c77a65e48) (@satos___jp, 49 bytes)
 
