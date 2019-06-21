@@ -79,7 +79,7 @@ v   enum map（今回indexもitemも使ってないけど）、閉じ括弧は�
 
 そして`∍`はパターンpop、長さpopをしてパターンを長さに合わせて伸長/短縮するのだが、普通に考えれば`и`と同じくスワップしないといけないので、`'Ks∍`で5bytesである。
 
-だが`∍`はパターンに整数を渡しても**勝手に文字列に変換してくれる**ため、長さをdupしておけばなんと`D∍`の3バイトで済む。
+だが`∍`はパターンに整数を渡しても**勝手に文字列に変換してくれる**ため、長さを`D`でdupしておけばなんと`D∍`の3バイトで済む。
 [今回のテストケース](https://esolang.hakatashi.com/contests/5/submissions/5d0b3c4b0388660b6a55ae9b)では長さ`13`だったので`1313131313131`のようになった。
 
 # [2sable](https://esolang.hakatashi.com/contests/5/submissions/5d0bbf8a7fbce21c77a65b16) (@drafear, 27 bytes)
