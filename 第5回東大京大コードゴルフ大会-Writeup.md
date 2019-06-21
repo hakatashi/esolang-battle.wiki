@@ -693,7 +693,7 @@ puts `dd`.gsub(/[^T]{50}\K./,"T").sub /K */{|y|"K"*y.size}
 using S=System.Console;class A{static void Main(){for(int d=1,c;;S.Write("#\n "[d<1?0:c%3]),d=c>83?1:++d%51-c%2*51)c=S.Read();}}
 ```
 
-- まずはakouryyさんのjava(#algo-blue-cd)[#algo-blue-cd]を移植します。C#のコツは https://github.com/wass88/esolang-battle-0-archive/blob/master/writeup.md#c-mono-158b-murata を眺めます。131bytesです。
+- まずはakouryyさんのjavaを移植します。C#のコツは https://github.com/wass88/esolang-battle-0-archive/blob/master/writeup.md#c-mono-158b-murata を眺めます。131bytesです。
 ```
 using S=System.Console;class A{static void Main(){for(int d=1,c;(c=S.Read())>0;d=c>83?1:(d-c%2*51+1)%51)S.Write(d<1?'#':(char)c);}}
 ```
@@ -2098,6 +2098,7 @@ GAWiMQwwAQQwwwMwAiiMMcwiiQfQwQWwwwAQwMaiMiWfFwawaMawWMFQaMFwWQQwawaiMiQMfiQfcMMi
 _start:
   ;; ediには初期状態で正の大きい値が入っている
 .loop:
+  ;; 小さい即値をレジスタに入れるのはpush/popが安い
   push 3
   pop eax                       ; eax <- 3 (readのsyscall番号)
   xor ebx,ebx                   ; ebx <- 0 (stdin)
