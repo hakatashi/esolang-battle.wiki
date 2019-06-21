@@ -168,6 +168,7 @@ t+=index($0,"T"){sub(/K /,1e99)}$0=substr($0,1,t-1)1
 >)]^
 ```
 雑に書いただけ
+```
 while(c=getc(),putc(c),c%8==0);(1行目)
 a=51(2行目後半)
 while(1) {
@@ -175,6 +176,7 @@ for(b=--a;b;--b) {c=getc();putc(c);if(c%2) goto K;} (下から2行目までの�
 getc();putc(a);(外側ループ)
 K:
 while(k--) putc(a);
+```
 
 # [Backhand](https://esolang.hakatashi.com/contests/5/submissions/5d0b2e600388660b6a55ada4) (@ten986, 71 bytes)
 
