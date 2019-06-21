@@ -452,6 +452,11 @@ v-1,*88<
 @user e ` (B) .@if B# .@outd 1 .@sub B 1 .@e#` .@user f ` (A,B) .@sub A 84 .@if # .@sub A 75 .@if % .@sub B 1 .@if & .@outc A .@sub B 1 .@g& .@outd 1 .@g 51% .@e B# .@outd 1 .@g 51` .@user g ` (B) .@inc .@f B` .@g 51
 ```
 
+- 元 TSG で現 KMC の satos さんが作った言語。Slack bot と継続渡しがベースになっているらしい。継続はよく知らなかったがこの言語のおかげでなんとなく学べた気がするので良い言語。
+- あまりゴルフしていない。
+- 方針としては途中まで [#algo-blue-cd](#algo-blue-cd) と同じで、`K` に至ったら回数分ループして終了。
+- 引数は 1 つしか受け渡せないのか、と思ったら継続とはそういうものらしい？
+
 # [Brainfuck (esotope)](https://esolang.hakatashi.com/contests/5/submissions/5d081fac2f664461f47763a0) (@sio_tet, @satos___jp 110 bytes)
 
 ```
