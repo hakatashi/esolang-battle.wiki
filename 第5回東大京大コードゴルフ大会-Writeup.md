@@ -1650,6 +1650,22 @@ I.<
 I.>>>
 ```
 
+```
+84:
+some-block(nop-O-block, nop-I-block)
+1578:
+84->100(PB)
+1578->100(OPIB)
+300:
+300(JIOJ+SJB)
+75:
+100:
+100(OJI+SJB)
+1621:
+100(O)
+```
+note: jump-if-canがめちゃくちゃ強い
+
 # [Triangularity](https://esolang.hakatashi.com/contests/5/submissions/5d08b0aad8e830760ca7ee94) (@akouryy1, 199 bytes)
 
 ```
