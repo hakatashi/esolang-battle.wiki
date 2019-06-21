@@ -1701,6 +1701,17 @@ END
 select substr(replace(v,substr(v,52,51),substr(v,0,52)),0,instr(v,'K'))||printf('K%.'||(instr(v,'T')-instr(v,'K')%51)||'c','K')from i
 ```
 
+標準入力は `i.v` にぜんぶ入っているのでそれを弄る。
+`(Tの行)x(N-1) + (Kの手前の空白) + (Tの列までKで埋めた文字列)` を出力している。
+ところで `substr(...,instr(v,'K'))` は `rtrim(...)` でいいのでもっと短くなる。
+
+```sql
+select rtrim(replace(v,substr(v,52,51),substr(v,0,52)))||printf('%.'||(instr(v,'T')-instr(v,'K')%51)||'c','K')from i
+```
+116 bytesになった。
+
+SQLite3は文字列処理がかんたんに書けて便利だね
+
 # [(?i:standback)](https://esolang.hakatashi.com/contests/5/submissions/5d07ff072f664461f4776211) (@drafear, 41 bytes)
 
 ```
