@@ -955,7 +955,7 @@ let rec f x=let c=stdin.Read()in printf"%c"(if x<2*c/(c+1)then 'x'else char c);f
 f 1
 ```
 
-OCamlをポートした．`stdin.Write`とかよりは`printf"%c"`が短い．`stdin.Read`はEOFでも止まらないので，エラーで落としている．`2*c/(c+1)`は`c`が-1(EOF)のときゼロ除算例外をあげて，それ以外のとき1になる．
+OCamlをポートした．`stdout.Write`とかよりは`printf"%c"`が短い．`stdin.Read`はEOFでも止まらないので，エラーで落としている．`2*c/(c+1)`は`c`が-1(EOF)のときゼロ除算例外をあげて，それ以外のとき1になる．
 
 # [golfish](https://esolang.hakatashi.com/contests/5/submissions/5d099fa1d8e830760ca7f858) (@pizzacat83a, 59 bytes)
 
