@@ -1074,6 +1074,9 @@ main=interact$unlines.s((s(!).).zipWith max).lines
 _!c=c
 s=scanl1
 ```
+行リストを上から順に「zipWith max した後の文字列の Kの右の空白をKにする畳み込み」で畳み込んだだけ。
+見ての通り出題にあるフィールドの横幅(50)を使ってないので柔軟性がちょっと高い。
+
 
 # [Hexagony](https://esolang.hakatashi.com/contests/5/submissions/5d0860c0d8e830760ca7eb3b) (@akouryy1, 115 bytes)
 
