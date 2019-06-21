@@ -713,6 +713,11 @@ main(Z)->f(1,Z).
 f(X,S)->Y=case C=io:get_chars(S,1)of"T"->1;"K"->X-50;eof->halt();_->X+1end rem 51,f(Y,if X<1->"@";0<1->C end).
 ```
 
+今回Erlang, F#, OCamlはほぼ同じ戦略で書いた．
+escriptで実行するとき先頭行にプログラムは書けないが単に空行にしておけばよい．
+`io:get_chars`は入力と同時に出力できてえらいね．
+
+
 # [Evil](https://esolang.hakatashi.com/contests/5/submissions/5d086240d8e830760ca7eb4f) (@sio_tet, 54 bytes)
 
 ```
