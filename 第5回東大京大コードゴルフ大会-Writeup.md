@@ -2231,6 +2231,8 @@ GAWiMQwwAQQwwwMwAiiMMcwiiQfQwQWwwwAQwMaiMiWfFwawaMawWMFQaMFwWQQwawaiMiQMfiQfcMMi
 
 </details>
 
+![](https://i.imgur.com/6ASbBCh.png)
+
 # [x86 Assembly (nasm)](https://esolang.hakatashi.com/contests/5/submissions/5d0756e9598247370c43871c) (@k_hanazuki, 48 bytes)
 ディスアセンブルしたものにコメントを書いたもの:
 ```
