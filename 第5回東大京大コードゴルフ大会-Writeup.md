@@ -1553,6 +1553,9 @@ See ↓nodejs↓
 console.log(""+require("fs").readFileSync(x=0).map(c=>c|(x=c&4?0:-~x%51-c%2*51)<1))
 ```
 
+- Node.js ゴルフにおいて `(""+require("fs").readFileSync(0))` は定型句になっているが、今回は文字列変換する前に `Buffer` に対して `map` で直接処理をすることで大幅に短くなった。
+- 方針は大体 [#algo-blue-cd](#algo-blue-cd) と同じ。
+
 # [Nuts](https://esolang.hakatashi.com/contests/5/submissions/5d0aaba21f6cb901ba31f8c1) (@satos___jp, 3633 bytes)
 
 <details>
