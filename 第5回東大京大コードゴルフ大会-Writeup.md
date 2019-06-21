@@ -1659,6 +1659,7 @@ while gets()
 print((k=$_.index("K"))&&" "*k+"a"*(t.index("T")-k+1)||t)
 end
 ```
+現存最古のRuby.意外と使える機能は多い. [Spec](https://gist.github.com/Muratam/e1ca1a70508109e3ce83eb4032cc2512). [ソース](http://ftp.ruby-lang.org/pub/ruby/1.0/ruby-0.49.tar.gz).
 
 # [Rust](https://esolang.hakatashi.com/contests/5/submissions/5d064f5185e3ef166c0df4ce) (@progrunner17, 148 bytes)
 
