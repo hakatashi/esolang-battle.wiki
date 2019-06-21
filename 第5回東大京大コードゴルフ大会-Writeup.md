@@ -1307,6 +1307,13 @@ interface A{static void main(String[]a)throws Exception{for(int d=1,c;(c=System.
 . as$t|[inputs]|(.[]|$t),(last+$t|sub(" "*50;"")|until(test("KT");sub("K ";"KK")))
 ```
 
+* `. as$t`: 1 行目を `$t` とする
+* `[inputs]`: 2 行目以降を配列にする
+* `(.[]|$t)`: 2 行目以降の配列のそれぞれについて `$t` を出力する
+* `last+$t`: 最後の K の行と T の行を連結して 100 文字の文字列にする
+* `sub(" "*50;"")`: 連続する空白 50 文字を削除する（ここまでで K の x 座標に `K` があり T の x 座標に `T` がある 50 文字の文字列が得られる）
+* `until(test("KT");sub("K ";"KK"))`: `"KT"` が出現するまで，`"K "` を `"KK"` に置換することを繰り返す
+
 # [Kotlin](https://esolang.hakatashi.com/contests/5/submissions/5d066cf385e3ef166c0df718) (@dnek_, 140 bytes)
 
 ```
