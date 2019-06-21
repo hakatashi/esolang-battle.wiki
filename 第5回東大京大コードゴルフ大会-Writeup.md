@@ -1666,6 +1666,8 @@ some-block(nop-O-block, nop-I-block)
 ```
 note: jump-if-canがめちゃくちゃ強い
 
+工夫した点としては、メモリは使い捨てでポインタを進めるだけにしたことで、0初期化がポインタを進めるで代用できる
+
 # [Triangularity](https://esolang.hakatashi.com/contests/5/submissions/5d08b0aad8e830760ca7ee94) (@akouryy1, 199 bytes)
 
 ```
