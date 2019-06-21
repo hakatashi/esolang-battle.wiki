@@ -1453,10 +1453,9 @@ Uh! Superior-X-O-K!
 ドキュメントにかかれていないお得情報: ①識別子にはP/pを含まなくてもよい．②ラベルはハイフンで繋がず識別子1つでもよい．
 
 
-# [プロデル](https://esolang.hakatashi.com/contests/5/submissions/5d09e5f2d8e830760ca7f8da) (@ten986, 176 bytes)
+# [プロデル](https://esolang.hakatashi.com/contests/5/submissions/5d09e5f2d8e830760ca7f8da) (@akouryy1, 本質:@ten986, 176 bytes)
 
-@ten986
-文字コードをUTF-8からShift-JISに変更して短縮した。
+(@akouryy1: 文字コードをUTF-8からShift-JISに変更して短縮した。)
 
 # [Python 3](https://esolang.hakatashi.com/contests/5/submissions/5d07d62430d9ea3163337d69) (@nonylene @paradigm_9, 65 bytes)
 
@@ -1761,7 +1760,7 @@ note: jump-if-canがめちゃくちゃ強い
 "[(a+'\n')*le"+  Ee
 ```
 
-単にPythonのコードを埋め込んだあと一回り小さくした。  
+単にPythonのコードを埋め込んだあと少しだけTriangularityの命令を用いて一回り小さくした。  
 仕様上バイト数は必ず `2*n**2-1` になるため 199bytes の次は 161bytes で、これはPythonを埋め込んでいる限り不可能っぽい。
 
 まず `iReD"T"sS@` によってスタックを `["",(Kを含む行),(空白行)*n個,(Tを含む行),(Tを含む行),(行内のTのindex)]` とする。  
