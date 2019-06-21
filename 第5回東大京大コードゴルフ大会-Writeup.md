@@ -749,11 +749,13 @@ f=fn s,i,j,f->t=IO.getn s,1
 f.("",0,0,f)
 ```
 
-# [Emoji](https://esolang.hakatashi.com/contests/5/submissions/5d074086598247370c438688) (@kurgm, 448 bytes)
+# [Emoji](https://esolang.hakatashi.com/contests/5/submissions/5d074086598247370c438688) (@kurgm, 本質: @satos___jp, 448 bytes)
 
 ```
 👥👥🚳⛽50🚘📥✂🔀📃⛽51🚘📥🍴🚲🌊⛽👥🚳🐔🚘⛽🔀👥➡🔀🚲🌊🚘🔃📤🔀⛽a🚘📲🔀👥📃👥⛽51🚘📥🌊🔀✂⛽b🚘📲🚳⛽c🚘📲⛽🚘⛽r🚘📲⛽👥📤🔀⛽a🚘📱🔀🔑🔣⛽33🚘📥🐣🚘⛽👥⛽b🚘📱🔀🔑🔣👥⛽c🚘📱👫🔍⛽r🚘📱🔀👫⛽r🚘📲⛽75🚘📥👬⛽c🚘📱👫⛽c🚘📲🚘🔃⛽r🚘📱⛽x🚘👫➡
 ```
+
+kurgm は satos さんのコードで整数を `len("aaaaaa...aaa")` みたいにして生成していたのを `int("51")` みたいなのにしたり，文字列のアクセスを `s[i:i+1]` から `s[i]` にしたりして縮めただけです（一時緑に奪われたのを適当に縮めて奪い返したあとは，Brainfuck の厚い壁で守られていた（ので，縮めようと思えばまだ縮む））。
 
 # [Emojicode](https://esolang.hakatashi.com/contests/5/submissions/5d0b4ebd0388660b6a55af7b) (@kurgm, 240 bytes)
 
