@@ -1554,6 +1554,35 @@ while($c=fgetc(STDIN))echo(1>$x=$c>S?:++$x%51-($c>J)*51)?:$c;
 
 # [PicFunge](https://esolang.hakatashi.com/contests/5/submissions/5d0bbb5b7fbce21c77a65aec) (@ten986, 187 bytes)
 
+- ゴルフしてません。
+- https://github.com/Liesegang/picfunge/blob/master/boards.py を眺めます。ほとんBeFunge93であることが分かります。
+- BeFunge93と違い、3次元です。画像のxy方向の2次元に、RGBによる3次元目を足した空間となります。つまり3次元目は必ずサイズ3です。Rの0~255の値を文字コードとみなしたものが命令となります。3次元目はR=0,G=1,B=2で、最初は(0,0,0)からx方向に進みます。
+- 3次元なのでBeFunge93にはない命令がありますが、3次元目を無視してとりあえず2次元と見なせばBeFunge93です。
+- ただしスタックは、デフォでは3次元目のRの部分を左上から使っていく、つまりコードを書き換えていくことでスタックとしているらしい。クソか？
+- スタックの数が有限らしい。画像のサイズ依存。
+- なので(0,0,0)に`A`を置いてGの次元である(0,0,1)に進み、(0,0,1)では`>`を必ず置くようにし、Gの次元にBeFunge93のコードを配置するようにするとよい。なんでやねん。
+- というわけでBeFunge93を書きます。
+
+```
+>~:"T"-v  v$~,"#"  <
+^,     _,0>1+"3"%:!|
+@_1+     0|-"K",:~ <
+ ^!:%,:"2"<
+```
+
+- これを、https://gist.github.com/ten986/e3647ccfd2458325d70216ee4e2a21f1 によって変換します。この画像を提出するとACできます。
+- 余談ですが、BeFunge98ではBeFunge93のコードが動くわけですが、上のコードはBeFunge98の最終解とbyte数が同じです。
+- BeFunge98では`"a"`のようなものを`'a`と書けるので、最終解よりも短くできます。以下がBeFunge98のコードになります。
+
+```
+>~:'T-v  v$~,#'  <
+^,    _,0>1+'3%:!|
+@_1+    0|-K',:~ <
+ ^!:%,:2'<
+```
+
+- BeFunge93適当に書いただけだから正直もっと短くできると思うのだけれど、BeFunge98の周りの言語が難しすぎて到達できなかった。つら。
+
 # [Piet](https://esolang.hakatashi.com/contests/5/submissions/5d08b80dd8e830760ca7eee6) (@dnek_, 249 bytes)
 
 # [PowerShell](https://esolang.hakatashi.com/contests/5/submissions/5d092be9d8e830760ca7f514) (@k_hanazuki, 72 bytes)
