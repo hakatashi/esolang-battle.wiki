@@ -598,9 +598,10 @@ qN%{\_o\No® *K"ø_,{\® *T"ø,\_,@\-KK+c*+o}&;}*
 攻められなかったのでgolfはしていない。
 1. Kが出現するまでfoldを使って1行目を出力
 2. Kのある行にきたなら、K + ord(26)*(len(Tのほうの文字列)-len(Kのほうの文字列)) を出力
+
 をしている。
 
-公式ドキュメントだけでは挙動がわかりにくいので(https://github.com/ZekNikZ/Convex/blob/master/src/src/gamrcorps/convex/Ops.java) を読むとよい。
+公式ドキュメントだけでは挙動がわかりにくいので([https://github.com/ZekNikZ/Convex/blob/master/src/src/gamrcorps/convex/Ops.java](https://github.com/ZekNikZ/Convex/blob/master/src/src/gamrcorps/convex/Ops.java))を読むとよい。
 
 # [copos (Ruby)](https://esolang.hakatashi.com/contests/5/submissions/5d09e36fd8e830760ca7f8cd) (@akouryy1, 2848 bytes)
 
@@ -736,7 +737,7 @@ Definition main := Extraction.launch cat.
 
 </details>
 
-今回の大会の直前にhakatashiががんばってesoang-boxで動くように実装していた。#hakatashi-kansya。そもそもACするのが難しいので取られないだろうと思ってゴルフはしていない。 Lstringについては(https://github.com/clarus/coq-list-string/blob/master/README.md )を見ると使い方がわかる。注意として、"Kのある行が出てくるまで"とするとFixpointの停止性を示せないので、ループの回数が適当なところで上から抑えれられるようにして実装する必要がある。(これ入力長上限がないばあいどうやってやるんですかね...?)
+今回の大会の直前にhakatashiががんばってesoang-boxで動くように実装していた。#hakatashi-kansya。そもそもACするのが難しいので取られないだろうと思ってゴルフはしていない。 Lstringについては([https://github.com/clarus/coq-list-string/blob/master/README.md](https://github.com/clarus/coq-list-string/blob/master/README.md))を見ると使い方がわかる。注意として、"Kのある行が出てくるまで"とするとFixpointの停止性を示せないので、ループの回数が適当なところで上から抑えれられるようにして実装する必要がある。(これ入力長上限がないばあいどうやってやるんですかね...?)
 
 # [Compile-time C++ (Clang, C++11)](https://esolang.hakatashi.com/contests/5/submissions/5d09e8b1d8e830760ca7f8e5) (@coil_kpc,writer:@paradigm_9 107 bytes)
 
@@ -813,6 +814,19 @@ f.("",0,0,f)
 ```
 
 kurgm は satos さんのコードで整数を `len("aaaaaa...aaa")` みたいにして生成していたのを `int("51")` みたいなのにしたり，文字列のアクセスを `s[i:i+1]` から `s[i]` にしたりして縮めただけです（一時緑に奪われたのを適当に縮めて奪い返したあとは，Brainfuck の厚い壁で守られていた（ので，縮めようと思えばまだ縮む））。
+
+satosの生成元のコードです(TSG LIVE!3のために変換コードを書いてた([https://github.com/satos---jp/Esolang-Snippets/emoji/emoji.py](https://github.com/satos---jp/Esolang-Snippets/emoji/emoji.py))のでそれを使った)。アルゴリズムとしては、最初に1行目を(len(input())//51-1)回出したあと、最終行をいいかんじに出力するかんじです。(まだまだゴルフできそうですね...)
+```
+	dup;dup;pushn(0);pushn(50);substr;swap;len;pushn(51);div;pushn(1);sub;[;dup;pushn(0);>;];[;swap;dup;print;swap;pushn(1);sub;];while;ceil;
+	# all, "     T    ", 0
+	swap;[;a;];set;' + 
+	# all, 0
+	swap;dup;len;dup;pushn(51);sub;swap;substr;
+	# 0,"     K    "
+	[;b;];set;pushn(0);[;c;];set;[;];[;r;];set; 
+	# q,0
+	[;dup;pushn(1);add;swap;[;a;];load;swap;dup;pushn(1);add;substr;ord;pushn(33);<;];[;dup;[;b;];load;swap;dup;pushn(1);add;substr;ord;dup;[;c;];load;add;chr;[;r;];load;swap;add;[;r;];set;pushn(75);=;[;c;];load;add;[;c;];set;];while;[;r;];load;[;x;];add;print;
+```
 
 # [Emojicode](https://esolang.hakatashi.com/contests/5/submissions/5d0b4ebd0388660b6a55af7b) (@kurgm, 240 bytes)
 
