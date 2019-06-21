@@ -687,7 +687,7 @@ char o[3000],x,*p=o;
 #define f(i)([]{for(;*i;*p++=*i++|x<1)x=*i&4?0:-~x%51-*i%2*51;}(),o)
 ```
 コンパイル時C++！だがコンパイル時計算をするとは言っていない。[実行環境](https://github.com/hakatashi/esolang-box/blob/master/boxes/cpp-compile-time-clang/script) のチェックが緩かったので `#define constexpr` で コンパイル時計算を強要してくる`constexpr`を消せる。
-不正()を防ぐために次回からは `#` と `??=`(トライグラフ) があるコードは通らなくなるらしいので [こういう感じ(@plasma_e氏提供)](https://wandbox.org/permlink/QLjHozDgOhl9xOGY)で頑張ることになりそう
+不正()を防ぐために次回からは `#` と `??=`(トライグラフ) があるコードは通らなくなるらしいので [こういう感じ(@plasma_e氏提供)](https://wandbox.org/permlink/wxIvEmPGpcr8nFl4)で頑張ることになりそう
 
 # [Crystal](https://esolang.hakatashi.com/contests/5/submissions/5d0654c885e3ef166c0df586) (@n4o847, 58 bytes)
 
