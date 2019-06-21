@@ -1589,6 +1589,8 @@ while($c=fgetc(STDIN))echo(1>$x=$c>S?:++$x%51-($c>J)*51)?:$c;
 
 # [Piet](https://esolang.hakatashi.com/contests/5/submissions/5d08b80dd8e830760ca7eee6) (@dnek_, 249 bytes)
 
+![](https://i.imgur.com/r57hB5W.png)
+
 # [PowerShell](https://esolang.hakatashi.com/contests/5/submissions/5d092be9d8e830760ca7f514) (@k_hanazuki, 72 bytes)
 
 ```
