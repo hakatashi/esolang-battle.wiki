@@ -2022,9 +2022,9 @@ module c;reg[407:0]c,i;initial begin c=$fgets(i,1<<31);while($fgets(c,1<<31))$wr
 # [Vim](https://esolang.hakatashi.com/contests/5/submissions/5d09c7f6d8e830760ca7f89b) (@coil_kpc, 11 bytes)
 
 ```
-GrRjl)dZZ
+<C-v>GrRjl<C-v>)dZZ
 ```
-
+長方形を先に塗っていらないところを消す方針。消す時に空白で上書きするよりdしてしまった方が短い。
 # [wake](https://esolang.hakatashi.com/contests/5/submissions/5d08cf31d8e830760ca7f0d8) (@drafear, 54 bytes)
 
 ```
