@@ -896,6 +896,12 @@ satosの生成元のコードです(TSG LIVE!3のために変換コードを書�
 	[;dup;pushn(1);add;swap;[;a;];load;swap;dup;pushn(1);add;substr;ord;pushn(33);<;];[;dup;[;b;];load;swap;dup;pushn(1);add;substr;ord;dup;[;c;];load;add;chr;[;r;];load;swap;add;[;r;];set;pushn(75);=;[;c;];load;add;[;c;];set;];while;[;r;];load;[;x;];add;print;
 ```
 
+@dnek_: bfに阻まれて出せなかった433bytes。
+```
+💬1💬👥🔢🔀📲⛽👥💬1💬👥👥👥📱🔀🔢👫🔀📲📱🔑💬!💬🐣🚘⛽🚘🔃💬💬👥📲💬 💬👥📲⛽👥📃💬💬📱📃🐔🚘⛽👥💬💬📱📃🔑💬K💬👬🔚💬K💬💬 💬📲🐧💬💬📱📃💬51💬🔢💸💬j💬📲💬1💬📱💬j💬📱🐔🔚💬 💬📱🐧🔙👥💬j💬📱🔑🐧💬💬📱🔀👫💬💬📲🚘🔃💬💬📱➡
+```
+Emojiではkey-value型の変数を格納できるが、`👥`(dup)を使い、`💬1💬`-`1`や`💬💬`-`💬💬`といったkey-valueを作って節約した。
+
 # [Emojicode](https://esolang.hakatashi.com/contests/5/submissions/5d0b4ebd0388660b6a55af7b) (@kurgm, 240 bytes)
 
 ```
