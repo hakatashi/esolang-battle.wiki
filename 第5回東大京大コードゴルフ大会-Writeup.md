@@ -462,9 +462,10 @@ qN/$)\)N+\,*_'T#@'K#_S*@@-)'X*
 
 # [Common LISP (SBCL)](https://esolang.hakatashi.com/contests/5/submissions/5d0c7e5a3e87f331d39170c0) (@kurgm, 150 bytes)
 
-```
+```lisp
 (defun m(u k i)(let((c(read-char))(j(mod(1+ i)51)))(princ(or k(= u i)c))(case c(#\T(m i k j))(#\K(m u c j))(t(or(if k(= u i))(m u k j))))))(m 0 nil 1)
 ```
+`m` は一文字ずつ呼んでいく再帰関数で，引数は `u`: T の x 座標，`k`: K が出現したかどうか（`#\K` or `nil`），`i`: 現在読んでいる文字の x 座標になっているはず。1 文字を出力したあと，読んだ文字で分岐して引数を変えて `m` を呼んだり呼ばなかったりしている。
 
 # [cmd.exe](https://esolang.hakatashi.com/contests/5/submissions/5d094dc2d8e830760ca7f6d6) (@__dAi00, 510 bytes)
 
@@ -521,7 +522,7 @@ if not %i% == %tl% (
 
 # [COBOL](https://esolang.hakatashi.com/contests/5/submissions/5d0b9f517fbce21c77a659a0) (@kurgm, 305 bytes)
 
-```
+```cobol
 	PROGRAM-ID.A.DATA DIVISION.LOCAL-STORAGE SECTION. 1 L PIC X(51).
 	1 T PIC X(51). 1 I PIC 99. 1 K PIC 9. PROCEDURE DIVISION.A.MOVE
 	1 TO I.ACCEPT L.B.IF"T"=L(I:1)MOVE L TO T.IF"K"=L(I:1)MOVE
@@ -1011,7 +1012,7 @@ end
 
 # [Fortran 2018](https://esolang.hakatashi.com/contests/5/submissions/5d08bad5d8e830760ca7ef13) (@kurgm, 120 bytes)
 
-```
+```fortran
 character(51)t,l
 read'(a)',t
 2 print'(a)',t
@@ -1299,7 +1300,7 @@ interface A{static void main(String[]a)throws Exception{for(int d=1,c;(c=System.
 
 # [jq](https://esolang.hakatashi.com/contests/5/submissions/5d0995acd8e830760ca7f828) (@kurgm, 82 bytes)
 
-```
+```jq
 . as$t|[inputs]|(.[]|$t),(last+$t|sub(" "*50;"")|until(test("KT");sub("K ";"KK")))
 ```
 
@@ -1618,7 +1619,7 @@ print(a*len(b)+a+f"{c.rstrip():0<{a.find('T')}}0")
 
 # [Racket](https://esolang.hakatashi.com/contests/5/submissions/5d0b5cb30388660b6a55b030) (@kurgm, 131 bytes)
 
-```
+```racket
 #!racket
 (define(m t l)(if(string>? l t)(m(string-replace t" T""TT")l)(begin(display t)(newline)(m t(read-line)))))(m(read-line)"")
 ```
