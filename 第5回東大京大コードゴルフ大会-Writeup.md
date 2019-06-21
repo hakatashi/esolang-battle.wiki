@@ -1310,7 +1310,7 @@ interface A{static void main(String[]a)throws Exception{for(int d=1,c;(c=System.
 * `. as$t`: 1 行目を `$t` とする
 * `[inputs]`: 2 行目以降を配列にする
 * `(.[]|$t)`: 2 行目以降の配列のそれぞれについて `$t` を出力する
-* `last+$t`: 最後の K の行と T の行を連結して 100 文字の文字列にする
+* `last+$t`: 配列最後の K の行と T の行を連結して 100 文字の文字列にする
 * `sub(" "*50;"")`: 連続する空白 50 文字を削除する（ここまでで K の x 座標に `K` があり T の x 座標に `T` がある 50 文字の文字列が得られる）
 * `until(test("KT");sub("K ";"KK"))`: `"KT"` が出現するまで，`"K "` を `"KK"` に置換することを繰り返す
 
@@ -1633,6 +1633,12 @@ print(a*len(b)+a+f"{c.rstrip():0<{a.find('T')}}0")
 #!racket
 (define(m t l)(if(string>? l t)(m(string-replace t" T""TT")l)(begin(display t)(newline)(m t(read-line)))))(m(read-line)"")
 ```
+`m` は再帰関数になっていて `t` は出力したい行の内容を，`l` は入力された行の内容を持っている。
+
+* 最後の行を読むまでは `t` には T の行が入っている。 `l` は空白だけの文字列なので `(string>? l t)`（辞書順比較）は偽であるから，`t` を出力する
+* 最後の行にくると `(string>? l t)` が真になる。`t` の `" T"` を `"TT"` に置換して，出力はせず `m` を呼ぶ
+* ↑を繰り返すと `t` の値 `"   TTTTTTT  "` の T が左に伸びていく。やがて左端が `K` の x 座標まで達すると， `(string>? l t)` が真でなくなる。そうすると `t` が出力される
+* 最後は辞書順比較のところで `#eof` と比較しようとしてエラーで落ちる。
 
 # [Rail](https://esolang.hakatashi.com/contests/5/submissions/5d06725585e3ef166c0df740) (@akouryy1, 115 bytes)
 
