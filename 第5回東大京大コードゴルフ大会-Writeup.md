@@ -73,6 +73,8 @@ WHILEe>0:
 빠볾햬처복져뒤뱩뗴벬벐따벡데로
 ```
 
+![](https://i.imgur.com/HVk7Oca.png)
+
 # [Alice](https://esolang.hakatashi.com/contests/5/submissions/5d0794c7ba04b070cdc93c59) (@kuromunori, 151 bytes)
 
 ```
