@@ -734,9 +734,9 @@ Definition main := Extraction.launch cat.
 
 ```
 
-今回の大会の直前にhakatashiががんばってesoang-boxで動くように実装していた。#hakatashi-kansya。そもそもACするのが難しいので取られないだろうと思ってゴルフはしていない。 Lstringについては(https://github.com/clarus/coq-list-string/blob/master/README.md)を見ると使い方がわかる。注意として、"Kのある行が出てくるまで"とするとFixpointの停止性を示せないので、ループの回数が適当なところで上から抑えれられるようにして実装する必要がある。(これ入力長上限がないばあいどうやってやるんですかね...?)
-
 </details>
+
+今回の大会の直前にhakatashiががんばってesoang-boxで動くように実装していた。#hakatashi-kansya。そもそもACするのが難しいので取られないだろうと思ってゴルフはしていない。 Lstringについては(https://github.com/clarus/coq-list-string/blob/master/README.md )を見ると使い方がわかる。注意として、"Kのある行が出てくるまで"とするとFixpointの停止性を示せないので、ループの回数が適当なところで上から抑えれられるようにして実装する必要がある。(これ入力長上限がないばあいどうやってやるんですかね...?)
 
 # [Compile-time C++ (Clang, C++11)](https://esolang.hakatashi.com/contests/5/submissions/5d09e8b1d8e830760ca7f8e5) (@coil_kpc,writer:@paradigm_9 107 bytes)
 
