@@ -1761,6 +1761,14 @@ note: jump-if-canがめちゃくちゃ強い
 "[(a+'\n')*le"+  Ee
 ```
 
+単にPythonのコードを埋め込んだあと一回り小さくした。  
+仕様上バイト数は必ず `2*n**2-1` になるため 199bytes の次は 161bytes で、これはPythonを埋め込んでいる限り不可能っぽい。
+
+まず `iReD"T"sS@` によってスタックを `["",(Kを含む行),(空白行)*n個,(Tを含む行),(Tを含む行),(行内のTのindex)]` とする。  
+その後文字列 `"[(a+'\n')*len(b)+c.rstrip().ljust(x,'*')for d,c,*b,a,x in[stack]"` を積んで eval する。  
+これによってスタックは `[[(出力文字列)]]` となるので、最後に `e` によって配列を1段剥がす。
+
+
 # [UberGenes](https://esolang.hakatashi.com/contests/5/submissions/5d0c6b733e87f331d3916f8a) (@drafear, 78 bytes)
 
 ```
