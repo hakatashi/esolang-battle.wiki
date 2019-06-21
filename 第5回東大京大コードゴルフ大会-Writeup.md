@@ -1699,6 +1699,8 @@ while let l=readLine(){print(String(l.map{d=$0=="T" ?0:(d-($0=="K" ?49:-1))%50
 return d<1 ?"a":$0}))}
 ```
 
+あまり知らない言語で無駄な記述も残っているがよいアルゴリズム([#algo-blue-cd](#algo-blue-cd))に助けられてなんとか最短を取れた。
+
 # [Tetris](https://esolang.hakatashi.com/contests/5/submissions/5d0ba4d77fbce21c77a659c2) (@sio_tet, 217 bytes)
 
 ```
