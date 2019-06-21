@@ -47,6 +47,33 @@
 ```
 |¤' ÜUć'TkXg->D∍X?,vX,
 ```
+```
+|   入力全部取る（行ごとの配列が入る）
+¤   aをpopせずにaのlastをコピー
+'   空白 push（アポストロフィと空白の2バイト）
+Ü   a, b取ってaの右側のbをtrim
+U   変数Xに代入
+ć   a取ってa[1:], a[0]
+'T  'T' push
+k   a, b取ってa.indexOf(b)
+X   変数X push
+g   長さ取る
+-   引き算
+>   インクリメント
+D   dup
+∍   a, b取ってaを長さbまで伸ばす/縮める（伸ばすときはパターンの繰り返しになる）
+X   X push
+?   改行なし出力
+,   改行出力
+v   enum map（今回indexもitemも使ってないけど）、閉じ括弧は省略
+  X   X push
+  ,   改行出力
+```
+- 一番のポイントは`∍`が整数型を文字列に変換してから伸ばしてくれるところ。
+
+  - 05AB1Eは印字可能な1字をpushするコマンドがないので大抵`'K`とかしないといけないが、長さを`D`でdupして使えたので1バイトで済んだ。
+  - 今回の制約なら1or2桁の整数なので問題なし。
+  - [これ](https://esolang.hakatashi.com/contests/5/submissions/5d0b3c4b0388660b6a55ae9b)を見るとわかる。
 
 # [2sable](https://esolang.hakatashi.com/contests/5/submissions/5d0bbf8a7fbce21c77a65b16) (@drafear, 27 bytes)
 
