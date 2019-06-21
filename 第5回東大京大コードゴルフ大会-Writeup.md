@@ -910,6 +910,7 @@ Until Amy is dominant towards Alicia
 ```
 </details>
 かっこで囲まれているのはコメントです(は？)。人の名前は一文字が最適です。
+
 # [><>](https://esolang.hakatashi.com/contests/5/submissions/5d099dbed8e830760ca7f850) (@pizzacat83a, 63 bytes)
 
 ```
