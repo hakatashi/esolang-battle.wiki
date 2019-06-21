@@ -170,10 +170,11 @@ t+=index($0,"T"){sub(/K /,1e99)}$0=substr($0,1,t-1)1
 雑に書いただけ
 ```
 while(c=getc(),putc(c),c%8==0);(1行目)
-a=51(2行目後半)
+b=a=51(2行目後半)
 while(1) {
 for(b=--a;b;--b) {c=getc();putc(c);if(c%2) goto K;} (下から2行目までの内側ループ)
-getc();putc(a);(外側ループ)
+getc();putc(a);b=a;(外側ループ)
+}
 K:
 while(k--) putc(a);
 ```
