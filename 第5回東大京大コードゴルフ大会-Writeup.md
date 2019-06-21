@@ -1246,7 +1246,7 @@ e"(K) |(T%D\{50}) ""$2T$1
 interface A{static void main(String[]a)throws Exception{for(int d=1,c;(c=System.in.read())>0;d=c>83?1:(d-c%2*51+1)%51)System.out.write(d<1?35:c);}}
 ```
 
-このコードで用いられているアルゴリズムを勝手に [#algo-blue-cd](#algo-blue-cd) と命名する。
+このコードで用いられているアルゴリズムを [#algo-blue-cd](#algo-blue-cd) と呼ぶことにする。
 
 <span id="algo-blue-cd"></span>
 ### #algo-blue-cd
@@ -1577,6 +1577,20 @@ Uh! Superior-X-O-K!
 
 
 # [プロデル](https://esolang.hakatashi.com/contests/5/submissions/5d09e5f2d8e830760ca7f8da) (@akouryy1, 本質:@ten986, 176 bytes)
+
+```
+k=「K」
+x=コンソール
+a=xから受け取
+『c=xから受け取
+e=cからkを探-1
+aを報告
+もしe>=0なら
+d=aから「T」を探
+e回『xへ「 」を表示』を繰り返
+d-e回『xへkを表示』を繰り返
+終了』を繰り返
+```
 
 (@akouryy1: 文字コードをUTF-8からShift-JISに変更して短縮した。)
 
