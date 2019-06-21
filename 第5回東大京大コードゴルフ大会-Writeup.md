@@ -671,7 +671,7 @@ Definition main := Extraction.launch cat.
 
 </details>
 
-# [Compile-time C++ (Clang, C++11)](https://esolang.hakatashi.com/contests/5/submissions/5d09e8b1d8e830760ca7f8e5) (@coil_kpc, 107 bytes)
+# [Compile-time C++ (Clang, C++11)](https://esolang.hakatashi.com/contests/5/submissions/5d09e8b1d8e830760ca7f8e5) (@coil_kpc,writer:@paradigm_9 107 bytes)
 
 ```
 #define constexpr
