@@ -650,6 +650,17 @@ puts `dd`.gsub(/[^T]{50}\K./,"T").sub /K */{|y|"K"*y.size}
 using S=System.Console;class A{static void Main(){for(int d=1,c;;S.Write("#\n "[d<1?0:c%3]),d=c>83?1:++d%51-c%2*51)c=S.Read();}}
 ```
 
+- まずはakouryyさんのjavaを移植します。C#のコツは https://github.com/wass88/esolang-battle-0-archive/blob/master/writeup.md#c-mono-158b-murata を眺めます。131bytesです。
+```
+using S=System.Console;class A{static void Main(){for(int d=1,c;(c=S.Read())>0;d=c>83?1:(d-c%2*51+1)%51)S.Write(d<1?'#':(char)c);}}
+```
+- `(d-c%2*51+1)%51`は`++d%51-c%2*51`と書けます。-1byteです。
+- `(char)`が長いので、方針を変えて、`d<1?'#':(char)c`を`"#\n "[d<1?0:c%3]`とします。+2bytesです。
+- `c%3`は、ASCIIコードを3で割った余りが、`TK`は0、`\n`は1、` `は2であることを利用します。
+- ところで`S.Read()`はEOFでは-1を返すので、無限ループをしたとしても`"#\n "[d<1?0:c%3]`の部分で配列外参照で異常終了します。出力さえ合っていれば異常終了してもよいので利用します。
+- forの第2項`(c=S.Read())>0`の部分を削除し、代わりにforの中身の最初で`c=S.Read();`します。forの中身が2文以上になるので、`{}`が必要になり、`for(int d=1,c;;d=c>83?1:++d%51-c%2*51){c=S.Read();S.Write("#\n "[d<1?0:c%3]);}`となります。`()>0`が消えて`{;}`が増えたので-1byteです。
+- forの第3項は`,`で書き並べてもよいので、forの2文目を移します。`for(int d=1,c;;S.Write("#\n "[d<1?0:c%3]),d=c>83?1:++d%51-c%2*51)c=S.Read();}`となり、`{}`が消えたので-2bytesとなり、これで128bytesとなりました。
+
 # [Cubix](https://esolang.hakatashi.com/contests/5/submissions/5d0c60b37fbce21c77a661ca) (@yamerarenaku, 57 bytes)
 
 ```
