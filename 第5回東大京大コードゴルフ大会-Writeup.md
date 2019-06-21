@@ -2102,6 +2102,8 @@ return d<1 ?"a":$0}))}
 
 あまり知らない言語で無駄な記述も残っているがよいアルゴリズム([#algo-blue-cd](#algo-blue-cd))に助けられてなんとか最短を取れた。
 
+(@dnek_: こちらのチームもほぼ同じでString initializerに思い至らず負けてしまったが、`=="T"`と`=="K"`をそれぞれ`>"S"`と`>"J"`で書いていた。これを適用すると2バイト減る。)
+
 # [Tetris](https://esolang.hakatashi.com/contests/5/submissions/5d0ba4d77fbce21c77a659c2) (@sio_tet, 217 bytes (参考:202bytes))
 
 ```
