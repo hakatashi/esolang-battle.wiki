@@ -107,6 +107,11 @@ WHILEe>0:
 
 ![](https://i.imgur.com/HVk7Oca.png)
 
+- あまりゴルフしていない。
+- ハングルで記述するスタックベースの２次元言語。方針は [#algo-blue-cd](#algo-blue-cd) と同じ。
+- [AheuiChem](http://yoo2001818.github.io/AheuiChem/) というオンラインエディタがあり、とてもえらい。画像のように表示されてとてもわかりやすい。
+- Google 翻訳にかけると[こうなる](https://translate.google.co.jp/?hl=ja#view=home&op=translate&sl=ko&tl=ja&text=%EB%B6%80%EB%AB%84%EB%AE%87%EC%B2%98%EB%B9%BC%20%EB%B0%A3%EB%B5%93%EB%96%BC%EC%9F%88%ED%91%B8%EC%B2%98%ED%92%B0%EB%B6%81%EB%BA%98%ED%91%B8%EC%B0%A8%ED%91%B8%0A%EB%B6%9B%EB%B0%9E%EB%94%B0%EC%A1%B0%EB%8B%A4%ED%90%88%EB%BF%A8%EB%AE%A3%ED%92%94%20%EB%BF%8C%EB%B6%8C%EB%B7%9D%EB%8D%94%20%EB%B0%A7%EB%8F%BC%EB%A7%A3%0A%EB%B9%A0%EB%B3%BE%ED%96%AC%EC%B2%98%EB%B3%B5%EC%A0%B8%EB%92%A4%EB%B1%A9%EB%97%B4%EB%B2%AC%EB%B2%90%EB%94%B0%EB%B2%A1%EB%8D%B0%EB%A1%9C)。
+
 # [Alice](https://esolang.hakatashi.com/contests/5/submissions/5d0794c7ba04b070cdc93c59) (@kuromunori, 151 bytes)
 
 ```
