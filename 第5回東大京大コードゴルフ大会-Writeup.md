@@ -79,7 +79,7 @@ v   enum map（今回indexもitemも使ってないけど）、閉じ括弧は�
 
 そして`∍`はパターンpop、長さpopをしてパターンを長さに合わせて伸長/短縮するのだが、普通に考えれば`и`と同じくスワップしないといけないので、`'Ks∍`で5bytesである。
 
-だが`∍`はパターンに整数を渡しても**勝手に文字列に変換してくれる**ため、長さを`D`でdupしておけばなんと`D∍`の3バイトで済む。
+だが`∍`はパターンに整数を渡しても**勝手に文字列に変換してくれる**ため、長さをdupしておけばなんと`D∍`の3バイトで済む。
 [今回のテストケース](https://esolang.hakatashi.com/contests/5/submissions/5d0b3c4b0388660b6a55ae9b)では長さ`13`だったので`1313131313131`のようになった。
 
 # [2sable](https://esolang.hakatashi.com/contests/5/submissions/5d0bbf8a7fbce21c77a65b16) (@drafear, 27 bytes)
@@ -1527,6 +1527,17 @@ while(true) {
 ```
 0{1+idrd75=51*r84>*-d51>*dr1>+o0c}0dc
 ```
+
+- TSG の moratorium さんが作った言語。スタック型で、関数の定義・呼び出しができるのが特徴。比較的短く書けるので好き。
+- とはいえ関数を使うよりスタックで頑張ったほうが短くなるので、条件分岐をなくし、ループを１つにまとめる。方針は [#algo-blue-cd](#algo-blue-cd) と同じで、これにより分岐が要らなくなる。擬似コード：
+  ```
+  x = 0
+  loop:
+    c = input()
+    x = (x + 1) * (c < 'T') - (c == 'K') * 51
+    print(c + (x < 1))
+  ```
+- 無限ループだが、入力で落ちて AC する。
 
 # [なでしこ3](https://esolang.hakatashi.com/contests/5/submissions/5d086b1bd8e830760ca7eb97) (@nonylene, 92 bytes)
 
