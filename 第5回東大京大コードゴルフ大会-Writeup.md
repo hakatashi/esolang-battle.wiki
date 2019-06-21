@@ -1485,6 +1485,40 @@ Av
 A^
 ```
 
+```
+void $() {
+r=64
+c=getc
+putc(c)
+dir = r<=>c
+if(dir = 1) $()
+else {T(), putInt(0)}
+}
+
+void T() {
+resA = A(49,49)
+if(resA=1) return;
+c=getc()
+putc(c)
+getc()
+putc(49)
+T();
+}
+
+int A(int l, int r=49) {
+c=getc()
+putc(c)
+dir = c/r
+if(dir>0) {
+  while(l--) putc(r)
+  return 1;
+}
+if(--l) return A(l,r);
+return 0;
+}
+```
+なんと2次元の中で関数が呼べる！最高！みんなも書きたいでしょ？
+
 # [reversed-c](https://esolang.hakatashi.com/contests/5/submissions/5d0bab477fbce21c77a65a1f) (@akouryy1, 83 bytes)
 
 ```
