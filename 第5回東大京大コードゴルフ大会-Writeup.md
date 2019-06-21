@@ -1373,6 +1373,11 @@ do{d=readLine()!!.indexOf('K')
 println(s)}while(d<0)
 print("".padEnd(d).padEnd(s.indexOf('T')+1,'K'))}
 ```
+今回はgolfした結果かなり見たまんまになったのでKotlinは良い言語だと思う。
+paddingは偉大。
+
+気付きにくい（？）ポイントはdoを使って後置whileしているところだろうか。
+これでkのindexを残しながらループを回せる。
 
 # [Lazy-K](https://esolang.hakatashi.com/contests/5/submissions/5d0c7a193e87f331d3917064) (@satos___jp, 1547 bytes)
 
