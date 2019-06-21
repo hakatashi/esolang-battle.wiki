@@ -1121,7 +1121,7 @@ end
 <htms id="htms"><q><code><q>eval</q></code><sub><q>constructor</q></sub><ins><q>return stdin.replace(/([^T]{50})./g,"$1T").replace(/K */,m=>m.replace(/./g,"K"))</q></ins><ins></ins></q></htms>
 ```
 window["key1"] ["key2"] (args) が可能なのでjsを実行する。
-[実行環境](https://github.com/hakatashi/esolang-box/blob/master/boxes/htms/htms-cli.js)では `window.eval("...")` が抑制されているので、 `window.eval.constructor("return ...")()` と書けば通る.jsfuck(`!+[]()`で書くjs)で使われる手法です.
+[実行環境](https://github.com/hakatashi/esolang-box/blob/master/boxes/htms/htms-cli.js)では `window.eval("...")` が抑制されているので、 `window.eval.constructor("return ...")()` と書けば通る(jsfuck(`!+[]()`で書くjs)で使われる手法).`window.eval` じゃなくても `window.atob` とかでもよい(単に`eval`が4文字で短いから使っているだけ).なお最後の閉じタグは省略できるらしいのでもう少し短くなる。
 
 
 # [HyperTorus](https://esolang.hakatashi.com/contests/5/submissions/5d07f9e22f664461f47761ca) (@satos___jp, 256 bytes)
