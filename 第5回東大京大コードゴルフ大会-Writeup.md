@@ -1772,6 +1772,9 @@ g
 ```
 begin integer c,i,t,k;a:i:=i-i//80*80+1;c:=rank(inchar);if c=84then t:=i;if c=75then k:=1;outchar(if t=i or k=1then'T'else' ');if i<t or k=0then goto a;end
 ```
+1 文字ずつ入出力しているのだが，何故か 1 行が 80 文字で固定らしい。よくわからない。
+
+`c` は入力された文字のコード，`i` は x 座標（1〜80），`t` は T の x 座標，`k` は k が出現したかどうかを保持している。while もあるんだけど goto の方が短かった。
 
 # [SNOBOL4](https://esolang.hakatashi.com/contests/5/submissions/5d0718f76fdcbe70e365b039) (@shell_mug, 98 bytes)
 
