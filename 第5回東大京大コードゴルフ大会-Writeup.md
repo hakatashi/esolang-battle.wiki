@@ -2032,6 +2032,7 @@ F	LGT(OUTPUT = T,K = TRIM(INPUT))	:S(F)
 	OUTPUT = K DUPL(1,SIZE(T) - SIZE(K))
 END
 ```
+各行の入力文字列が辞書順で（最終行）>（最初の行）>（空白の行）となっていることを使った。
 
 # [SNUSP](https://esolang.hakatashi.com/contests/5/submissions/5d07a88aba04b070cdc93d42) (@kuromunori, 264 bytes)
 
