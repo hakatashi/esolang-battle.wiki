@@ -1602,6 +1602,16 @@ paddingは偉大。
 
 </details>
 
+λ計算言語シリーズ。入出力の副作用を気にする必要がないのでいちばん書きやすいと思う。生成には[https://github.com/satos---jp/lambda_implementation/blob/34ad3d859d4339ab0184fa9376a9e2ed05548c97/unlambda_ruby/kmc_tsg_lazyk.rb](https://github.com/satos---jp/lambda_implementation/blob/34ad3d859d4339ab0184fa9376a9e2ed05548c97/unlambda_ruby/kmc_tsg_lazyk.rb)を使った。最終日あたりで@kcz146と戦ったのでそれなりに短くなっている。アルゴリズムはおおよそ[#algo-red-bf](#algo-red-bf)を使っている。
+
+ショートコーディングのこつとして、
+- 自然数生成(今回の場合50がいる)はめちゃコストがかかるので、累乗などを利用する(今回は`*50`を`(n. s. z. n s (n s z)) (*2 *5)`として生成した)
+- でかい関数のλ抽象はコストが思いので、適宜小さな関数とそれらの適用に分割する
+- 関数適用を表現するのに(MN)と`MNの2種類の表現法があるので適宜短くなるように使い分ける
+
+などを使った。
+
+
 # [Lua](https://esolang.hakatashi.com/contests/5/submissions/5d0a665d1f6cb901ba31f565) (@nonylene, 83 bytes)
 
 ```
