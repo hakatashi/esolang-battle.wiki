@@ -933,7 +933,7 @@ f.("",0,0,f)
 
 kurgm は satos さんのコードで整数を `len("aaaaaa...aaa")` みたいにして生成していたのを `int("51")` みたいなのにしたり，文字列のアクセスを `s[i:i+1]` から `s[i]` にしたりして縮めただけです（一時緑に奪われたのを適当に縮めて奪い返したあとは，Brainfuck の厚い壁で守られていた（ので，縮めようと思えばまだ縮む））。
 
-satosの生成元のコードです(TSG LIVE!3のために変換コードを書いてた([https://github.com/satos---jp/Esolang-Snippets/blob/master/emoji/emoji.py](https://github.com/satos---jp/Esolang-Snippets/blob/master/emoji/emoji.py))のでそれを使った)。アルゴリズムとしては、最初に1行目を(len(input())//51-1)回出したあと、最終行をいいかんじに出力するかんじです。(まだまだゴルフできそうですね...)
+satosの生成元のコードです(TSG LIVE!3のために変換コードを書いてた([https://github.com/satos---jp/Esolang-Snippets/blob/93a899bfd0d0fd3648762baef437a59e102ed68d/emoji/emoji.py](https://github.com/satos---jp/Esolang-Snippets/blob/93a899bfd0d0fd3648762baef437a59e102ed68d/emoji/emoji.py))のでそれを使った)。アルゴリズムとしては、最初に1行目を(len(input())//51-1)回出したあと、最終行をいいかんじに出力するかんじです。(まだまだゴルフできそうですね...)
 ```
 	dup;dup;pushn(0);pushn(50);substr;swap;len;pushn(51);div;pushn(1);sub;[;dup;pushn(0);>;];[;swap;dup;print;swap;pushn(1);sub;];while;ceil;
 	# all, "     T    ", 0
@@ -1264,7 +1264,7 @@ wvwwWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwW
 λ計算言語シリーズ。関数をλリフティングされた状態で定義してやる必要がある。
 自然数を作る際に、そのまま作ろうとするとコードが長くなるので、2^nを順番に定義してそれらの和で自然数を作った。
 また、スタックの底のほうの定義を取り出すのにはコストが高くなるので、よく使う関数は適宜再定義してスタックの上のほうに持ち上げるとよい。
-生成に使ったコードは[https://github.com/satos---jp/Esolang-Snippets/blob/master/grass.py](https://github.com/satos---jp/Esolang-Snippets/blob/master/grass.py)から見れる。
+生成に使ったコードは[https://github.com/satos---jp/Esolang-Snippets/blob/93a899bfd0d0fd3648762baef437a59e102ed68d/grass.py](https://github.com/satos---jp/Esolang-Snippets/blob/93a899bfd0d0fd3648762baef437a59e102ed68d/grass.py)から見れる。
 
 # [gs2](https://esolang.hakatashi.com/contests/5/submissions/5d0b6e010388660b6a55b0a6) (@drafear, 22 bytes)
 
