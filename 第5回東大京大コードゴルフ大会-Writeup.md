@@ -994,6 +994,42 @@ evilはすっきり書けて楽しいので皆も書きましょう。
 L=raw_input("")@(!len(R=rstrip(raw_input(L+"\n"))))வரை முடி printf(R+"*"*(find(L,"T")-len(R)+1))
 ```
 
+- タミル語を話す子供たち向けのプログラミング言語
+- ドキュメントが全てタミル語
+- 正直短く書くテクニックより言語の知識を得る情報力の方が重要っぽい
+- 設計者による[論文](https://arxiv.org/pdf/0907.4960)には
+>Ezhil converts the program code into Python AST objects and executes them as Python objects with full access to the Python programming language eanvironment.
+
+- と書いてあるので、Pythonコードをインジェクションできる可能性を夢見てインタプリタのソースを読む
+- [string周りの組み込み関数のデモ](https://github.com/Ezhil-Language-Foundation/Ezhil-Lang/blob/c366e6d89e3364650391b7813847e1476ecf93ac/tests/string_demo.n)
+- [タミル語のコマンドとPythonの(?)コマンドとの対応表](https://github.com/Ezhil-Language-Foundation/Ezhil-Lang/blob/c366e6d89e3364650391b7813847e1476ecf93ac/ezhil/ezhil.py)
+- 序盤の愚直Pythonコードを移植して[373 bytes](https://esolang.hakatashi.com/contests/5/submissions/5d06259985e3ef166c0df330)
+- その後daiさんとkurgmさんが`rstrip`を用いた70 bytesのPythonコードを書いたので移植したいと思ったが、`rstrip`が先程のページにないので諦めた
+```python
+L=""
+while 1:
+ R=input(L).rstrip()
+ if R:L=R+"*"*(len(L)+~len(R))+"\n"
+```
+- ダメ元でリポジトリ内を`rstrip`で検索したら[これ](https://github.com/Ezhil-Language-Foundation/Ezhil-Lang/blob/c366e6d89e3364650391b7813847e1476ecf93ac/Notes/builtins)がヒットした
+- つまり`rstrip("hogehoge    ")`でいいらしい…！
+- Pythonをそのまま移植したところ161 bytes
+- Ezhilはエラーを標準出力に吐くので`raw_input`のEOFエラーでループを抜けるテクは無理
+- などPythonとEzhilの微妙な文法の違いから冗長になったので，適当にコードをいじって110 bytes
+```
+# 最初の行を読む
+L=raw_input("") # raw_inputは引数を必ず1つ与える必要があるらしい
+# 1行読んでrstripしてRに格納
+# Rが""でなくなるまでループ
+# whileの中身は空
+@(!len(R=rstrip(raw_input(L+"\n"))))வரைமுடி
+# 最終行を出力
+printf(R+"*"*(find(L,"T")-len(R)+1)) 
+```
+- タミル文字は基本1文字3 bytesなのでASCII文字で書けることはASCII文字で書いた方が短く済む事が多く，ゴルフするとほぼASCII文字になる
+- 結局インジェクションはできなかったが，`eval`がEzhilとして解釈されるのに対して，`eval(raw_input())`であることで有名な`input()`はPythonとしてevalされるらしい
+
+
 # [Fetlang](https://esolang.hakatashi.com/contests/5/submissions/5d0a7b391f6cb901ba31f64f) (@yyyuuuummmmaaa1, 1367 bytes)
 
 <details>
