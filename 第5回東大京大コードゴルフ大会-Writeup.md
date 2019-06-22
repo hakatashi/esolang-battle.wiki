@@ -88,6 +88,8 @@ v   enum map（今回indexもitemも使ってないけど）、閉じ括弧は�
 I|¤ðÜrsgF=}'TksD?g-Å9J?
 ```
 
+2sableは実質05AB1Eなので自チームが持っていた05AB1Eのコードを貼り付けた。
+
 # [ABC](https://esolang.hakatashi.com/contests/5/submissions/5d0b58ea0388660b6a55b015) (@n4o847, 96 bytes)
 
 ```
@@ -291,6 +293,8 @@ f
 }
 f
 ```
+
+Cのコードを利用。無限ループだが、`'K'|'T'|' '=125` となったところで `~a&5=0` となりゼロ除算で落ちて停止する。
 
 # [Beatnik](https://esolang.hakatashi.com/contests/5/submissions/5d0c09e37fbce21c77a65fb0) (@yyyuuuummmmaaa1, 623 bytes)
 
@@ -583,6 +587,14 @@ golflangの癖に高機能な[公式エディタ](https://dzaima.github.io/Canva
 qN/$)\)N+\,*_'T#@'K#_S*@@-)'X*
 ```
 
+最初の行と最終行を取り出して、1行目を残りの行数回繰り返し、`T` と `K` のindexを調べてその回数 `X` を出力する方針。
+
+最初に `q` で入力を全部受け取って、`N` (改行) で `/` (split) している。
+
+splitには `%` も使えるが、今回は空行が残ってくれた方が配列の長さ的に都合が良いので `/` を使っている。
+
+このままだと `K` を含む行を取り出す際に最後の空行が邪魔になるが、`$` でソートすれば欲しい行が最後にかたまってくれる。
+
 # [Common LISP (SBCL)](https://esolang.hakatashi.com/contests/5/submissions/5d0c7e5a3e87f331d39170c0) (@kurgm, 150 bytes)
 
 ```lisp
@@ -861,7 +873,7 @@ import std.stdio;void main(){int[99]c;for(int a,i;putchar(a=c[++i%51]|=getchar()
 
 See [#algo-blue-ac](#algo-blue-ac).
 
-# [Element](https://esolang.hakatashi.com/contests/5/submissions/5d08a7a3d8e830760ca7ee45) (@drafear, 46 bytes)
+# [Element](https://esolang.hakatashi.com/contests/5/submissions/5d08a7a3d8e830760ca7ee45) (@drafear, 実質:@ten986, 46 bytes)
 
 ```
 !_0;_1;{0~`_2:1~=}0~`(?{0~(`0;(\ =}!0~{K`(\ =}
@@ -874,6 +886,10 @@ f=fn s,i,j,f->t=IO.getn s,1
 (j||i>0)&&f.(i<50&&j&&t||1,i<50&&t<"T"&&i+1||0,j&&"K"!=t,f)end
 f.("",0,0,f)
 ```
+
+普通に関数定義しようとするとめちゃくちゃバイト数を食うので、無名関数を作って再帰をしている。
+
+三項演算子が `a&&b||c` でできる。
 
 # [Emoji](https://esolang.hakatashi.com/contests/5/submissions/5d074086598247370c438688) (@kurgm, 本質: @satos___jp, 448 bytes)
 
@@ -1190,6 +1206,8 @@ OCamlをポートした．`stdout.Write`とかよりは`printf"%c"`が短い．`
 ```
 n/);)\(n+:a\,)*\"K"/~;.,a"T"/~;,\-)"*"*
 ```
+
+忘れた。あまりゴルフをしていない。
 
 # [goruby](https://esolang.hakatashi.com/contests/5/submissions/5d093276d8e830760ca7f579) (@akouryy1, 38 bytes)
 
@@ -1549,6 +1567,8 @@ s=x
 $(foreach i,$x,$(if $(findstring $(subst 1,,$i),K),,$(info $a)),),$(foreach i,$b,$(if $(findstring $i,K),$(eval p=2)) $(eval s+=$p) $(if $(findstring $(word $(words $s),$c),T),$(eval p=1))),$(info $(subst 1, ,$(subst x,,$(subst $() ,,$s))))
 
 ```
+
+読んだ通り。ゴルフをしていない。
 
 # [MATL](https://esolang.hakatashi.com/contests/5/submissions/5d0a42db1f6cb901ba31f4ca) (@kurgm, 22 bytes)
 
@@ -1983,6 +2003,10 @@ read
 
 ```
 
+なぜかif文 `? ... }` が使えないのでwhile文で代用している。
+
+1文字(1バイトでなくてもよい)の命令列だと改行やスペースを挟まずに書いて `-0` でevalできる。
+
 # [Ruby 2.6.3](https://esolang.hakatashi.com/contests/5/submissions/5d093265d8e830760ca7f578) (@akouryy1, 43 bytes)
 
 ```
@@ -2073,6 +2097,10 @@ SQLite3は文字列処理がかんたんに書けて便利だね
 ```
 w/K /s/(T\D{50}\K|(K)) /T%2//m//S//%%'///
 ```
+
+`T` を下に連ねていく正規表現と `K` を横に連ねていく正規表現を組み合わせた。
+
+`T` を下に連ねていく方が手前でマッチするので、優先的にマッチする。
 
 # [Starry](https://esolang.hakatashi.com/contests/5/submissions/5d0b4edf0388660b6a55af7c) (@drafear, 106 bytes)
 
