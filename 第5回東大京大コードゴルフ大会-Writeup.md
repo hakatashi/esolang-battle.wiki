@@ -1421,7 +1421,7 @@ window["key1"] ["key2"] (args) が可能なのでjsを実行する。
 
 うちの子(自作言語)です！！かわいい！！
 
-残念ながら、僕は8次元超立方体をイメージできないので、生成スクリプト([https://github.com/satos---jp/Esolang-Snippets/blob/master/hypertorus.py](https://github.com/satos---jp/Esolang-Snippets/blob/master/hypertorus.py))を書いて生成しました。HexagonyやAheuiのようにいいかんじにビジュアライジングする方法が思いつかなかったので画像は割愛します(誰かいい方法があれば教えてください...)
+残念ながら、僕は8次元超立方体をイメージできないので、生成スクリプト([https://github.com/satos---jp/Esolang-Snippets/blob/93a899bfd0d0fd3648762baef437a59e102ed68d/hypertorus.py](https://github.com/satos---jp/Esolang-Snippets/blob/93a899bfd0d0fd3648762baef437a59e102ed68d/hypertorus.py))を書いて生成しました。HexagonyやAheuiのようにいいかんじにビジュアライジングする方法が思いつかなかったので画像は割愛します(誰かいい方法があれば教えてください...)
 
 # [Iwashi](https://esolang.hakatashi.com/contests/5/submissions/5d07c802ba04b070cdc93f24) (@yamerarenaku, 2191 bytes)
 
@@ -2588,8 +2588,8 @@ all:$<
 GAWiMQwwAQQwwwMwAiiMMcwiiQfQwQWwwwAQwMaiMiWfFwawaMawWMFQaMFwWQQwawaiMiQMfiQfcMMiWiiQaQiiiiQAciQiiQaQMiiMMiiwWQwMawWiiiMwWMMQaMFiMMiMcQaQMMFiMMfffiQwiQMiQffMMfFMcMaMFMcQaMiiMiWffiMQwwWQMiMMffFMcMaMFMcQaMiiMiWiWfaQwwWQMiMMMfFMcMaMFMcQaMiiMiWiWiWfiiQfiiQiWiWiiQaQiiiiQFaiQiiQaQMiiMMiiwWQwMawWiiMiMcQaQMMFiMMfiWiWiWiMQaQMMiMAMFiMiWiWiiQiQWMciiwaiiQaQMiiMcwAQMQfwWiMfQfwfwiWwfGwwAw
 ```
 
-命令を眺めると、任意文字列に対してpythonのevalが呼べることがわかる([https://github.com/stestoltz/Width/blob/master/width.py#L319](https://github.com/stestoltz/Width/blob/master/width.py#L319))ので、あとはpythonのワンライナー(`[(lambda x: globals().__setitem__('q',x) if 'T' in x else (exit(print(q+'\\n'+x.rstrip()+(len(q.rstrip())-len(x.rstrip()))*'*')) if 'K' in x else print(q)))(input()) for _ in range(100)]`)を書くと解ける。以下は生成スクリプト。
-([https://github.com/satos---jp/Esolang-Snippets/blob/master/width.py](https://github.com/satos---jp/Esolang-Snippets/blob/master/width.py))
+命令を眺めると、任意文字列に対してpythonのevalが呼べることがわかる([https://github.com/stestoltz/Width/blob/5debe5b7cf40f7b9b79e33f0b87dd18bd6ceb22f/width.py#L319](https://github.com/stestoltz/Width/blob/5debe5b7cf40f7b9b79e33f0b87dd18bd6ceb22f/width.py#L319))ので、あとはpythonのワンライナー(`[(lambda x: globals().__setitem__('q',x) if 'T' in x else (exit(print(q+'\\n'+x.rstrip()+(len(q.rstrip())-len(x.rstrip()))*'*')) if 'K' in x else print(q)))(input()) for _ in range(100)]`)を書くと解ける。以下は生成スクリプト。
+([https://github.com/satos---jp/Esolang-Snippets/blob/93a899bfd0d0fd3648762baef437a59e102ed68d/width.py](https://github.com/satos---jp/Esolang-Snippets/blob/93a899bfd0d0fd3648762baef437a59e102ed68d/width.py))
 
 
 # [WysiScript](https://esolang.hakatashi.com/contests/5/submissions/5d07bb67ba04b070cdc93e5d) (@yamerarenaku, 6852 bytes)
