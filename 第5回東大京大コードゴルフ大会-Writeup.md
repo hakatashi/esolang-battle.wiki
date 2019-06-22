@@ -835,6 +835,10 @@ char o[3000],x,*p=o;
 puts `dd`.gsub(/[^T]{50}\K./,"T").sub /K */{|y|"K"*y.size}
 ```
 
+- もとは Ruby で使われていたコードを nakario_jp さんや paradigm_9 さんや n4o847 が移植したり縮めたりした。
+- その後 Ruby では `` `dd` `` が禁止されたが、Crystal は exec 検証が大変らしく禁止されていないので使える。
+- 方針としては、`T` の下の文字を `T` に変え、最終行の `K` ～ `T` のスペースを `K` に変えている。
+
 # [C# (.NET Core)](https://esolang.hakatashi.com/contests/5/submissions/5d0b1c610388660b6a55ad16) (@ten986, 128 bytes)
 
 ```
