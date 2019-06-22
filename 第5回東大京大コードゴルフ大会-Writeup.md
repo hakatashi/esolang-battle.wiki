@@ -909,7 +909,7 @@ f.("",0,0,f)
 
 kurgm は satos さんのコードで整数を `len("aaaaaa...aaa")` みたいにして生成していたのを `int("51")` みたいなのにしたり，文字列のアクセスを `s[i:i+1]` から `s[i]` にしたりして縮めただけです（一時緑に奪われたのを適当に縮めて奪い返したあとは，Brainfuck の厚い壁で守られていた（ので，縮めようと思えばまだ縮む））。
 
-satosの生成元のコードです(TSG LIVE!3のために変換コードを書いてた([https://github.com/satos---jp/Esolang-Snippets/emoji/emoji.py](https://github.com/satos---jp/Esolang-Snippets/emoji/emoji.py))のでそれを使った)。アルゴリズムとしては、最初に1行目を(len(input())//51-1)回出したあと、最終行をいいかんじに出力するかんじです。(まだまだゴルフできそうですね...)
+satosの生成元のコードです(TSG LIVE!3のために変換コードを書いてた([https://github.com/satos---jp/Esolang-Snippets/blob/master/emoji/emoji.py](https://github.com/satos---jp/Esolang-Snippets/blob/master/emoji/emoji.py))のでそれを使った)。アルゴリズムとしては、最初に1行目を(len(input())//51-1)回出したあと、最終行をいいかんじに出力するかんじです。(まだまだゴルフできそうですね...)
 ```
 	dup;dup;pushn(0);pushn(50);substr;swap;len;pushn(51);div;pushn(1);sub;[;dup;pushn(0);>;];[;swap;dup;print;swap;pushn(1);sub;];while;ceil;
 	# all, "     T    ", 0
@@ -1394,6 +1394,10 @@ window["key1"] ["key2"] (args) が可能なのでjsを実行する。
 ```
 .<0..r:..:....3..w............f..c...j.d........1...........r.>..7.....e........-...........1.1.>.q.><?>....+.-+>w+.>.:*>...>>>>>>>>.>>r.>*..?>>..a...>..>}.+b>w.-5...:......c*......*=..>{j+>>}.*....{.......>...............5........c......>.:...j.>.....>?>>
 ```
+
+うちの子(自作言語)です！！かわいい！！
+
+残念ながら、僕は8次元超立方体をイメージできないので、生成スクリプト([https://github.com/satos---jp/Esolang-Snippets/blob/master/hypertorus.py](https://github.com/satos---jp/Esolang-Snippets/blob/master/hypertorus.py))を書いて生成しました。HexagonyやAheuiのようにいいかんじにビジュアライジングする方法が思いつかなかったので画像は割愛します(誰かいい方法があれば教えてください...)
 
 # [Iwashi](https://esolang.hakatashi.com/contests/5/submissions/5d07c802ba04b070cdc93f24) (@yamerarenaku, 2191 bytes)
 
