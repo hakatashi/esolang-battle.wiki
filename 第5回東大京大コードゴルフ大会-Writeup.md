@@ -1218,6 +1218,11 @@ wvwwWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwW
 
 # [Hanoi_Stacck](https://esolang.hakatashi.com/contests/5/submissions/5d0ba9e77fbce21c77a65a0f) (@n4o847, 142 bytes)
 
+- TSG の JP3BGY さんが作った言語。名前の通り 3 つのスタック上で演算する。各命令は 16 ビットリトルエンディアンで、実質機械語。
+- スタックに入力が逆向きに入っているので若干大変だった。
+- 手では書けないので生成スクリプトを書くが、ジャンプ命令が相対位置指定でつらいので、ラベル機能を持たせてアセンブラみたいにすると良い。生成に使ったスクリプトを置いておく。
+- https://gist.github.com/n4o847/310f9285376fec7ad5c4cdfc5b04c428
+
 # [Haskell](https://esolang.hakatashi.com/contests/5/submissions/5d0685e385e3ef166c0df806) (@henkma, 77 bytes)
 
 ```
