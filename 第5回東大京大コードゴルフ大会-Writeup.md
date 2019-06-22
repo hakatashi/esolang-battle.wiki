@@ -1703,9 +1703,11 @@ while(true) {
   ```
   x = 0
   loop:
-    c = input()
-    x = (x + 1) * (c < 'T') - (c == 'K') * 51
-    print(c + (x < 1))
+    x = x + 1
+    c = getchar()
+    x = x * (c < 'T') - (c == 'K') * 51
+    x = x * (x < 51)
+    putchar(c + (x < 1))
   ```
 - 無限ループだが、入力で落ちて AC する。
 
