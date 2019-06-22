@@ -1238,6 +1238,41 @@ wvwwWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwW
 
 # [gs2](https://esolang.hakatashi.com/contests/5/submissions/5d0b6e010388660b6a55b0a6) (@drafear, 22 bytes)
 
+<details><summary>コンパイル前コード</summary>
+"K"
+save-a
+/
+extract-array
+length
+push-a
+*
++
+"T"
+/
+extract-array
+push-a
+swap
+51
+/
+init
+m:
+  init
+  push-a
+</details>
+
+最初に `K` 以降を適当な文字で十分な数埋める。
+
+`T` で split して左側を取り出すと `T` までの入力が得られる。
+
+`T` 以降の入力を51文字ずつ `/` で切り出して最後を捨てるといい感じになる。
+
+最後に51文字ごとに分割して得られた各文字列の末尾を適当な文字に `m:` (map) で置換している。
+
+細かいテクニックとしては
+
+- `right-uncons` して `pop` するのは `init` と等価
+- 最後がmapなら `m:` が使える
+
 # [Hanoi_Stacck](https://esolang.hakatashi.com/contests/5/submissions/5d0ba9e77fbce21c77a65a0f) (@n4o847, 142 bytes)
 
 - TSG の JP3BGY さんが作った言語。名前の通り 3 つのスタック上で演算する。各命令は 16 ビットリトルエンディアンで、実質機械語。
@@ -1434,6 +1469,8 @@ sがつちからはえてくるんだ
 ```
 e"(K) |(T%D\{50}) ""$2T$1
 ```
+
+`U.e` が強すぎる。置換できなくなるまで置換し続ける。
 
 # [Java](https://esolang.hakatashi.com/contests/5/submissions/5d08bac9d8e830760ca7ef12) (@akouryy1, 147 bytes)
 
@@ -2252,6 +2289,14 @@ I.B<<<<
 ```
 =a1=ao=oa%a3:0a=x5*xx*x2=ao=ba%b2+jb+aj=oa-x1=g7*g3:gx=ao+a1=oa=aj-a1=g4*g3:ga
 ```
+
+ゴルフしてません。3バイトごとに命令が区切られており、`op arg1 arg2` となっている。
+
+例えば `=a1` はレジスタ `a` に `1` を代入する命令であり、`+a1` はレジスタ `a` に `1` を足す命令である。
+
+`=ox` で1文字出力、`=xo` で1文字入力ができる。
+
+レジスタ `i` がプログラムカウンタであり、`i` を直接いじっても良いし、`:xy` (`y != 0` なら `i=x+3` とする) を使っても良い。
 
 # [Unicat](https://esolang.hakatashi.com/contests/5/submissions/5d087752d8e830760ca7ec59) (@kurgm, 1212 bytes)
 
