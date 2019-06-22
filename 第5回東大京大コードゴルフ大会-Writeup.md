@@ -877,7 +877,7 @@ import std.stdio;void main(){int[99]c;for(int a,i;putchar(a=c[++i%51]|=getchar()
 
 See [#algo-blue-ac](#algo-blue-ac).
 
-# [Element](https://esolang.hakatashi.com/contests/5/submissions/5d08a7a3d8e830760ca7ee45) (@drafear, 実質:@ten986, 46 bytes)
+# [Element](https://esolang.hakatashi.com/contests/5/submissions/5d08a7a3d8e830760ca7ee45) (@drafear, 本質:@ten986, 46 bytes)
 
 ```
 !_0;_1;{0~`_2:1~=}0~`(?{0~(`0;(\ =}!0~{K`(\ =}
@@ -1239,6 +1239,8 @@ wvwwWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwWWWwwWWWWwwwWwwwWWWwvwwW
 # [gs2](https://esolang.hakatashi.com/contests/5/submissions/5d0b6e010388660b6a55b0a6) (@drafear, 22 bytes)
 
 <details><summary>コンパイル前コード</summary>
+
+```
 "K"
 save-a
 /
@@ -1258,6 +1260,7 @@ init
 m:
   init
   push-a
+```
 </details>
 
 最初に `K` 以降を適当な文字で十分な数埋める。
@@ -2166,6 +2169,8 @@ w/K /s/(T\D{50}\K|(K)) /T%2//m//S//%%'///
 `T` までの処理とそれ以降の処理を分けることで、`T` かどうかを `mod 3` で判定できるようになる。
 
 <details><summary>擬似コードを見る</summary>
+
+```
 # Tがくるまでcat
 loop1:
   readc
@@ -2214,6 +2219,7 @@ outer_loop:
   dup
   putc
   jnz outer_loop
+```
 </details>
 
 # [Streem](https://esolang.hakatashi.com/contests/5/submissions/5d098a1fd8e830760ca7f817) (@satos___jp, 216 bytes)
@@ -2602,6 +2608,8 @@ _start:
 
 <details>
 <summary>コンパイル前コードを見る</summary>
+
+```
 putchar:equ	08000h
 getchar:equ	08003h
 
@@ -2652,4 +2660,5 @@ endif_halt:
 	ld	D,0
 endif_step:
 	jr	loop
+```
 </details>
