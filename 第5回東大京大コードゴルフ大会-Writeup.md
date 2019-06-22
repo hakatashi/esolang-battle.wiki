@@ -2564,6 +2564,10 @@ all:$<
 GAWiMQwwAQQwwwMwAiiMMcwiiQfQwQWwwwAQwMaiMiWfFwawaMawWMFQaMFwWQQwawaiMiQMfiQfcMMiWiiQaQiiiiQAciQiiQaQMiiMMiiwWQwMawWiiiMwWMMQaMFiMMiMcQaQMMFiMMfffiQwiQMiQffMMfFMcMaMFMcQaMiiMiWffiMQwwWQMiMMffFMcMaMFMcQaMiiMiWiWfaQwwWQMiMMMfFMcMaMFMcQaMiiMiWiWiWfiiQfiiQiWiWiiQaQiiiiQFaiQiiQaQMiiMMiiwWQwMawWiiMiMcQaQMMFiMMfiWiWiWiMQaQMMiMAMFiMiWiWiiQiQWMciiwaiiQaQMiiMcwAQMQfwWiMfQfwfwiWwfGwwAw
 ```
 
+命令を眺めると、任意文字列に対してpythonのevalが呼べることがわかる([https://github.com/stestoltz/Width/blob/master/width.py#L319](https://github.com/stestoltz/Width/blob/master/width.py#L319))ので、あとはpythonのワンライナー(`[(lambda x: globals().__setitem__('q',x) if 'T' in x else (exit(print(q+'\\n'+x.rstrip()+(len(q.rstrip())-len(x.rstrip()))*'*')) if 'K' in x else print(q)))(input()) for _ in range(100)]`)を書くと解ける。以下は生成スクリプト。
+([https://github.com/satos---jp/Esolang-Snippets/blob/master/width.py](https://github.com/satos---jp/Esolang-Snippets/blob/master/width.py))
+
+
 # [WysiScript](https://esolang.hakatashi.com/contests/5/submissions/5d07bb67ba04b070cdc93e5d) (@yamerarenaku, 6852 bytes)
 
 <details>
