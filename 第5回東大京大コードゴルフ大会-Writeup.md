@@ -484,6 +484,30 @@ v-1,*88<
 
 今回はさらに -1/7=73 を使いました。
 
+
+satos が書いた元コードは、`+[,.84-]+[>50+[>,+<<[>>->+<<<-]>>.75-[>[<<<+>>>-]<[+]]>[-]<<-]>,+.<<]` です。
+アルゴリズムとしては、以下の[#algo-red-bf](#algo-red-bf)をやってます。
+
+<span id="algo-red-bf"></span>
+### #algo-red-bf
+```
+for(;;){
+  c = getchar();
+  putchar(c);
+  if(c=='T')break:
+}
+b = 0
+while(b==0){
+  for(i=0;i<50;i++){
+    c = getchar();
+    putchar(c+b);
+    if(c=='K')b=1;
+  }
+  putchar(getchar()+1);
+}
+```
+([#algo-blue-ac](#algo-blue-ac) と違ってmodには気づかなかった...)
+
 # [C (GCC)](https://esolang.hakatashi.com/contests/5/submissions/5d08104c2f664461f47762ba) (@henkma, 62 bytes)
 
 ```
