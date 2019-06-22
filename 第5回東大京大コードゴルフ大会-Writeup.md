@@ -2149,6 +2149,73 @@ w/K /s/(T\D{50}\K|(K)) /T%2//m//S//%%'///
 ` , + .        +    *' `     +          + +  * +*  `  + + ,* + .       +    **  +      + * +  ' , +* + . '
 ```
 
+擬似コードのコメントに書いたとおり。
+
+まず `T` を読み込むまでcatし、50文字処理して適当な文字を出力することを繰り返す。
+
+`i`: 残り何文字処理するか, `b`: `K` を読み込んだか(`0` or `1`), をスタックの上2つに保存しておく。
+
+`K` だけASCIIコードが奇数なので読み込んだ文字を `c` として `b += c % 2` をする。
+
+`c + b` を出力することで、`K` を読み込んだ後は `!` が出力される。
+
+気持ちとしては、ループの後に `b=1` なら処理を終えたいが、ゴルフのため、次のセクションも処理することにしている。
+
+`b` を毎回 `0` で初期化しているので、次のセクションでは単にcatされ、入力が取れなくなったところでエラー落ちする。
+
+`T` までの処理とそれ以降の処理を分けることで、`T` かどうかを `mod 3` で判定できるようになる。
+
+<details><summary>擬似コードを見る</summary>
+# Tがくるまでcat
+loop1:
+  readc
+  dup
+  putc
+  3
+  mod
+  jnz loop1
+
+# 50文字処理して T を出す
+outer_loop:
+  # b = 0
+  0
+  # i = 50
+  5
+  dup
+  mul
+  dup
+  add
+  inner_loop:
+    # b i
+    swap
+    # i b
+    dup
+    readc
+    add
+    dup
+    putc
+    # i b c
+    # if c == 'K' then b = 1
+    2
+    mod
+    add
+    # i b
+    swap
+    # b i
+    # i -= 1
+    1
+    sub
+    dup
+    jnz inner_loop
+  # put '@'
+  readc
+  dup
+  add
+  dup
+  putc
+  jnz outer_loop
+</details>
+
 # [Streem](https://esolang.hakatashi.com/contests/5/submissions/5d098a1fd8e830760ca7f817) (@satos___jp, 216 bytes)
 
 ```
