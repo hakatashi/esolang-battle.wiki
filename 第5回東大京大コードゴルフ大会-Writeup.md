@@ -149,7 +149,7 @@
 - [Stuck @kurgm, 247 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#Stuck-kurgm-247-bytes)
 - [Suzy @satos___jp, 118 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#Suzy-satos___jp-118-bytes)
 - [Swift @akouryy1, 109 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#Swift-akouryy1-109-bytes)
-- [Tetris 参考:202bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#Tetris-参考202bytes)
+- [Tetris @sio_tet, 217 bytes (参考:202bytes)](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#tetris-sio_tet-217-bytes-参考202bytes)
 - [Triangularity @akouryy1, 199 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#Triangularity-akouryy1-199-bytes)
 - [UberGenes @drafear, 78 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#UberGenes-drafear-78-bytes)
 - [Unicat @kurgm, 1212 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#Unicat-kurgm-1212-bytes)
