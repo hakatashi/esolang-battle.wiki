@@ -127,7 +127,7 @@
 - [PPAP @k_hanazuki, 249 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#PPAP-k_hanazuki-249-bytes)
 - [プロデル @akouryy1, 本質:@ten986, 176 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#プロデル-akouryy1-本質ten986-176-bytes)
 - [Python 3 @nonylene @paradigm_9, 65 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#Python-3-nonylene-paradigm_9-65-bytes)
-- [‫قلب‬ @kurgm, 431 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#‫قلب‬-kurgm-431-bytes)
+- [‫قلب‬ @kurgm, 431 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#قلب-kurgm-431-bytes)
 - [Racket @kurgm, 131 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#Racket-kurgm-131-bytes)
 - [Rail @akouryy1, 115 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#Rail-akouryy1-115-bytes)
 - [Recurse @sio_tet, 113 bytes](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#Recurse-sio_tet-113-bytes)
