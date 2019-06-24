@@ -2690,6 +2690,40 @@ I.B<<<<
 
 </details>
 
+にゃ〜ん。9 種類の猫の顔文字からなる言語。
+
+以下のプログラムから作りました。
+
+```c
+int i, t, k;
+char buf[52];
+void main() {
+  t = -1;
+  for (;;) {
+    fgets(buf, 0xffff, stdin);
+    for (i = 0; i < 51; i++) {
+      if (buf[i] >= 'K') {
+        if (buf[i] > 'K') { // T
+          t = i;
+        } else { // K
+          k = 1;
+        }
+      }
+      if (t <= i && i <= t) {
+        putchar(33);
+        if (k) {
+          exit(0);
+        }
+      } else if (k) {
+        putchar(33);
+      } else {
+        putchar(buf[i]);
+      }
+    }
+  }
+}
+```
+
 # [Unicue](https://esolang.hakatashi.com/contests/5/submissions/5d0a879c1f6cb901ba31f6f6) (@n4o847, 286 bytes)
 
 ```
