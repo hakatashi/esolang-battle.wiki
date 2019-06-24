@@ -2203,7 +2203,7 @@ print(a*len(b)+a+f"{c.rstrip():0<{a.find('T')}}0")
 最初は 1 文字ずつ処理する再帰関数を使っていたのだけど，大きい盤面でインタプリタが Maximum call stack size exceeded で死んでしまうので少々長くなったが for っぽいやつ（以下では `call-n-times` としている）で書き直した。
 
 Scheme よく知らないけど Scheme っぽく書くとこんな感じになると思います（入力が `input` に予め入っていて，`say` が出力する関数）
-```
+```scheme
 (define k 0)
 (define t 99)
 (define o "")
@@ -2541,6 +2541,7 @@ stdin|reduce(["",""],{case[c,d],s->if(c.length>0){v=s.split("K");if(v.length>=2)
 ```
 "[(lambda x: globals().__setitem__('q',x) if 'T' in x else (exit(__import__('sys').stdout.write(q+'\n'+x.rstrip()+(len(q.rstrip())-len(x.rstrip()))*'*')) if 'K' in x else __import__('sys').stdout.write(q+'\n')))(raw_input()) for _ in range(100)]"~
 ```
+satos さんが [Width](https://github.com/hakatashi/esolang-battle/wiki/第5回東大京大コードゴルフ大会-Writeup#Width-satos___jp-376-bytes) で書いた Python ワンライナーを Python 2 向けに雑に修正して雑に提出しただけ。
 
 # [Suzy](https://esolang.hakatashi.com/contests/5/submissions/5d081bd72f664461f4776389) (@satos___jp, 118 bytes)
 
