@@ -1083,6 +1083,30 @@ Emojiではkey-value型の変数を格納できるが、`👥`(dup)を使い、`
 🏁🍇🆕🔡👂🏼❗➡t🔁👍🍇😀t❗🆕🔡👂🏼❗➡l↪🔍l🔤 K🔤❗➡k🍇🔂i🆕⏩⏩-1🍺🔍t🔤T🔤❗❗🍇↪i◀k🍇👄🔤 🔤❗🍉🙅🍇👄🔤T🔤❗🍉🍉🚪🐇💻0❗🍉🍉🍉
 ```
 
+ほぼ 1 年ぶりに書いたらいつの間にか構文が変わっていてメソッド（やコンストラクタ）にムード（❗か❓）が必要になっていたり，絵文字もいろいろ変わっていたりしていた。Unicode への絵文字の追加とかに合わせて進化してるのかな。（適当）
+
+擬似コードは以下の感じです
+```
+main() {
+  const t = gets()
+  while (true) {
+    t.println()
+    const l = gets()
+    if (const k = l.indexOf("K") が No Value でない) {
+      for (const i : range(-1, t.indexOf("T")!) { //（! は Optional を外す）
+        if (i < k) {
+          " ".print()
+        }
+        else {
+          "T".print()
+        }
+      }
+      sys.exit(0)
+    }
+  }
+}
+```
+
 # [Erlang](https://esolang.hakatashi.com/contests/5/submissions/5d0a8dfa1f6cb901ba31f75b) (@k_hanazuki, 128 bytes)
 
 ```
