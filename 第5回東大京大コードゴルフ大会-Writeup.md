@@ -2318,6 +2318,24 @@ return 0;
 ```
 get s p=substr(s,"T")while p{get t?s q=substr(t,"K")if q{?copy(" ",q--)+copy("1",p-q)p=0}}
 ```
+- 実用言語。ちょっと気持ち悪いだけでesoではない
+- 文法が「自然な」ことを重視しているらしく，配列のインデックスが1から始まるなどちょっと気持ち悪い
+- `print`が`see`で`input`が`give`なのが最高に慣れない
+- 1つの制御構文に複数の書き方があり，ドキュメントを読めば読むほど縮む
+
+```
+get s # 1行入力
+p=substr(s,"T") # Tの位置を得る
+while p{
+  get t
+  ?s # 1行目をそのまま出力
+  q=substr(t,"K") # Kの位置を得る
+  if q{ # Kがある行に来たら
+    ?copy(" ",q--)+copy("1",p-q)  # 適当にスペースと線路を出力
+    p=0 # ループを抜ける
+  }
+}
+```
 
 # [RISC-V (32bit, ELF)](https://esolang.hakatashi.com/contests/5/submissions/5d07f08f2f664461f477614e) (@kcz146, 548 bytes)
 
