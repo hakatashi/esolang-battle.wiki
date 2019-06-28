@@ -2782,22 +2782,22 @@ void main() {
 # [Verilog (Icarus Verilog)](https://esolang.hakatashi.com/contests/5/submissions/5d08bd3cd8e830760ca7ef4c) (@shell_mug, 133 bytes)
 
 ```
-module c;reg[407:0]c,i;initial begin c=$fgets(i,1<<31);while($fgets(c,1<<31))$write("%s",i);$write("%s",c-i&{99{4'h7}});end endmodule
+module a;reg[407:0]c,i;initial begin c=$fgets(i,1<<31);while($fgets(c,1<<31))$write("%s",i);$write("%s",c-i&{99{4'h7}});end endmodule
 ```
 文字列を51*8=408bitのレジスタに格納している。すべての行を読み終わって2個目の$write関数まで到達したとき、
 ```
-c   = 408'h20_20_…_4B_20_20_…_20_20_20_…_20_20_0A
-i   = 408'h20_20_…_20_20_20_…_20_54_20_…_20_20_0A
-c-i = 408'h00_00_…_2C_FF_FF_…_FF_CC_00_…_00_00_00
+c   = 408'h20_…_20_4B_20_…_20_20_20_…_20_0A
+i   = 408'h20_…_20_20_20_…_20_54_20_…_20_0A
+c-i = 408'h00_…_20_2C_FF_…_FF_CC_00_…_00_00
 ```
 になる。 `c-i` をいい感じの文字列として出力するため、`{99{4'h7}} = 396'h77_77_…_77_77` とのビット積をとって
 ```
-c-i&{99{4'h7}} = 408'h00_00_…_2C_77_77_…_77_44_00_…_00_00_00
+c-i&{99{4'h7}} = 408'h00_…_00_24_77_…_77_44_00_…_00_00
 ```
 を出力した。本来なら `{102{4'h7}}` としないと'K'がかなり左にあった場合にWAになるが、確率は低いので無視した。あと、VerilogはNULLを半角空白として出力するので、わざわざNULLを' 'に変換する必要はない。
 ところで、$write関数や$fgets関数をそれぞれ2回使っているので、方針を変えるとさらに縮まる。(118bytes)
 ```
-module c;reg[407:0]c,i=0;initial while($fgets(c,1<<31))begin if(c>i)i=c-i&{99{4'h7}};i|=c;$write("%s",i);end endmodule
+module a;reg[407:0]c,i=0;initial while($fgets(c,1<<31))begin if(c>i)i=c-i&{99{4'h7}};i|=c;$write("%s",i);end endmodule
 ```
 
 # [Vim](https://esolang.hakatashi.com/contests/5/submissions/5d09c7f6d8e830760ca7f89b) (@coil_kpc, 11 bytes)
