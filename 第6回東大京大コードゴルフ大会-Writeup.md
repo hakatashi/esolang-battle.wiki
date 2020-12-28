@@ -2468,6 +2468,15 @@ main()
 ## 2020.5.11 追記
 WriteUp スライド (PDF) を書いた: [Esolang Codegolf #6 Transceternal Writeup](https://hiromi-mi.github.io/trans.pdf) 
 
+## 2020.12.29 追記
+161バイトになりました
+
+```
+01233323lm2c832dn2o28e3f3g3hni3j37526278!"0#OH3I3J3K3LE3F3G3HMFNGOP3Q2QXY0ZNUV0WMRS0TL46pq2dty2x8u3v3w3a5b3cByCyDy$)2(5%2&2'2'/:0;<%8*.2-8+2,2n2lzy9k2aAyrs2hCzzz
+```
+
+生成スクリプトは: [transceternal-ja/golflog](https://github.com/hiromi-mi/transceternal-ja/tree/gh-pages/golflog) の `trans161.py` にある。
+
 # [Unlambda](https://esolang.hakatashi.com/contests/6/submissions/5eb16864b23a482acec8157c) (@lv100_official, 939 bytes)
 
 <details>
