@@ -5093,6 +5093,46 @@ mark DIGIT     #(label:s) nsssn
 そのために関数的なジャンプ(call)を繰り返すだけなので、スタック型だと知っていれば非常に分かり易いと思います。
 ただ、callしてもretせずジャンプして戻ってもいいのがちょっと邪悪。
 
+後日短縮版98B
+
+※空白・タブ・改行をs,t,nで置き換えた版
+```
+nsssnssstsststtsssnssttststtsnnstnnstnnstntsttsnsntstnssstnnsstntnstnsnsnnssnsssnsnstnttttttsssntn
+```
+
+<details>
+<summary>詳細を見る</summary>
+
+Jellyfishの短縮にインスパイアされ、`600%(a+b+c-86)!=0 ? 1 : 0` というロジックを開発して短縮しました。そのため、コード上の工夫はほとんど不要になっています。
+※Whitespaceはビット演算がないのでJellyfishと同じ手は使えない、逆にJellyfishは `!=` 等の演算がベクトル非対応なので、こちらのロジックでは縮まない。
+
+以下、疑似アセンブリ(自作)コードです。
+
+```
+mark MAIN   # (label:s) nss-s-n
+ push 600   # ss-stsststtsss-n
+ push -86   # ss-ttststts-n
+ call READ  # nst--n
+ call READ  # nst--n
+ call READ  # nst--n
+ mod        # tstt
+ dup        # sns
+ jzero POST # nts-t-n
+ push 1     # ss-st-n
+ mark POST  # (label:t) nss-t-n
+ puti       # tnst
+ jump MAIN  # nsn-s-n
+
+mark READ   # (label:NULL) nss--n
+ push 0     # ss-s-n
+ dup        # sns
+ geti       # tntt
+ retr       # ttt
+ add        # tsss
+ ret        # ntn
+```
+
+</details>
 
 # [Wren](https://esolang-codegolf.hiromi-mi.jp/contests/7/submissions/60427f6c83d358f524943c26) (@settyan117, 120 bytes)
 
