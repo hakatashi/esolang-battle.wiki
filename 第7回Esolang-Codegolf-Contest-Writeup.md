@@ -2503,6 +2503,7 @@ S    = (viの各要素をインデクスとしてvsumの要素を抽出したも
 
 Jellyfishの2次元的な組み方については、まだ完全に把握できているわけではないのですが、
 機会があればどこかで解説を書きたいと思います。
+→ [zennの記事](https://zenn.dev/angel_p_57/articles/a9ab3712704472)として公開しました。
 </details>
 
 # [jq](https://esolang-codegolf.hiromi-mi.jp/contests/7/submissions/6043ae0ff5bfb8eaaa630a43) (@drafear, 36 bytes)
