@@ -1041,7 +1041,7 @@ end.
 Definition main:=launch(fun _=>q 16).
 ```
 
-前回のCoil氏のCoqのコード(https://esolang.hakatashi.com/contests/6/submissions/5eb03453858a3144057ce98e)を元にした。入力はAsciiコンストラクタで包まれた8個のbool値の組のリストとして与えられるので、パターンマッチングして各文字をa-iに取得。文字のラスト1bitが立っているかを関数lで取得し、関数mでbool値3つのうち2つがtrueかどうかを判定する。
+前回のCoil氏のCoqのコード( https://esolang.hakatashi.com/contests/6/submissions/5eb03453858a3144057ce98e )を元にした。入力はAsciiコンストラクタで包まれた8個のbool値の組のリストとして与えられるので、パターンマッチングして各文字をa-iに取得。文字のラスト1bitが立っているかを関数lで取得し、関数mでbool値3つのうち2つがtrueかどうかを判定する。
 
 # [C++11 constexpr](https://esolang-codegolf.hiromi-mi.jp/contests/7/submissions/6044af98bc4c97d4c83f248d) (@azaika_, 320 bytes)
 
